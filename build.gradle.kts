@@ -1,6 +1,23 @@
 // 모든 모듈 공통 설정 / 全モジュール共通設定
 plugins {
     java
+    // IntelliJ 가 Gradle 을 읽을 때 아래 'idea' 설정(검색에서 뺄 폴더)을 따른다
+    // IntelliJ が Gradle を読み込むとき、下の 'idea' 設定（検索から外すフォルダ）に従う
+    idea
+}
+
+// IntelliJ 에서 뺄 폴더 — 화면(web) 쪽이 만드는 큰 폴더는 IntelliJ 가 색인하지 않게 한다 (VS Code 담당)
+// IntelliJ から外すフォルダ — 画面（web）側が作る大きなフォルダは IntelliJ が索引しないようにする（VS Code 担当）
+idea {
+    module {
+        excludeDirs.addAll(listOf(
+            file("web/node_modules"),   // npm 부품 / npm の部品
+            file("web/.next"),          // Next.js 임시 / Next.js の一時ファイル
+            file("web/out"),            // 완성된 사이트 / 完成したサイト
+            file("web/check-out"),      // 비교용 사이트 / 比較用サイト
+            file("web/data"),           // Java 가 만든 자료 (약 7천 개) / Java が作ったデータ（約7千個）
+        ))
+    }
 }
 
 allprojects {

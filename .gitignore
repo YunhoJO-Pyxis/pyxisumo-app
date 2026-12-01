@@ -1,7 +1,9 @@
 .gradle/
 build/
 out/
-.idea/
+.idea/*
+# IntelliJ 실행 구성(J1·L3·J9)만은 함께 관리 / IntelliJ の実行構成だけは一緒に管理
+!.idea/runConfigurations/
 *.iml
 .env
 # 백업·상태 파일 / バックアップ・状態ファイル

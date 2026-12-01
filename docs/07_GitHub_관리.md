@@ -29,8 +29,7 @@ git config --global init.defaultBranch main
 **확인**: `git config --global --list` 에 위 세 줄이 보임.
 
 ### 0-3. 올리기 전 정리
-1. `C:\dev\pyxisumo` 에서 이름이 깨진 두 파일 **`L1_DB耳쒓린.bat`, `L6_誘몃━蹂닿린.bat`** 을 지웁니다 (올바른 이름의 파일과 내용이 같은 복사본).
-2. 올라가면 **안 되는** 것들은 `.gitignore` 가 알아서 뺍니다. 그래도 첫 커밋 때 목록에서 눈으로 한 번 확인합니다.
+올라가면 **안 되는** 것들은 `.gitignore` 가 알아서 뺍니다. 그래도 커밋 때 목록에서 눈으로 한 번 확인합니다.
 
 | 올리지 않는 것 | 이유 |
 |---|---|
@@ -38,7 +37,7 @@ git config --global init.defaultBranch main
 | `web\node_modules` | 내려받은 부품 (L4 로 다시 만듦) |
 | `web\data`, `web\out`, `web\check-out` | Java·빌드가 만드는 것 |
 | `build`, `app\build`, `core\build`, `.gradle` | Gradle 이 만드는 것 |
-| `.idea` | IntelliJ 개인 설정 |
+| `.idea` | IntelliJ 개인 설정 (단, 실행 목록 J1·L3·J9 가 든 `.idea\runConfigurations` 만은 올라갑니다) |
 
 ---
 

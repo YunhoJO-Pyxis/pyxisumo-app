@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="J9 서버 모드 (REST API)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.pyxisumo.app.PyxisumoApplication" />
+    <module name="pyxisumo.app.main" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.profiles.active=server" />
+    <option name="VM_PARAMETERS" value="-Dstdout.encoding=UTF-8 -Dfile.encoding=UTF-8" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
