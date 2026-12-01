@@ -16,6 +16,7 @@ import GuidePage, * as guide from "./pages/GuidePage";
 import H2hPage, * as h2h from "./pages/H2hPage";
 import HeyaPage, * as heya from "./pages/HeyaPage";
 import IndexPage, * as index from "./pages/IndexPage";
+import OriginPage, * as origin from "./pages/OriginPage";
 import PrivacyPage, * as privacy from "./pages/PrivacyPage";
 import RikishiPage, * as rikishi from "./pages/RikishiPage";
 import TodayPage, * as today from "./pages/TodayPage";
@@ -24,7 +25,8 @@ import YosouPage, * as yosou from "./pages/YosouPage";
 export type Route = {
   name: string;
   path: (p: string) => string;
-  params: () => string[];
+  /** 그 언어에서 만들 페이지의 값들 (언어마다 다를 수 있다 — 더한 언어의 선수 페이지) / 言語ごとに異なりうる */
+  params: (lg: Lang) => string[];
   meta: (lg: Lang, p: string) => Meta;
   render: (lg: Lang, p: string) => ReactNode;
 };
@@ -38,7 +40,9 @@ export const ROUTES: Route[] = [
   { name: "days", path: (d) => `days/${d}`, params: today.params, meta: (lg, d) => today.dayMeta(lg, d), render: (lg, d) => <today.DayPage lg={lg} day={d} /> },
   { name: "yosou", path: () => "yosou", params: one, meta: (lg) => yosou.meta(lg), render: (lg) => <YosouPage lg={lg} /> },
   { name: "rikishi-search", path: () => "rikishi", params: one, meta: (lg) => rikishi.searchMeta(lg), render: (lg) => <rikishi.SearchPage lg={lg} /> },
-  { name: "rikishi", path: (id) => `rikishi/${id}`, params: rikishi.params, meta: (lg, id) => rikishi.meta(lg, id), render: (lg, id) => <RikishiPage lg={lg} id={id} /> },
+  { name: "rikishi", path: (id) => `rikishi/${id}`, params: (lg) => rikishi.params(lg), meta: (lg, id) => rikishi.meta(lg, id), render: (lg, id) => <RikishiPage lg={lg} id={id} /> },
+  { name: "origin-list", path: () => "origin", params: one, meta: (lg) => origin.listMeta(lg), render: (lg) => <origin.OriginListPage lg={lg} /> },
+  { name: "origin", path: (s) => `origin/${s}`, params: () => origin.params(), meta: (lg, s) => origin.meta(lg, s), render: (lg, s) => <OriginPage lg={lg} slug={s} /> },
   { name: "h2h", path: () => "h2h", params: one, meta: (lg) => h2h.meta(lg), render: (lg) => <H2hPage lg={lg} /> },
   { name: "heya", path: () => "heya", params: one, meta: (lg) => heya.meta(lg), render: (lg) => <HeyaPage lg={lg} /> },
   { name: "banzuke-list", path: () => "banzuke", params: one, meta: (lg) => banzukeList.meta(lg), render: (lg) => <BanzukeListPage lg={lg} /> },

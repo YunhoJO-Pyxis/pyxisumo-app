@@ -27,6 +27,13 @@
   --f-body: 'IBM Plex Sans KR', -apple-system, 'Segoe UI', 'Malgun Gothic', sans-serif;
   --f-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
 }
+/* 본문 글꼴 — 그 언어 페이지가 불러오는 글꼴(Chrome.tsx 의 FONT_CSS)을 먼저 쓴다.
+   本文フォント — その言語のページが読み込むフォント（Chrome.tsx の FONT_CSS）を先に使う。 */
+html[lang="ja"] { --f-body: 'IBM Plex Sans JP', -apple-system, 'Segoe UI', 'Yu Gothic', 'Meiryo', sans-serif; }
+html[lang="en"], html[lang="fr"], html[lang="es"], html[lang="de"], html[lang="mn"], html[lang="uk"] {
+  --f-body: 'IBM Plex Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+html[lang="zh-Hant"] { --f-body: 'Noto Sans TC', -apple-system, 'Segoe UI', 'Microsoft JhengHei', 'PingFang TC', sans-serif; }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -109,13 +116,27 @@ img { max-width: 100%; }
 .head-tools {
   display: flex; align-items: center; gap: 8px; margin-left: auto;
 }
+/* 언어가 아홉이라 한 줄 단추로는 넘친다 → 지금 언어 하나만 보이고, 누르면 목록이 펼쳐진다 (<details>).
+   言語が九つあるので一列のボタンでは溢れる → 今の言語だけ見せ、押すと一覧が開く（<details>）。 */
+.lang-menu { position: relative; }
+.lang-menu > summary {
+  display: flex; align-items: center; gap: 5px; cursor: pointer; list-style: none;
+  padding: 3px 9px; font-size: .78rem; font-weight: 500; line-height: 1.5;
+  color: var(--ink-2); background: var(--surface);
+  border: 1px solid var(--rule); border-radius: 3px; white-space: nowrap;
+}
+.lang-menu > summary::-webkit-details-marker { display: none; }
+.lang-menu > summary::after { content: "▾"; font-size: .7rem; color: var(--ink-3); }
+.lang-menu[open] > summary::after { content: "▴"; }
+.lang-menu > summary:hover { color: var(--ink); background: var(--surface-2); }
 .lang-switch {
-  display: flex; align-items: center; gap: 1px;
+  position: absolute; right: 0; top: calc(100% + 4px); z-index: 20;
+  display: grid; grid-template-columns: 1fr; gap: 1px; min-width: 9.5rem;
   border: 1px solid var(--rule); border-radius: 3px; overflow: hidden;
-  background: var(--rule);
+  background: var(--rule); box-shadow: 0 6px 18px rgba(0, 0, 0, .12);
 }
 .lang-switch a {
-  padding: 3px 9px; font-size: .78rem; font-weight: 500; line-height: 1.5;
+  padding: 6px 12px; font-size: .84rem; font-weight: 500; line-height: 1.5;
   color: var(--ink-2); text-decoration: none; background: var(--surface);
   white-space: nowrap;
 }
@@ -177,6 +198,8 @@ img { max-width: 100%; }
   .site-head .wrap { gap: 10px 14px; }
   .head-tools { margin-left: 0; order: 1; }
   .site-nav { order: 2; width: 100%; margin-left: 0; }
+  /* 언어 목록은 왼쪽 끝 단추 아래로 펼친다 (오른쪽 기준이면 화면 밖으로 나간다) / 左端のボタンの下に開く */
+  .lang-switch { left: 0; right: auto; }
 }
 a:focus-visible, button:focus-visible, input:focus-visible {
   outline: 2px solid var(--indigo); outline-offset: 2px;

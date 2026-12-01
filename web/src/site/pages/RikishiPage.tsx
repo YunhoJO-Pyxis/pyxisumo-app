@@ -6,11 +6,13 @@ import type { ReactNode } from "react";
 import { boutsByRikishiBasho, type PBout } from "../../lib/bouts";
 import { Api, type AwardDto, type OpponentDto, type RikishiHistoryDto, type RikishiProfileDto } from "../../lib/api";
 import { bashoLabel, divName, namePair, nameSub, rankShort, rankText, recTxt, shikonaOnly } from "../../lib/format";
-import { AWARD_NAMES, DIV_NAMES, nameOf, pick, t, type Lang } from "../../lib/i18n";
+import { AWARD_NAMES, DIV_NAMES, LANGS, nameOf, pick, t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
-import { genLine } from "../../lib/site";
+import { genLine, hasPageIn, rikishiHref } from "../../lib/site";
 import { comma, f, i, tf } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
+import { originText, parseShusshin } from "../../lib/origin";
+import { hasOriginPage } from "./OriginPage";
 import { RikishiLink } from "../parts";
 
 // ── 자료를 한 번에 묶어 둔다 (선수마다 묻지 않는다) / データを一度にまとめる ──────────
@@ -58,9 +60,10 @@ function data(): Store {
   return store;
 }
 
-/** 페이지를 만들 선수 id 들 / ページを作る力士 id */
-export function params(): string[] {
-  return data().people.map((p) => String(p.id));
+/** 페이지를 만들 선수 id 들 — 더한 언어는 세키토리 경험자만 / ページを作る力士 id — 追加言語は関取経験者のみ */
+export function params(lg: Lang): string[] {
+  const has = hasPageIn(lg);
+  return data().people.map((p) => String(p.id)).filter((id) => has.has(id));
 }
 
 function person(id: string): RikishiProfileDto {
@@ -315,19 +318,25 @@ export default function RikishiPage({ lg, id }: { lg: Lang; id: string }) {
     hrows.push(<BashoBouts key={`b${k}`} lg={lg} bouts={bouts.get(`${rid}|${h0}`) ?? []} bid={String(h0)} />);
   });
 
-  const meta: string[] = [];
+  const meta: ReactNode[] = [];
   if (heya) meta.push(t("{heya} 소속", lg, { heya: namePair(lg, heya, heyaJa, heyaEn) }));
-  if (shusshin) meta.push(String(shusshin));
+  if (shusshin) {
+    // 출신지 — 나라·도도부현을 그 언어로, 출신지별 페이지로 링크 / 出身地 — 国・都道府県をその言語で、出身地別ページへリンク
+    const o = parseShusshin(shusshin);
+    const txt = t("{place} 출신", lg, { place: originText(o, lg) });
+    meta.push(o.place && hasOriginPage(o.place.slug)
+      ? <a href={href(lg, `origin/${o.place.slug}`)}>{txt}</a> : txt);
+  }
   if (height && weight) meta.push(`${f(height).toFixed(0)}cm · ${f(weight).toFixed(0)}kg`);
   if (retired) meta.push(t("{basho} 은퇴", lg, { basho: bashoLabel(retired, lg) }));
 
   return (
-    <Page lg={lg} path={`rikishi/${rid}`} current="rikishi">
+    <Page lg={lg} path={`rikishi/${rid}`} langs={LANGS.filter((x) => hasPageIn(x).has(String(rid)))} fallback="rikishi" current="rikishi">
       <div className="page-head">
         <p className="eyebrow"><a href={href(lg, "rikishi")}>{t("선수 검색", lg)}</a></p>
         <h1>{disp}{sub ? <>{" "}<span className="bz-ja" style={{ fontSize: "1.1rem" }}>{sub}</span></> : null}
           {retired ? <span className="tag-retired">{t("은퇴", lg)}</span> : null}</h1>
-        <p className="sub">{meta.join(" · ")}</p>
+        <p className="sub">{meta.map((m, n) => <span key={n}>{n ? " · " : ""}{m}</span>)}</p>
       </div>
       <main>
         <ProfileCards lg={lg} p={p} hist={hist} hon={hon} />
@@ -342,7 +351,7 @@ export default function RikishiPage({ lg, id }: { lg: Lang; id: string }) {
           <thead><tr><th>{t("상대", lg)}</th><th>{t("대전", lg)}</th><th>{t("승 — 패", lg)}</th></tr></thead>
           <tbody>{opps.length ? opps.map((o) => (
             <tr key={String(o.opponentId)}>
-              <td className="name"><a href={href(lg, `rikishi/${o.opponentId}`)}>{pick(lg, o.name, o.nameJa, o.nameEn)}</a></td>
+              <td className="name"><RikishiLink lg={lg} id={o.opponentId}>{pick(lg, o.name, o.nameJa, o.nameEn)}</RikishiLink></td>
               <td className="num">{i(o.bouts)}</td>
               <td className="num"><span className="move-up">{i(o.wins)}</span> — <span className="move-down">{i(o.losses)}</span></td>
             </tr>
@@ -360,7 +369,7 @@ export function searchIndex(lg: Lang) {
     const { id: rid, name, nameJa, nameEn, nameKana, heya, heyaJa, heyaEn, retiredBasho: retired,
       bestKind, bestNum, bestSide, bestDivision: bestDiv } = p;
     return {
-      u: href(lg, `rikishi/${rid}`),
+      u: rikishiHref(lg, rid) ?? href("en", `rikishi/${rid}`),
       i: String(rid), n: pick(lg, name, nameJa, nameEn), j: shikonaOnly(nameJa),
       e: nameEn ?? "", k: nameKana ?? "",
       h: pick(lg, heya, heyaJa, heyaEn),
@@ -390,6 +399,7 @@ export function SearchPage({ lg }: { lg: Lang }) {
           <input id="q" type="search" placeholder={t("이름을 입력하세요 — 大の里 / Onosato / 오노사토", lg)}
             autoComplete="off" autoCapitalize="off" spellCheck={false} />
           <p className="hint">{t("한국어·일본어·영어·가나 어느 쪽으로 쳐도 찾습니다. 헤야 이름도 됩니다.", lg)}</p>
+          <p className="hint"><a href={href(lg, "origin")}>{t("출신지별 리키시", lg)} →</a></p>
         </div>
         <div id="results"></div>
       </main>

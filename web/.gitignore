@@ -11,6 +11,12 @@ public/h2h/
 public/assets/ko/
 public/assets/ja/
 public/assets/en/
+public/assets/fr/
+public/assets/es/
+public/assets/de/
+public/assets/zh/
+public/assets/mn/
+public/assets/uk/
 public/live.json
 public/robots.txt
 public/CNAME

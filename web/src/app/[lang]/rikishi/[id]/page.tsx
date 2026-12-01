@@ -12,8 +12,9 @@ type Props = { params: Promise<{ lang: string; id: string }> };
 // 미리 만들 페이지만 있다 (목록에 없는 주소는 404) / 事前に作るページだけ（一覧にないアドレスは 404）
 export const dynamicParams = false;
 
-export function generateStaticParams() {
-  return params().map((id) => ({ id }));
+// 언어마다 만들 선수가 다르다 (더한 언어는 세키토리 경험자만) / 言語ごとに作る力士が違う（追加言語は関取経験者のみ）
+export async function generateStaticParams({ params: p }: { params: { lang: string } }) {
+  return params(asLang(p.lang)).map((id) => ({ id }));
 }
 
 export async function generateMetadata({ params: p }: Props) {

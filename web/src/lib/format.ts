@@ -4,7 +4,7 @@
  */
 import {
   BASIS_NAMES, BASHO_BY_MONTH, BASHO_SPECIAL, DIV_NAMES, RANK_NAMES, SIDE_NAMES,
-  STATUS_NAMES, VENUE_EN, langIndex, nameOf, pick, t, type Lang,
+  STATUS_NAMES, VENUE_EN, dayMonthWord, joinsTight, monthWord, nameLang, nameOf, pick, pick3, t, type Lang,
 } from "./i18n";
 import { i } from "./util";
 
@@ -43,15 +43,16 @@ export function withJa(ko: unknown, ja: unknown): string {
 
 /** 그 화면에 맞는 이름 한 덩어리 (build.name_pair) / その画面に合う名前（build.name_pair） */
 export function namePair(lg: Lang, ko: unknown, ja: unknown, en?: unknown): string {
-  if (lg === "ko") return withJa(pick("ko", ko, ja, en), ja);
-  if (lg === "ja") return shikonaOnly(pick(lg, ko, ja, en));
+  const n = nameLang(lg);   // 중국어는 한자, 나머지 더한 언어는 로마자 / 中国語は漢字、他の追加言語はローマ字
+  if (n === "ko") return withJa(pick("ko", ko, ja, en), ja);
+  if (n === "ja") return shikonaOnly(pick(lg, ko, ja, en));
   return pick(lg, ko, ja, en);
 }
 
 /** 이름 아래 작은 한자. 큰 글씨가 이미 한자면 빈 글자. / 名前の下の小さな漢字。 */
 export function nameSub(lg: Lang, ja: unknown, main: string): string {
   const j = shikonaOnly(String(ja ?? "").trim());
-  return !j || lg === "ja" || j === main ? "" : j;
+  return !j || nameLang(lg) === "ja" || j === main ? "" : j;
 }
 
 // ── 지위 / 地位 ────────────────────────────────────────────────────────
@@ -84,26 +85,23 @@ export function rankDisplay(kind: unknown, num: unknown, division: unknown, lg: 
 export function rankShort(kind: unknown, num: unknown, division: unknown, lg: Lang): string {
   if (!kind) return "";
   const [head, n] = rankDisplay(kind, num, division, lg);
-  return [head, n].filter(Boolean).join(lg === "ja" ? "" : " ");
+  return [head, n].filter(Boolean).join(joinsTight(lg) ? "" : " ");
 }
 
 /** '동 마에가시라 3' / '東前頭3' / 'East Maegashira 3' */
 export function rankText(kind: unknown, num: unknown, side: unknown, division: unknown, lg: Lang): string {
   if (!kind) return "";
   const [head, n] = rankDisplay(kind, num, division, lg);
-  return [sideName(side, lg), head, n].filter(Boolean).join(lg === "ja" ? "" : " ");
+  return [sideName(side, lg), head, n].filter(Boolean).join(joinsTight(lg) ? "" : " ");
 }
 
 // ── 대회 / 場所 ────────────────────────────────────────────────────────
-const MONTH_EN = ["", "January", "February", "March", "April", "May", "June",
-  "July", "August", "September", "October", "November", "December"];
-
 /** '202609' → '2026년 9월' / '2026年9月' / 'September 2026' */
 export function bashoLabel(bashoId: unknown, lg: Lang): string {
   const s = String(bashoId ?? "");
   if (s.length < 6 || !/^\d\d$/.test(s.slice(4, 6))) return s;
   const m = parseInt(s.slice(4, 6), 10);
-  return t("{y}년 {m}월", lg, { y: s.slice(0, 4), m: lg === "en" && m >= 1 && m <= 12 ? MONTH_EN[m] : m });
+  return t("{y}년 {m}월", lg, { y: s.slice(0, 4), m: monthWord(lg, m) });
 }
 
 /** 협회가 붙인 이름 — '아키 바쇼' / '秋場所' / 'Aki Basho' */
@@ -111,7 +109,7 @@ export function traditionalName(bashoId: unknown, lg: Lang): string {
   const s = String(bashoId ?? "");
   if (s.length !== 6 || !/^\d+$/.test(s)) return "";
   const row = BASHO_SPECIAL[s] || BASHO_BY_MONTH[String(parseInt(s.slice(4), 10))];
-  return row ? row[langIndex(lg)] : "";
+  return row ? pick3(lg, row) : "";
 }
 
 /** 대회 이름 (build.basho_name) / 場所名 */
@@ -122,7 +120,7 @@ export function bashoName(name: unknown, nameJa: unknown, bashoId: unknown, lg: 
     return !got || got === String(bashoId ?? "").trim() ? made : got;
   }
   if (lg === "ja") return String(nameJa ?? "").trim() || made;
-  return made;
+  return made;   // 영어·더한 언어 / 英語・追加言語
 }
 
 /** DB 에 개최지가 없을 때 (build.default_venue) / DB に開催地がないとき */
@@ -142,7 +140,7 @@ export function defaultVenue(bashoId: unknown): string {
 export function venueText(venue: unknown, lg: Lang): string {
   const v = String(venue ?? "").trim();
   if (!v) return "";
-  return lg === "en" ? VENUE_EN[v] ?? v : v;
+  return nameLang(lg) === "en" ? VENUE_EN[v] ?? v : v;   // 한자를 못 읽는 언어는 로마자 / 漢字を読めない言語はローマ字
 }
 
 // ── 성적 / 成績 ────────────────────────────────────────────────────────
@@ -178,7 +176,7 @@ export function dayDate(start: unknown, day: number, lg: Lang): string {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(start));
   if (!m) return "";
   const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3] + day - 1));
-  return t("{m}월 {d}일", lg, { m: d.getUTCMonth() + 1, d: d.getUTCDate() });
+  return t("{m}월 {d}일", lg, { m: dayMonthWord(lg, d.getUTCMonth() + 1), d: d.getUTCDate() });
 }
 
 /** '4일째 (9월 16일)' */

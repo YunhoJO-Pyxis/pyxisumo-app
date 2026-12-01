@@ -1,9 +1,78 @@
 {
-  "사이트 소개": { "ja": "サイトについて", "en": "About" },
-  "개인정보 처리방침": { "ja": "プライバシーポリシー", "en": "Privacy policy" },
-  "광고": { "ja": "広告", "en": "Advertisement" },
+  "사이트 소개": {
+    "ja": "サイトについて",
+    "en": "About"
+  },
+  "개인정보 처리방침": {
+    "ja": "プライバシーポリシー",
+    "en": "Privacy policy"
+  },
+  "광고": {
+    "ja": "広告",
+    "en": "Advertisement"
+  },
   "PyxiSUMO는 개인이 운영하는 비공식 팬 사이트이며, 일본스모협회(日本相撲協会)와 관계가 없습니다.": {
     "ja": "PyxiSUMO は個人が運営する非公式のファンサイトで、日本相撲協会とは関係ありません。",
     "en": "PyxiSUMO is an unofficial fan site run by an individual and is not affiliated with the Japan Sumo Association (日本相撲協会)."
+  },
+  "출신지별 리키시": {
+    "ja": "出身地別の力士",
+    "en": "Rikishi by birthplace"
+  },
+  "도도부현과 나라별로 본 스모 선수 — 지금 반즈케와 세키토리를 지낸 선수": {
+    "ja": "都道府県・国別に見る力士 — 今の番付と関取経験者",
+    "en": "Sumo wrestlers by prefecture and country — the current banzuke and former sekitori"
+  },
+  "지금 반즈케의 {a}명과 세키토리를 지낸 은퇴 선수 {b}명을 출신지별로 모았습니다.": {
+    "ja": "今の番付の{a}人と、関取を経験した引退力士{b}人を出身地別にまとめました。",
+    "en": "The {a} rikishi on the current banzuke and {b} retired former sekitori, grouped by where they come from."
+  },
+  "지방": {
+    "ja": "地方",
+    "en": "Regions"
+  },
+  "지금 반즈케 {a}명 · 세키토리를 지낸 은퇴 선수 {b}명": {
+    "ja": "今の番付 {a}人 · 関取経験のある引退力士 {b}人",
+    "en": "{a} on the current banzuke · {b} retired former sekitori"
+  },
+  "{place} 출신 리키시": {
+    "ja": "{place}出身の力士",
+    "en": "Rikishi from {place}"
+  },
+  "{place} 출신 스모 선수 — 지금 반즈케 {a}명과 세키토리를 지낸 은퇴 선수 {b}명의 지위·소속 헤야": {
+    "ja": "{place}出身の力士 — 今の番付の{a}人と関取経験のある引退力士{b}人の地位・所属部屋",
+    "en": "Sumo wrestlers from {place} — rank and stable of the {a} on the current banzuke and {b} retired former sekitori"
+  },
+  "지금 반즈케": {
+    "ja": "今の番付",
+    "en": "Current banzuke"
+  },
+  "출신": {
+    "ja": "出身",
+    "en": "From"
+  },
+  "이번 반즈케에는 이 출신지 선수가 없습니다.": {
+    "ja": "今場所の番付にはこの出身地の力士がいません。",
+    "en": "No rikishi from here are on this tournament's banzuke."
+  },
+  "세키토리를 지낸 은퇴 선수": {
+    "ja": "関取経験のある引退力士",
+    "en": "Retired former sekitori"
+  },
+  "활동": {
+    "ja": "現役期間",
+    "en": "Career"
+  },
+  "수록된 자료 안에서는 세키토리를 지낸 은퇴 선수가 없습니다.": {
+    "ja": "収録データの範囲では、関取経験のある引退力士はいません。",
+    "en": "No retired former sekitori from here in the recorded data."
+  },
+  "다른 출신지 보기": {
+    "ja": "ほかの出身地を見る",
+    "en": "See other birthplaces"
+  },
+  "{place} 출신": {
+    "ja": "{place}出身",
+    "en": "From {place}"
   }
 }

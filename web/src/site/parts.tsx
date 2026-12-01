@@ -8,10 +8,10 @@ import type { ReactNode } from "react";
 import type { SideBout } from "../lib/bouts";
 import { divName, kyujoTxt, nameSub, rankDisplay, rankKanji, rankShort, recTxt, sideName, statusName, withJa } from "../lib/format";
 import { hoshiTip, type Cell as HoshiCell } from "../lib/hoshi";
-import { AWARD_NAMES, DIV_NAMES, NAME_NOTE, NAME_NOTE_TITLE, langIndex, nameOf, pick, t, tx, type Lang } from "../lib/i18n";
+import { AWARD_NAMES, DIV_NAMES, NAME_NOTE, NAME_NOTE_TITLE, fromEn, isCore, langIndex, nameOf, pick, t, tx, type Lang } from "../lib/i18n";
 import { href } from "../lib/paths";
 import { Api, type BanzukeLineDto } from "../lib/api";
-import { hasPageSet } from "../lib/site";
+import { rikishiHref } from "../lib/site";
 import { i } from "../lib/util";
 
 /**
@@ -20,10 +20,11 @@ import { i } from "../lib/util";
  */
 export function RikishiLink({ lg, id, children }: { lg: Lang; id: unknown; children: ReactNode }) {
   const rid = String(id);
-  if (!hasPageSet().has(rid)) {
+  const u = rikishiHref(lg, rid);   // 그 언어에 없으면 영어 페이지 / その言語になければ英語ページ
+  if (!u) {
     return <span className="rk-nopage" data-rikishi={rid}>{children}</span>;
   }
-  return <a href={href(lg, `rikishi/${rid}`)}>{children}</a>;
+  return <a href={u}>{children}</a>;
 }
 
 /** 성적 — '12승 3패' 와 휴장 표시 / 成績 — '12勝3敗' と休場表示 */
@@ -316,11 +317,13 @@ export function RaceSection({ lg, bid, rows, doneDay, finished, maxGroups = 3, e
 
 /** 이름의 유래 (첫 화면 맨 아래) / 名前の由来（トップページの一番下） */
 export function NameNote({ lg }: { lg: Lang }) {
-  const k = langIndex(lg);
+  // 더한 언어는 영어 문단을 번역해서 / 追加言語は英語の段落を翻訳して
+  const title = isCore(lg) ? NAME_NOTE_TITLE[langIndex(lg)] : fromEn(lg, NAME_NOTE_TITLE[2]);
+  const paras = isCore(lg) ? NAME_NOTE[langIndex(lg)] : NAME_NOTE[2].map((p) => fromEn(lg, p));
   return (
     <section className="name-note">
-      <h2>{NAME_NOTE_TITLE[k]}</h2>
-      {NAME_NOTE[k].map((p, n) => <p key={n}>{p}</p>)}
+      <h2>{title}</h2>
+      {paras.map((p, n) => <p key={n}>{p}</p>)}
     </section>
   );
 }

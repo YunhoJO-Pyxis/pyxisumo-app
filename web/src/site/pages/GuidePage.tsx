@@ -6,7 +6,7 @@ import { Fragment, type ReactNode } from "react";
 import ko from "../../content/guide.ko.json";
 import ja from "../../content/guide.ja.json";
 import en from "../../content/guide.en.json";
-import { t, type Lang } from "../../lib/i18n";
+import { isCore, t, trDeep, type CoreLang, type Lang } from "../../lib/i18n";
 import { Page, type Meta } from "../Chrome";
 
 type Guide = {
@@ -14,7 +14,7 @@ type Guide = {
   KIMARITE_GROUPS: [string, string, string, [string, string, string, string][]][];
   SOURCES: [string, string][];
 };
-const GUIDES: Record<Lang, Guide> = { ko: ko as unknown as Guide, ja: ja as unknown as Guide, en: en as unknown as Guide };
+const GUIDES: Record<CoreLang, Guide> = { ko: ko as unknown as Guide, ja: ja as unknown as Guide, en: en as unknown as Guide };
 
 export function meta(lg: Lang): Meta {
   return {
@@ -69,7 +69,8 @@ function Block({ g, kind, data, k }: { g: Guide; kind: string; data: unknown; k:
 }
 
 export default function GuidePage({ lg }: { lg: Lang }) {
-  const g = GUIDES[lg] ?? GUIDES.ko;
+  // 더한 언어는 영어판을 번역 (로마자 용어·한자는 그대로) / 追加言語は英語版を翻訳（ローマ字の用語・漢字はそのまま）
+  const g = isCore(lg) ? GUIDES[lg] : trDeep(lg, GUIDES.en);
   return (
     <Page lg={lg} path="guide" current="guide">
       <div className="page-head">

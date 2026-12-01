@@ -4,7 +4,7 @@
  */
 import { Api, type BanzukeLineDto, type LatestShikonaDto } from "./api";
 import { rankShort, shikonaOnly } from "./format";
-import { pick, type Lang } from "./i18n";
+import { nameLang, pick, type Lang } from "./i18n";
 import { i, tf, type Cell } from "./util";
 
 /**
@@ -133,11 +133,12 @@ export function dayBouts(bid: string, day: number, lg: Lang): DayBout[] {
     const person = (rid: Cell, name: Cell, ja: Cell, en: Cell, d: Cell, k: Cell, n: Cell): Person => {
       let sub = "";
       let shown: string;
-      if (lg === "ko") {
+      const nl = nameLang(lg);   // 중국어는 한자, 나머지 더한 언어는 로마자 / 中国語は漢字、他はローマ字
+      if (nl === "ko") {
         shown = pick("ko", name, ja, en);
         const j = shikonaOnly(String(ja ?? ""));
         sub = j && j !== shown ? j : "";
-      } else if (lg === "ja") {
+      } else if (nl === "ja") {
         shown = shikonaOnly(pick("ja", name, ja, en));
       } else {
         shown = pick("en", name, ja, en);

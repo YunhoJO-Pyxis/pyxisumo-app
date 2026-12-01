@@ -222,7 +222,7 @@
        누르면 그 선수 페이지로 간다 (선수 검색 카드와 같이). */
     function side(p, n, cls) {
       var a = el('a', 'card h2h-card ' + cls);
-      a.href = D.rk + encodeURIComponent(p.i) + '/';
+      a.href = p.u || (D.rk + encodeURIComponent(p.i) + '/');   /* 그 언어에 페이지가 없으면 영어 페이지 / なければ英語ページ */
       a.appendChild(el('div', 't', p.d));
       if (p.s) { a.appendChild(el('div', 'ja', p.s)); }
       a.appendChild(el('div', 'm', p.r + (p.h ? ' \u00b7 ' + p.h : '')));

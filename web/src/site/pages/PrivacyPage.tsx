@@ -12,7 +12,7 @@
  * AdSense の行は運営者 ID を入れたときだけ出る — 広告がないのにあると書かないため。
  */
 import { Fragment } from "react";
-import type { Lang } from "../../lib/i18n";
+import { isCore, trDeep, type CoreLang, type Lang } from "../../lib/i18n";
 import { adsenseClient } from "../../lib/site";
 import { Page, type Meta } from "../Chrome";
 import { ContactLine } from "./AboutPage";
@@ -32,7 +32,7 @@ type Text = {
   contactH: string;
 };
 
-const TEXT: Record<Lang, Text> = {
+const TEXT: Record<CoreLang, Text> = {
   ko: {
     title: "개인정보 처리방침", sub: "이 사이트를 볼 때 어떤 정보가 어디로 가는지 적었습니다.", effective: "시행일",
     noCollectH: "직접 모으는 정보",
@@ -134,13 +134,18 @@ const TEXT: Record<Lang, Text> = {
   },
 };
 
+/** 그 언어의 글 — 더한 언어는 영어판을 번역 / その言語の文 — 追加言語は英語版を翻訳 */
+function textOf(lg: Lang): Text {
+  return isCore(lg) ? TEXT[lg] : trDeep(lg, TEXT.en);
+}
+
 export function meta(lg: Lang): Meta {
-  const x = TEXT[lg];
+  const x = textOf(lg);
   return { title: x.title, description: x.sub };
 }
 
 export default function PrivacyPage({ lg }: { lg: Lang }) {
-  const x = TEXT[lg];
+  const x = textOf(lg);
   const ads = !!adsenseClient();
   const rows = ads ? [...x.rows, x.adsRow] : x.rows;
   return (

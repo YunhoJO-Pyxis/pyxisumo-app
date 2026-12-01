@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 import { Api, type HeyaMemberDto } from "../../lib/api";
 import { namePair, nameSub } from "../../lib/format";
 import { ICHIMON_ORDER, ichimonFor, ichimonLabel } from "../../lib/ichimon";
-import { pick, t, type Lang } from "../../lib/i18n";
+import { nameLang, pick, t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
 import { genLine } from "../../lib/site";
 import { i } from "../../lib/util";
@@ -58,7 +58,7 @@ export default function HeyaPage({ lg }: { lg: Lang }) {
       monTxt = <div className="mon unknown">{t("일문 미상", lg)}</div>;
     }
     const title = namePair(lg, name, nameJa, nameEn);
-    const sub = lg === "en" ? "" : String(nameEn ?? "");
+    const sub = nameLang(lg) === "en" ? "" : String(nameEn ?? "");
     return (
       <div className="card" data-ichimon={mon ?? "unknown"} key={String(slug)}>
         <div className="t">{title}</div>

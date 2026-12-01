@@ -13,7 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
-import { LANGS, type Lang } from "../src/lib/i18n";
+import { LANGS, MISSING, type Lang } from "../src/lib/i18n";
 import { defaultDescription } from "../src/site/Chrome";
 import { ROUTES } from "../src/site/routes";
 import { finalizeHtml } from "./finalize.mjs";
@@ -66,8 +66,8 @@ function main() {
   let n = 0;
   const t0 = Date.now();
   for (const route of ROUTES) {
-    for (const p of route.params()) {
-      for (const lg of LANGS) {
+    for (const lg of LANGS) {
+      for (const p of route.params(lg)) {
         const rel = `${lg}/${route.path(p)}`.replace(/\/$/, "");
         try {
           const m = route.meta(lg, p);
@@ -108,9 +108,14 @@ function main() {
     xs.slice(0, 15).forEach((x) => console.log("     " + x.split("\n").slice(0, 4).join("\n     ")));
   };
   report("그리다 오류 / 描画エラー", errors);
-  report("일본어·영어 페이지의 한글 / 日本語・英語ページのハングル", hangul);
+  report("한국어 밖 페이지의 한글 / 韓国語以外のページのハングル", hangul);
   report("없는 곳을 가리키는 링크 / 存在しないリンク", [...new Set(broken)]);
-  if (errors.length || hangul.length || broken.length) process.exit(1);
+  // 더한 언어에서 번역이 없어 영어로 나간 문장 / 追加言語で翻訳がなく英語のまま出た文
+  const missing: string[] = [];
+  for (const [lg, xs] of MISSING) for (const x of xs) missing.push(`${lg}: ${x}`);
+  report("번역 없음 (영어로 표시됨) / 翻訳なし（英語で表示）", missing);
+  if (process.env.PYX_DUMP_MISSING) fs.writeFileSync(process.env.PYX_DUMP_MISSING, JSON.stringify(missing.map((m) => m.slice(m.indexOf(": ") + 2)).filter((v, k, a) => a.indexOf(v) === k), null, 1));
+  if (errors.length || hangul.length || broken.length || missing.length) process.exit(1);
   console.log("  [OK] 모두 통과 / すべて合格");
 }
 

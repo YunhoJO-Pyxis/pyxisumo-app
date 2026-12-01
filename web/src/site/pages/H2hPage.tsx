@@ -7,9 +7,9 @@
  */
 import { Api } from "../../lib/api";
 import { bashoLabel, rankShort, rankText, shikonaOnly, withJa } from "../../lib/format";
-import { pick, t, type Lang } from "../../lib/i18n";
+import { nameLang, pick, t, type Lang } from "../../lib/i18n";
 import { asset, href } from "../../lib/paths";
-import { currentBasho, genLine } from "../../lib/site";
+import { currentBasho, genLine, hasPageIn, rikishiHref } from "../../lib/site";
 import { comma, i, tf } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
 
@@ -72,11 +72,15 @@ export default function H2hPage({ lg }: { lg: Lang }) {
       heya, heyaJa, heyaEn } = r;
     const ja = shikonaOnly(String(nameJa ?? ""));
     const en = String(nameEn ?? "");
-    const main = lg === "ja" ? shikonaOnly(pick("ja", name, nameJa, nameEn)) : lg === "en" ? pick("en", name, nameJa, nameEn) : String(name ?? "");
-    const disp = lg === "ko" ? withJa(main, ja) : main;
+    const nl = nameLang(lg);   // 중국어는 한자, 나머지 더한 언어는 로마자 / 中国語は漢字、他はローマ字
+    const main = nl === "ja" ? shikonaOnly(pick("ja", name, nameJa, nameEn)) : nl === "en" ? pick("en", name, nameJa, nameEn) : String(name ?? "");
+    const disp = nl === "ko" ? withJa(main, ja) : main;
     const sub = [ja, en].filter((x) => x && x !== main && !disp.includes(x)).join(" · ");
-    const hy = lg !== "ko" ? pick(lg, heya, heyaJa, heyaEn) : String(heya ?? "");
-    return { i: String(rid), n: main, d: disp, s: sub, r: rankText(kind, num, side, div, lg), h: hy, j: ja, e: en, k: String(nameKana ?? "") };
+    const hy = nl !== "ko" ? pick(lg, heya, heyaJa, heyaEn) : String(heya ?? "");
+    // 그 언어에 페이지가 없는 선수는 영어 페이지 주소를 함께 준다 / その言語にページがない力士は英語ページのアドレスを添える
+    const own = hasPageIn(lg).has(String(rid));
+    const u = own ? undefined : rikishiHref(lg, rid) ?? undefined;
+    return { i: String(rid), n: main, d: disp, s: sub, r: rankText(kind, num, side, div, lg), h: hy, j: ja, e: en, k: String(nameKana ?? ""), u };
   });
   const rng = Api.findRange();
   const first = rng ? rng.firstBasho : "";

@@ -8,7 +8,8 @@
 import { Api, type BashoSummaryDto } from "./api";
 import { readManifest } from "./db";
 import { bashoLabel, defaultVenue } from "./format";
-import { t, type Lang } from "./i18n";
+import { isCore, t, type Lang } from "./i18n";
+import { href } from "./paths";
 import { i } from "./util";
 
 let bashoCache: BashoSummaryDto[] | null = null;
@@ -46,6 +47,36 @@ let hasPage: Set<string> | null = null;
 export function hasPageSet(): Set<string> {
   if (!hasPage) hasPage = new Set(Api.findIdsWithPage().map((r) => String(r.id)));
   return hasPage;
+}
+
+let extraPage: Set<string> | null = null;
+/**
+ * 그 언어에 선수 페이지가 있는 id.
+ * その言語に力士ページがある id。
+ *   기본 세 언어: 위와 같다 / 基本三言語: 上と同じ
+ *   더한 언어: 세키토리(쥬료 이상)를 지낸 선수만 — Cloudflare Pages 무료판의 파일 수 한도(2만 개) 안에 두려고
+ *   追加言語: 関取（十両以上）経験者のみ — Cloudflare Pages 無料版のファイル数上限（2万）に収めるため
+ */
+export function hasPageIn(lg: Lang): Set<string> {
+  if (isCore(lg)) return hasPageSet();
+  if (!extraPage) {
+    const all = hasPageSet();
+    extraPage = new Set(Api.findProfiles()
+      .filter((p) => p.bestDivision === "Makuuchi" || p.bestDivision === "Juryo")
+      .map((p) => String(p.id)).filter((id) => all.has(id)));
+  }
+  return extraPage;
+}
+
+/**
+ * 선수 페이지 주소 — 그 언어에 없으면 영어 페이지로, 아예 없으면 null.
+ * 力士ページのアドレス — その言語になければ英語ページへ、まったくなければ null。
+ */
+export function rikishiHref(lg: Lang, id: unknown): string | null {
+  const rid = String(id);
+  if (hasPageIn(lg).has(rid)) return href(lg, `rikishi/${rid}`);
+  if (hasPageSet().has(rid)) return href("en", `rikishi/${rid}`);
+  return null;
 }
 
 /** 생성 시각 — Java 가 자료를 내보낸 시각 / 生成時刻 — Java がデータを書き出した時刻 */

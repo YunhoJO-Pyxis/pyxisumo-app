@@ -25,20 +25,33 @@ function navItems(lg: Lang): [string, string, string][] {
   ];
 }
 
-/** 지금 보고 있는 그 페이지의 다른 언어판으로 / 今見ているページの別言語版へ */
-function LangSwitch({ lg, path }: { lg: Lang; path: string }) {
+/**
+ * 지금 보고 있는 그 페이지의 다른 언어판으로 — 언어가 아홉이라 펼침 목록 (스크립트 없이 <details>).
+ * 今見ているページの別言語版へ — 言語が九つあるので開閉リスト（スクリプトなしの <details>）。
+ * 그 언어에 이 페이지가 없으면 fallback 경로로 (예: 더한 언어에 없는 선수 페이지 → 선수 검색).
+ * その言語にこのページがなければ fallback のパスへ（例: 追加言語にない力士ページ → 力士検索）。
+ */
+function LangSwitch({ lg, path, langs, fallback }: { lg: Lang; path: string; langs: Lang[]; fallback: string }) {
   return (
-    <nav className="lang-switch" aria-label={t("언어 고르기", lg)}>
-      {LANGS.map((code) => {
-        const on = code === lg;
-        return (
-          <a key={code} href={href(code, path)} hrefLang={HTML_LANG[code]}
-            className={on ? "is-on" : undefined} aria-current={on ? "true" : undefined}>
-            {LANG_LABEL[code]}
-          </a>
-        );
-      })}
-    </nav>
+    <details className="lang-menu">
+      <summary aria-label={t("언어 고르기", lg)} title={t("언어 고르기", lg)}>
+        <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3">
+          <circle cx="8" cy="8" r="6.5" /><path d="M1.5 8h13M8 1.5c2 2 2.8 4.2 2.8 6.5S10 12.5 8 14.5M8 1.5C6 3.5 5.2 5.7 5.2 8S6 12.5 8 14.5" />
+        </svg>
+        <span>{LANG_LABEL[lg]}</span>
+      </summary>
+      <nav className="lang-switch" aria-label={t("언어 고르기", lg)}>
+        {LANGS.map((code) => {
+          const on = code === lg;
+          return (
+            <a key={code} href={href(code, langs.includes(code) ? path : fallback)} hrefLang={HTML_LANG[code]} lang={HTML_LANG[code]}
+              className={on ? "is-on" : undefined} aria-current={on ? "true" : undefined}>
+              {LANG_LABEL[code]}
+            </a>
+          );
+        })}
+      </nav>
+    </details>
   );
 }
 
@@ -98,6 +111,10 @@ export type PageProps = {
   lg: Lang;
   /** 언어 안에서의 이 페이지 경로 ('', 'rikishi/123') — 언어 전환 링크에 쓴다 */
   path: string;
+  /** 이 페이지가 있는 언어 (기본: 모두) / このページがある言語（既定: すべて） */
+  langs?: Lang[];
+  /** 이 페이지가 없는 언어로 바꿀 때 갈 경로 / このページがない言語に切り替えるときのパス */
+  fallback?: string;
   /** 눌려 있는 탭 / 押されているタブ */
   current: string;
   /** 생성 시각 줄 (날마다 바뀌는 페이지에만) / 生成時刻の行（毎日変わるページだけ） */
@@ -107,7 +124,7 @@ export type PageProps = {
   children: ReactNode;
 };
 
-export function Page({ lg, path, current, generated = "", scripts = [], children }: PageProps) {
+export function Page({ lg, path, langs = LANGS, fallback = "", current, generated = "", scripts = [], children }: PageProps) {
   const font = FONT_CSS[lg] ?? FONT_CSS.ko;
   return (
     <>
@@ -122,7 +139,7 @@ export function Page({ lg, path, current, generated = "", scripts = [], children
               <a key={key || "index"} href={href(lg, p)} aria-current={key === current ? "page" : undefined}>{label}</a>
             ))}
           </nav>
-          <div className="head-tools"><LangSwitch lg={lg} path={path} /><ThemeSwitch lg={lg} /></div>
+          <div className="head-tools"><LangSwitch lg={lg} path={path} langs={langs} fallback={fallback} /><ThemeSwitch lg={lg} /></div>
         </div>
       </header>
       <div className="wrap">

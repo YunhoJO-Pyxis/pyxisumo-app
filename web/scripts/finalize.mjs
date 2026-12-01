@@ -29,6 +29,17 @@ function walk(dir, acc = []) {
   return acc;
 }
 
+/**
+ * 언어 폴더 → <html lang>·hreflang 값과 og:locale (src/lib/i18n.ts 의 LANGS·HTML_LANG 과 맞출 것)
+ * 言語フォルダ → <html lang>・hreflang の値と og:locale（src/lib/i18n.ts の LANGS・HTML_LANG と合わせること）
+ */
+export const LANG_TAG = { ko: "ko", ja: "ja", en: "en", fr: "fr", es: "es", de: "de", zh: "zh-Hant", mn: "mn", uk: "uk" };
+const LOCALE = { ko: "ko_KR", ja: "ja_JP", en: "en_US", fr: "fr_FR", es: "es_ES", de: "de_DE", zh: "zh_TW", mn: "mn_MN", uk: "uk_UA" };
+const LANG_DIRS = Object.keys(LANG_TAG);
+
+/** Cloudflare Pages 무료판의 사이트당 파일 수 한도 / Cloudflare Pages 無料版のサイトあたりファイル数上限 */
+const FILE_LIMIT = 20000;
+
 /** AdSense 광고 스크립트 주소인가 / AdSense 広告スクリプトのアドレスか */
 const ADSENSE_SRC = /^https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-\d+$/;
 
@@ -82,7 +93,7 @@ export function finalizeHtml(html, rel) {
 
   // 2) 언어 / 言語
   const seg = rel.split(/[\\/]/)[0];
-  const lang = ["ko", "ja", "en"].includes(seg) ? seg : "ko";
+  const lang = LANG_TAG[seg] ?? "ko";
   out = out.replace(/<html\b([^>]*)>/i, (m, attrs) => `<html${attrs.replace(/\s*lang="[^"]*"/i, "")} lang="${lang}">`);
 
   // 3) 보안 설정 — 페이지가 표시해 둔 통신처(pyx-csp-connect)를 더한다
@@ -114,18 +125,20 @@ export function finalizeHtml(html, rel) {
  * @param site 'https://pyxisumo.com' (+ 하위 경로) / （+ サブパス）
  * @returns 이 페이지의 정식 주소 (언어 페이지가 아니면 null) / このページの正式なアドレス（言語ページでなければ null）
  */
-export function seoHead(html, rel, site) {
+export function seoHead(html, rel, site, exists = () => true) {
   const parts = rel.split(/[\\/]/);
   if (parts[parts.length - 1] !== "index.html") return { html, url: null };
   const lang = parts[0];
-  if (!["ko", "ja", "en"].includes(lang)) return { html, url: null };
+  if (!LANG_DIRS.includes(lang)) return { html, url: null };
   const inner = parts.slice(1, -1).join("/");
   const at = (lg) => `${site}/${lg}/${inner ? inner + "/" : ""}`;
   const url = at(lang);
-  const locale = { ko: "ko_KR", ja: "ja_JP", en: "en_US" }[lang];
+  const locale = LOCALE[lang];
+  // 다른 언어판은 실제로 있는 것만 (더한 언어에는 없는 선수 페이지가 있다) / 他言語版は実在するものだけ
+  const alts = LANG_DIRS.filter((lg) => lg === lang || exists(lg, inner));
   const tags = [
     `<link rel="canonical" href="${esc(url)}"/>`,
-    ...["ko", "ja", "en"].map((lg) => `<link rel="alternate" hreflang="${lg}" href="${esc(at(lg))}"/>`),
+    ...alts.map((lg) => `<link rel="alternate" hreflang="${LANG_TAG[lg]}" href="${esc(at(lg))}"/>`),
     // 언어를 모를 때는 언어 고르기 화면(/)으로 / 言語が不明なときは言語選択画面（/）へ
     ...(inner === "" ? [`<link rel="alternate" hreflang="x-default" href="${esc(site + "/")}"/>`] : []),
     `<meta property="og:url" content="${esc(url)}"/>`,
@@ -211,7 +224,7 @@ function main() {
     if (f.endsWith(".html")) {
       const r = finalizeHtml(fs.readFileSync(f, "utf-8"), rel);
       if (site) {
-        const s = seoHead(r.html, rel, site);
+        const s = seoHead(r.html, rel, site, (lg, inner) => fs.existsSync(path.join(OUT, lg, inner, "index.html")));
         r.html = s.html;
         if (s.url) urls.push(s.url);
       }
@@ -251,6 +264,9 @@ function main() {
   if (emptied) console.log(`  finalize: 빈 폴더 ${emptied}개 지움 / 空フォルダ ${emptied} 個を削除`);
   console.log(`  finalize: 페이지 ${pages}장 · 걷어낸 스크립트 ${removed}개 · 지운 파일 ${gone}개 · 남은 파일 ${total}개`);
   console.log(`  finalize: ページ ${pages} · 除去スクリプト ${removed} · 削除ファイル ${gone} · 残りファイル ${total}`);
+  if (total > FILE_LIMIT * 0.95) {
+    console.error(`  [!!] 파일 ${total}개 — Cloudflare Pages 무료판 한도 ${FILE_LIMIT}개에 가깝거나 넘었습니다 / ファイル ${total} 個 — 上限 ${FILE_LIMIT} に近いか超過`);
+  }
   if (bad) {
     console.error(`  [!!] ${bad}장에 실행 스크립트가 남았습니다 / ${bad} ページに実行スクリプトが残りました`);
     process.exit(1);
