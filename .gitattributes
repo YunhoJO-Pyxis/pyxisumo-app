@@ -1,0 +1,8 @@
+# 줄 끝 맞추기 — Windows 에서 커밋해도 미니 PC(Linux)에서 그대로 돈다
+# 改行コードの統一 — Windows でコミットしてもミニ PC（Linux）でそのまま動く
+*.sh      text eol=lf
+gradlew   text eol=lf
+server/systemd/*  text eol=lf
+*.env.example text eol=lf
+*.bat     text eol=crlf
+*.jar     binary

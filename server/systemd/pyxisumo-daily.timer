@@ -1,0 +1,10 @@
+# 매일 05:40 (일본 시간). PC 가 꺼져 있었으면 켜진 뒤 한 번 / 毎日 05:40（日本時間）。PC が切れていたら起動後に一度
+[Unit]
+Description=PyxiSUMO daily update at 05:40 JST
+
+[Timer]
+OnCalendar=*-*-* 05:40:00 Asia/Tokyo
+Persistent=true
+
+[Install]
+WantedBy=timers.target

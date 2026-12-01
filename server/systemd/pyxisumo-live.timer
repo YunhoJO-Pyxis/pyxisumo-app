@@ -1,0 +1,12 @@
+# 10분마다 (대회 기간이 아니면 Java 가 바로 끝낸다) / 10分ごと（場所期間外なら Java がすぐ終える）
+[Unit]
+Description=PyxiSUMO live update every 10 minutes
+
+[Timer]
+OnCalendar=*:0/10
+AccuracySec=30s
+RandomizedDelaySec=60s
+Persistent=false
+
+[Install]
+WantedBy=timers.target

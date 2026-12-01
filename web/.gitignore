@@ -1,0 +1,19 @@
+# 내려받은 부품 / ダウンロードした部品
+node_modules/
+# Next.js 가 만드는 것 / Next.js が作るもの
+.next/
+out/
+*.tsbuildinfo
+# Java(export-site)가 만드는 자료 / Java（export-site）が作るデータ
+data/
+# 빌드 때마다 다시 만드는 것 (scripts/prebuild.ts) / ビルドごとに作り直すもの
+public/h2h/
+public/assets/ko/
+public/assets/ja/
+public/assets/en/
+public/live.json
+public/robots.txt
+public/CNAME
+public/ads.txt
+# 검사 결과 / 検査結果
+check-out/

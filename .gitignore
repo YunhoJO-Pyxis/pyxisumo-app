@@ -1,0 +1,8 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.env
+# 백업·상태 파일 / バックアップ・状態ファイル
+*.dump

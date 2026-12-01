@@ -1,0 +1,19 @@
+{
+ "DIVISION_BASE": {
+  "Makuuchi": 0,
+  "Juryo": 10000,
+  "Makushita": 20000,
+  "Sandanme": 40000,
+  "Jonidan": 60000,
+  "Jonokuchi": 80000,
+  "Banzukegai": 99000
+ },
+ "RANK_KIND_OFFSET": {
+  "Yokozuna": 0,
+  "Ozeki": 100,
+  "Sekiwake": 200,
+  "Komusubi": 300,
+  "Maegashira": 400,
+  "Numbered": 0
+ }
+}

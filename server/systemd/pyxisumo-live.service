@@ -1,0 +1,23 @@
+# 대회 중 결과 받기·공개 (10분마다) / 場所中の結果取得・公開（10分ごと）
+[Unit]
+Description=PyxiSUMO live — live update during basho
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=pyxisumo
+Group=pyxisumo
+WorkingDirectory=/opt/pyxisumo/app
+EnvironmentFile=/etc/pyxisumo/pyxisumo.env
+ExecStart=/bin/bash /opt/pyxisumo/app/server/cycle.sh live
+TimeoutStartSec=50min
+Nice=5
+# 보안: 권한 올리기 금지, /usr·/etc 쓰기 금지, 임시 폴더 따로 / 権限昇格禁止、/usr・/etc 書き込み禁止、一時フォルダ分離
+NoNewPrivileges=yes
+ProtectSystem=full
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

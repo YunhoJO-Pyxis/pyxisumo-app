@@ -1,0 +1,23 @@
+# 매일: (전환 기간) Supabase 복사 → 목록 갱신 → 공개 / 毎日: コピー → 一覧更新 → 公開
+[Unit]
+Description=PyxiSUMO daily — daily update
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=pyxisumo
+Group=pyxisumo
+WorkingDirectory=/opt/pyxisumo/app
+EnvironmentFile=/etc/pyxisumo/pyxisumo.env
+ExecStart=/bin/bash /opt/pyxisumo/app/server/cycle.sh daily
+TimeoutStartSec=2h
+Nice=5
+# 보안: 권한 올리기 금지, /usr·/etc 쓰기 금지, 임시 폴더 따로 / 権限昇格禁止、/usr・/etc 書き込み禁止、一時フォルダ分離
+NoNewPrivileges=yes
+ProtectSystem=full
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

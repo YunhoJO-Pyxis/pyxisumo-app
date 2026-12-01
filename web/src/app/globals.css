@@ -1,0 +1,1016 @@
+/* 사이트 전체 스타일 — 파이썬판 pyxisumo/site/theme.py 의 CSS 를 그대로 옮겼다.
+   サイト全体のスタイル — Python 版 theme.py の CSS をそのまま移した。 */
+:root {
+  --ground:      #F0F2EE;
+  --surface:     #FAFBF8;
+  --surface-2:   #E7EAE4;
+  --rule:        #D3D8CE;
+  --rule-strong: #B3BBAD;
+
+  --ink:   #141A20;
+  --ink-2: #4E5A63;
+  --ink-3: #78848C;
+
+  --indigo:      #1E3A5F;
+  --indigo-soft: #E2E8EE;
+  --vermilion:   #AE3227;
+  --vermilion-soft: #F6E6E3;
+  --clay:        #8E6234;
+  --clay-soft:   #F3EADE;
+  --moss:        #3F6449;
+  --moss-soft:   #E3ECE4;
+  --purple:      #6B4A7A;
+
+  --shadow: 0 1px 2px rgba(20,26,32,.05), 0 10px 28px -14px rgba(20,26,32,.16);
+
+  --f-display: 'Noto Serif JP', 'Apple SD Gothic Neo', serif;
+  --f-body: 'IBM Plex Sans KR', -apple-system, 'Segoe UI', 'Malgun Gothic', sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #11151A; --surface: #191E24; --surface-2: #222932;
+    --rule: #2C343D; --rule-strong: #3E4853;
+    --ink: #E4E8E2; --ink-2: #A2AEB6; --ink-3: #77838C;
+    --indigo: #8FB4DA; --indigo-soft: #1C2836;
+    --vermilion: #E0786C; --vermilion-soft: #33201D;
+    --clay: #C79C6E; --clay-soft: #2C2317;
+    --moss: #84B08D; --moss-soft: #1B2820;
+    --purple: #B292C2;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #11151A; --surface: #191E24; --surface-2: #222932;
+  --rule: #2C343D; --rule-strong: #3E4853;
+  --ink: #E4E8E2; --ink-2: #A2AEB6; --ink-3: #77838C;
+  --indigo: #8FB4DA; --indigo-soft: #1C2836;
+  --vermilion: #E0786C; --vermilion-soft: #33201D;
+  --clay: #C79C6E; --clay-soft: #2C2317;
+  --moss: #84B08D; --moss-soft: #1B2820;
+  --purple: #B292C2;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+}
+
+* { box-sizing: border-box; }
+
+/* hidden 속성은 브라우저 기본값이 display:none 이지만, 그 요소에 display 를
+   따로 지정해 두면(.bz-row 의 grid 처럼) 기본값이 밀려서 **숨겨지지 않는다.**
+   단추로 걸러 낼 때 el.hidden=true 를 걸어도 화면이 그대로였던 이유다. */
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--ground); color: var(--ink);
+  font-family: var(--f-body); font-size: 16px; line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; }
+
+.wrap { max-width: 1000px; margin: 0 auto; padding-inline: 20px; }
+
+/* ── 머리말 ─────────────────────────── */
+.site-head {
+  background: var(--surface); border-bottom: 1px solid var(--rule);
+  position: sticky; top: 0; z-index: 10;
+}
+.site-head .wrap {
+  display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap;
+  padding-block: 14px;
+}
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.brand b {
+  font-family: var(--f-display); font-weight: 900; font-size: 1.25rem;
+  color: var(--ink); letter-spacing: -.01em;
+}
+.brand span {
+  font-family: var(--f-mono); font-size: .66rem; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+/* 간격 14px · 글씨 .9rem — 예측 탭 이름이 '반즈케 예측 (2026년 11월 바쇼)' 로
+   길어지면서 18px 로는 PC 에서 마지막 탭 하나만 둘째 줄로 떨어졌다. */
+.site-nav { display: flex; gap: 4px 14px; flex-wrap: wrap; margin-left: auto; }
+.site-nav a {
+  color: var(--ink-2); text-decoration: none; font-size: .9rem; font-weight: 500;
+  padding: 3px 0; border-bottom: 2px solid transparent;
+}
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current="page"] {
+  color: var(--ink); border-bottom-color: var(--vermilion);
+}
+
+/* ── 언어 고르기 ─────────────────────
+   탭(.site-nav)과 같은 줄에 두되 모양을 다르게 한다. 같은 모양이면
+   '한국어' 가 페이지 이름처럼 보여, 누르면 무엇이 달라지는지 알 수 없다.
+   좁은 화면에서는 탭이 두 줄이 되므로 margin-left:auto 를 풀고 줄을 넘긴다. */
+/* 설정 두 개(언어 · 화면 밝기)를 한 덩어리로 묶어 오른쪽 끝에 붙인다.
+   따로 두면 머리말이 줄을 넘길 때 둘 사이가 28px(머리말 gap)만큼 벌어져
+   서로 남남으로 보인다. 묶어 두면 '여기가 설정 자리' 로 읽힌다. */
+.head-tools {
+  display: flex; align-items: center; gap: 8px; margin-left: auto;
+}
+.lang-switch {
+  display: flex; align-items: center; gap: 1px;
+  border: 1px solid var(--rule); border-radius: 3px; overflow: hidden;
+  background: var(--rule);
+}
+.lang-switch a {
+  padding: 3px 9px; font-size: .78rem; font-weight: 500; line-height: 1.5;
+  color: var(--ink-2); text-decoration: none; background: var(--surface);
+  white-space: nowrap;
+}
+.lang-switch a:hover { color: var(--ink); background: var(--surface-2); }
+.lang-switch a.is-on {
+  color: var(--surface); background: var(--indigo); font-weight: 600;
+}
+:root[data-theme="dark"] .lang-switch a.is-on { color: #11151A; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .lang-switch a.is-on { color: #11151A; }
+}
+
+/* ── 이름의 유래 (첫 화면 맨 아래) ─────────
+   반즈케를 보러 온 사람의 길을 막지 않아야 한다. 그래서 표 아래 끝에 두고,
+   글자도 본문보다 한 단계 작고 흐리게 한다 — 읽고 싶은 사람만 읽는 자리다.
+   왼쪽 세로줄은 '본문이 아니라 곁들이는 이야기' 라는 표시다. */
+.name-note {
+  margin: 56px 0 0; padding: 4px 0 4px 18px;
+  border-left: 2px solid var(--rule-strong);
+  color: var(--ink-2); font-size: .92rem;
+}
+.name-note h2 {
+  font-family: var(--f-display); font-weight: 700; font-size: .95rem;
+  margin: 0 0 10px; padding: 0; border: 0; color: var(--ink);
+}
+.name-note p { margin: 0 0 10px; max-width: 62ch; }
+.name-note p:last-child { margin-bottom: 0; }
+
+/* ── 화면 밝기 고르기 ─────────────────────
+   기본값은 '보는 사람의 기기 설정을 따라간다' 이고, 이 단추는 그것을
+   덮어쓰는 장치다 (시스템 → 밝게 → 어둡게 순환).
+
+   기본을 display:none 으로 두는 것이 요점이다. 이 단추는 자바스크립트가
+   있어야 움직이므로, 꺼져 있는 브라우저에서는 **눌러도 아무 일이 없는
+   단추**가 남는다. 그건 고장으로 보인다. assets/theme.js 가 <html> 에
+   has-js 를 붙이고 나서야 나타나게 한다 — 그 스크립트는 <head> 에서
+   본문보다 먼저 돌므로, 첫 그림부터 단추가 제자리에 있다.
+
+   min-width 는 글자가 바뀔 때 단추 폭이 들썩이지 않게 한다
+   ('○ Light' 와 '● Dark' 는 길이가 다르다). */
+.theme-switch { display: none; }
+:root.has-js .theme-switch {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 5.8em;
+  padding: 4px 9px; font-family: inherit; font-size: .78rem;
+  font-weight: 500; line-height: 1.5;
+  color: var(--ink-2); background: var(--surface);
+  border: 1px solid var(--rule); border-radius: 3px;
+  cursor: pointer; white-space: nowrap;
+}
+:root.has-js .theme-switch:hover {
+  color: var(--ink); background: var(--surface-2);
+}
+
+@media (max-width: 640px) {
+  /* 탭이 9개라 휴대폰에서는 세 줄이 된다. 그 머리말이 위에 붙박여 있으면
+     화면의 40% 를 늘 가린다 — 좁은 화면에서는 본문과 함께 올라가게 둔다. */
+  .site-head { position: static; }
+  .site-head .wrap { gap: 10px 14px; }
+  .head-tools { margin-left: 0; order: 1; }
+  .site-nav { order: 2; width: 100%; margin-left: 0; }
+}
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--indigo); outline-offset: 2px;
+}
+
+/* ── 페이지 제목 ────────────────────── */
+.page-head { padding-block: 40px 26px; border-bottom: 2px solid var(--ink); }
+.eyebrow {
+  font-family: var(--f-mono); font-size: .7rem; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--ink-3); margin: 0 0 12px;
+}
+/* 제목 위 작은 주색 막대 — 도효의 붉은 술(房)에서. 장식은 이것 하나뿐이다. */
+.eyebrow::before {
+  content: ""; display: inline-block; width: 18px; height: 3px; margin-right: 10px;
+  background: var(--vermilion); vertical-align: middle;
+}
+.page-head h1 {
+  font-family: var(--f-display); font-weight: 900;
+  font-size: clamp(1.6rem, 4.5vw, 2.4rem); line-height: 1.25;
+  margin: 0; text-wrap: balance;
+}
+.page-head .sub { margin: 10px 0 0; color: var(--ink-2); max-width: 64ch; }
+
+.status-pill {
+  display: inline-block; font-family: var(--f-mono); font-size: .68rem;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: 2px 9px; border-radius: 2px; vertical-align: .18em; margin-left: 10px;
+}
+.st-upcoming { background: var(--indigo-soft); color: var(--indigo); }
+.st-ongoing  { background: var(--vermilion-soft); color: var(--vermilion); }
+.st-finished { background: var(--surface-2); color: var(--ink-3); }
+
+main { padding-block: 30px 72px; }
+h2 {
+  font-family: var(--f-display); font-weight: 700; font-size: 1.2rem;
+  margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+h2:first-child { margin-top: 0; }
+p { margin: 0 0 14px; max-width: 68ch; }
+a { color: var(--indigo); text-underline-offset: 2px; }
+
+/* ── 반즈케 표 (東西 대칭) ──────────── */
+.banzuke { border: 1px solid var(--rule); background: var(--surface); margin: 0 0 26px; }
+.bz-head, .bz-row {
+  display: grid; grid-template-columns: 1fr 116px 1fr; align-items: stretch;
+}
+.bz-head > div {
+  background: var(--surface-2); border-bottom: 1px solid var(--rule);
+  padding: 9px 16px; font-family: var(--f-mono); font-size: .68rem;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2);
+}
+.bz-head .c { text-align: center; }
+.bz-row { border-bottom: 1px solid var(--rule); }
+/* 줄무늬 — 긴 반즈케에서 동·서 두 칸이 같은 자리라는 것이 눈으로 따라가진다
+   (기록 사이트의 표가 대개 이렇게 한다). 아주 옅게. */
+.bz-row:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 45%, var(--surface)); }
+.bz-row:nth-child(even):hover { background: var(--surface-2); }
+.bz-row:last-child { border-bottom: none; }
+.bz-row:hover { background: var(--surface-2); }
+
+.bz-side { padding: 8px 16px; display: flex; flex-direction: column; gap: 0; min-width: 0; }
+.bz-side.w { align-items: flex-end; text-align: right; }
+.bz-side.empty { opacity: .3; }
+.bz-name { font-weight: 600; font-size: .98rem; }
+.bz-name a { color: var(--ink); text-decoration: none; }
+.bz-name a:hover { text-decoration: underline; }
+.bz-ja { font-family: var(--f-display); font-size: .82rem; color: var(--ink-3); }
+.bz-heya { font-size: .76rem; color: var(--ink-3); }
+.bz-rec {
+  font-family: var(--f-mono); font-size: .8rem; font-variant-numeric: tabular-nums;
+  color: var(--ink-2); margin-top: 2px;
+}
+.bz-rec .kachi { color: var(--moss); font-weight: 500; }
+/* 날짜별 승패 줄 (星取). 글자 하나가 하루 — 고정폭이라야 세로로 날짜가 맞는다.
+   5일마다 한 칸 띄운다. ○● 만으로 뜻이 통하므로 색은 넣지 않는다. */
+.bz-hoshi {
+  display: block; font-family: var(--f-mono); font-size: .78rem; line-height: 1.35;
+  letter-spacing: .02em; color: var(--ink-2); white-space: pre; margin-top: 1px;
+}
+.bz-hoshi i {
+  font-style: normal; cursor: help; border-radius: 3px;
+  display: inline-block; position: relative; transition: transform .12s ease;
+}
+/* 마우스를 올리면(휴대폰은 누르면) 그 칸만 크게 — 줄 높이는 그대로라 옆 줄이 밀리지 않는다 */
+.bz-hoshi i:hover, .bz-hoshi i.is-on {
+  transform: scale(1.9); z-index: 2;
+  background: var(--surface); color: var(--ink);
+  box-shadow: 0 1px 4px rgba(0,0,0,.25);
+}
+.hoshi-pop {
+  position: fixed; z-index: 50; max-width: min(320px, calc(100vw - 24px));
+  background: var(--ink); color: var(--surface); font-size: .82rem; line-height: 1.4;
+  padding: 6px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  pointer-events: none;
+}
+.bz-rec .make  { color: var(--vermilion); }
+
+.bz-rank {
+  background: var(--surface-2); border-inline: 1px solid var(--rule);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 8px 4px; text-align: center;
+}
+.bz-rank .k {
+  font-family: var(--f-display); font-weight: 700; font-size: .8rem;
+  line-height: 1.25; color: var(--ink);
+}
+.bz-rank .n {
+  font-family: var(--f-mono); font-size: .72rem; color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+/* 화면에는 안 보이지만 읽어 주는 프로그램에는 남는 글 (검색 칸 이름표 등).
+   display:none 으로 숨기면 읽어 주지도 않으므로 이렇게 치운다. */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+.rk-yokozuna .k { color: var(--vermilion); }
+/* 마에가시라는 색을 따로 주지 않는다 — 수가 가장 많아 색을 넣으면 표가
+   시끄러워진다. 기본 글자색을 쓴다는 뜻으로 적어 둔다. */
+.rk-maegashira .k { color: var(--ink); }
+/* 선수 페이지가 없는 사람 (마쿠시타가 쥬료 취조에 올라온 경우 등).
+   링크가 아니므로 밑줄도 색도 없이, 옆 이름들과 같은 글씨로 보인다. */
+.rk-nopage { color: inherit; }
+/* 선수 페이지 — 대회별 대전 펼쳐 보기 (자바스크립트 없이 <details> 로) */
+.hb-row > td { padding: 0 0 10px; }
+.hb-row summary {
+  cursor: pointer; font-size: .82rem; color: var(--ink-2);
+  padding: 4px 0; list-style-position: inside;
+}
+.hb { list-style: none; margin: 6px 0 0; padding: 0; }
+.hb li {
+  display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+  padding: 3px 0; font-size: .86rem; border-top: 1px solid var(--rule);
+}
+.hb-day { color: var(--ink-3); font-size: .78rem; min-width: 4.2em; }
+.hb-kim { color: var(--ink-3); font-size: .78rem; }
+.hb-more { margin: 8px 0 0; font-size: .8rem; }
+.rk-ozeki .k    { color: var(--clay); }
+.rk-sekiwake .k { color: var(--indigo); }
+.rk-komusubi .k { color: var(--moss); }
+.rk-juryo .k    { color: var(--purple); }
+/* 마쿠시타는 관취(십량 이상)가 아니다 — 월급도 없고 대전도 15일이 아니라
+   7일이다. 그 차이가 표에서도 보이도록 한 단계 흐리게 둔다. 위와 같은
+   색을 주면 쥬료와 나란히 서서 같은 자격처럼 읽힌다. */
+.rk-makushita .k { color: var(--ink-3); }
+.rk-sandanme .k, .rk-jonidan .k, .rk-jonokuchi .k { color: var(--ink-3); }
+
+.div-break {
+  background: var(--ink); color: var(--ground);
+  font-family: var(--f-display); font-weight: 700; font-size: .82rem;
+  letter-spacing: .1em; padding: 7px 16px; text-align: center;
+}
+:root[data-theme="dark"] .div-break { color: #11151A; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .div-break { color: #11151A; }
+}
+
+@media (max-width: 640px) {
+  .bz-head { display: none; }
+  /* 지위를 맨 위로 올린다. 그리드 순서 그대로 두면
+     '東 선수 → 지위 → 西 선수' 가 되어 어느 쪽 지위인지 헷갈린다. */
+  .bz-row { display: flex; flex-direction: column; }
+  .bz-rank {
+    order: -1;
+    border-inline: none; border-bottom: 1px solid var(--rule);
+    flex-direction: row; gap: 8px; align-items: baseline;
+    justify-content: flex-start; padding: 6px 16px;
+  }
+  .bz-side { padding-block: 7px; }
+  .bz-side.w { align-items: flex-start; text-align: left; }
+  .bz-side::before {
+    content: attr(data-side); font-family: var(--f-mono); font-size: .62rem;
+    letter-spacing: .14em; color: var(--ink-3);
+  }
+  .bz-side.empty { display: none; }
+  .bz-row + .bz-row .bz-rank { border-top: 1px solid var(--rule); }
+}
+
+.race-now h2 { font-size: 1.05rem; }
+.race-links { display: flex; gap: 18px; flex-wrap: wrap; margin: -14px 0 24px; font-size: .88rem; }
+.race-links a { text-decoration: none; font-weight: 600; }
+/* ── 우승 경쟁 (優勝争い) ───────────────
+   단마다 카드 하나. 선두 줄은 주색 꼬리표, 그 아래는 '1패 차 · 2패 차'.
+   대회가 끝나면 같은 자리에 우승자와 삼상이 선다. */
+.race { margin: 0 0 30px; }
+.race-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.race-card { background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--ink); }
+.race-div {
+  font-family: var(--f-display); font-weight: 700; font-size: .95rem;
+  padding: 10px 16px 8px; border-bottom: 1px solid var(--rule);
+}
+.race-div span { font-weight: 400; font-size: .8rem; color: var(--ink-3); margin-left: 8px; }
+.race-list { list-style: none; margin: 0; padding: 0; }
+.race-grp { padding: 10px 16px; border-bottom: 1px solid var(--rule); }
+.race-grp:last-child { border-bottom: none; }
+.race-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 3px; }
+.race-tag {
+  display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .04em;
+  padding: 1px 7px; border: 1px solid var(--rule-strong); color: var(--ink-2);
+  border-radius: 2px; white-space: nowrap;
+}
+.race-grp.is-lead .race-tag, .race-tag.is-champ {
+  background: var(--vermilion); border-color: var(--vermilion); color: #fff;
+}
+.race-rec { font-family: var(--f-mono); font-size: .86rem; font-weight: 600;
+            font-variant-numeric: tabular-nums; }
+.race-grp.is-lead .race-rec { font-size: 1rem; }
+.race-names { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: .9rem; }
+.race-who { white-space: nowrap; }
+.race-who a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.race-who a:hover { text-decoration: underline; }
+.race-rk { font-size: .74rem; color: var(--ink-3); margin-right: 5px; font-weight: 400; }
+.race-more { font-size: .8rem; color: var(--ink-3); }
+.race-champ { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 14px 16px; }
+.race-champ .race-who a { font-size: 1.15rem; font-family: var(--f-display); }
+.race-prizes { list-style: none; margin: 0; padding: 4px 16px 12px; display: grid; gap: 5px;
+               border-top: 1px solid var(--rule); padding-top: 10px; font-size: .88rem; }
+.race-prizes li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.race-prizes a { color: var(--ink); text-decoration: none; font-weight: 600; }
+@media (max-width: 640px) { .race-grid { grid-template-columns: 1fr; } }
+
+/* ── 카드 그리드 ────────────────────── */
+.grid {
+  display: grid; gap: 1px; background: var(--rule);
+  border: 1px solid var(--rule); margin: 0 0 26px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+.grid > * { background: var(--surface); padding: 16px 18px; }
+.stat .k {
+  font-family: var(--f-mono); font-size: .66rem; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--ink-3); display: block;
+}
+.stat .v {
+  font-family: var(--f-display); font-weight: 700; font-size: 1.5rem;
+  font-variant-numeric: tabular-nums; line-height: 1.3;
+}
+.stat .d { font-size: .8rem; color: var(--ink-2); }
+
+.stat .v.v-sm { font-size: 1.15rem; }
+/* 선수 요약 카드 — 칸마다 따로 선 카드. 개수가 매번 달라(우승·삼상은 있을 때만)
+   격자로 두면 마지막 줄에 빈칸이 회색으로 남는다. */
+.profile-grid { display: flex; flex-wrap: wrap; gap: 8px; background: none; border: none; }
+.profile-grid > .stat { flex: 1 1 160px; border: 1px solid var(--rule); }
+.profile-grid .stat .d { display: block; }
+.stat.is-gold .v { color: var(--clay); }
+
+/* ── 선수 페이지 — 지위 변화 그래프 ─────── */
+.rank-chart { margin: 0 0 28px; }
+.rc-plot {
+  position: relative; height: 210px; border: 1px solid var(--rule);
+  background: var(--surface); padding-left: 0;
+}
+.rc-plot svg { position: absolute; inset: 0 0 0 64px; width: calc(100% - 64px); height: 100%; display: block; }
+.rc-plot rect.b0 { fill: var(--surface); }
+.rc-plot rect.b1 { fill: var(--surface-2); }
+.rc-plot .ln { fill: none; stroke: var(--indigo); stroke-width: 1.6; vector-effect: non-scaling-stroke;
+               stroke-linejoin: round; opacity: .55; }
+.rc-dots { position: absolute; inset: 0 0 0 64px; }
+.rc-dots .d {
+  position: absolute; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px;
+  border-radius: 50%; cursor: default;
+}
+.rc-dots .d:hover { transform: scale(1.7); }
+.d.kk { background: var(--moss); }
+.d.mk { background: var(--vermilion); }
+.d.ev { background: var(--ink-2); }
+.d.ky { background: var(--rule-strong); }
+.rc-band {
+  position: absolute; left: 0; width: 64px; display: flex; align-items: center;
+  padding-left: 8px; font-size: .7rem; color: var(--ink-3); line-height: 1.1;
+  border-right: 1px solid var(--rule); overflow: hidden; word-break: keep-all;
+}
+.rc-tick {
+  position: absolute; right: 6px; transform: translateY(-50%);
+  font-size: .62rem; color: var(--ink-3); opacity: .8; pointer-events: none;
+  font-family: var(--f-mono);
+}
+.rc-tick::after {
+  content: ""; position: absolute; right: calc(100% + 4px); top: 50%;
+  width: 10px; border-top: 1px dashed var(--rule-strong);
+}
+.rc-x { position: relative; height: 20px; margin-left: 64px; font-family: var(--f-mono);
+        font-size: .68rem; color: var(--ink-3); }
+.rc-x span { position: absolute; transform: translateX(-50%); top: 3px; }
+.rc-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center;
+             font-size: .76rem; color: var(--ink-3); margin: 6px 0 0; }
+.rc-legend .d { display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+                margin-right: -8px; }
+.hist-tag {
+  display: inline-block; margin-left: 6px; font-family: var(--f-body); font-size: .68rem;
+  font-weight: 600; padding: 0 6px; border: 1px solid var(--rule-strong); border-radius: 2px;
+  color: var(--ink-2); vertical-align: 1px;
+}
+.hist-tag.is-yusho { background: var(--clay); border-color: var(--clay); color: #fff; }
+td.num .kachi { color: var(--moss); }
+td.num .make  { color: var(--vermilion); }
+
+/* ── 목록 카드 ──────────────────────── */
+.cards { display: grid; gap: 12px; margin: 0 0 26px;
+         grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.card {
+  background: var(--surface); border: 1px solid var(--rule);
+  padding: 15px 17px; text-decoration: none; color: inherit; display: block;
+}
+.card:hover { border-color: var(--rule-strong); box-shadow: var(--shadow); }
+.card .t { font-weight: 600; font-size: 1rem; margin-bottom: 2px; }
+.card .ja { font-family: var(--f-display); font-size: .84rem; color: var(--ink-3); }
+.card .m { font-size: .8rem; color: var(--ink-2); margin-top: 7px; }
+.card .links { display: flex; gap: 8px; margin-top: 9px; flex-wrap: wrap; }
+.chip {
+  font-family: var(--f-mono); font-size: .66rem; letter-spacing: .06em;
+  padding: 2px 7px; border: 1px solid var(--rule-strong); border-radius: 2px;
+  color: var(--ink-2); text-decoration: none;
+}
+.chip:hover { border-color: var(--indigo); color: var(--indigo); }
+
+/* ── 표 ─────────────────────────────── */
+.table-scroll { overflow-x: auto; border: 1px solid var(--rule); margin: 0 0 26px; }
+table { border-collapse: collapse; width: 100%; min-width: 520px;
+        background: var(--surface); font-size: .88rem; }
+/* 예측표는 열이 9개다. 폭을 억지로 맞추면 칸마다 글자가 쪼개지므로
+   최소 폭을 넉넉히 주고, 모자라면 가로로 스크롤시킨다. */
+table.wide { min-width: 0; }
+/* 열이 많은 표는 좌우 여백을 줄여 한 화면에 들어오게 한다.
+   그래도 좁으면 .table-scroll 이 가로로 스크롤한다 (본문은 안 밀린다). */
+table.wide th, table.wide td { padding: 9px 10px; }
+/* 예측 근거 — 지위 밑에 붙는 한 줄 설명 */
+td .basis {
+  margin-top: 3px; font-family: var(--f-body); font-size: .74rem;
+  font-weight: 400; color: var(--ink-3); white-space: normal; max-width: 160px;
+}
+th, td { padding: 9px 14px; text-align: left; border-bottom: 1px solid var(--rule);
+         vertical-align: top;
+         /* 한국어는 어절 단위로 끊는다. 이걸 안 주면 칸이 좁아질 때
+            '성 적 기 반 계 산' 처럼 한 글자씩 세로로 쪼개진다. */
+         word-break: keep-all; overflow-wrap: normal; }
+thead th {
+  background: var(--surface-2); font-family: var(--f-mono); font-weight: 500;
+  font-size: .68rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink-2); white-space: nowrap;
+}
+tbody tr:last-child td { border-bottom: none; }
+td.num { font-family: var(--f-mono); font-variant-numeric: tabular-nums;
+         white-space: nowrap; }
+td.name { font-weight: 500; white-space: nowrap; }
+
+/* 헤야 칸 — 한국어 / 한자를 두 줄로. 한 줄로 두면 좁은 표에서 세로로 쪼개진다 */
+td.heya { white-space: nowrap; line-height: 1.35; }
+td.heya .hy-ko { display: block; }
+td.heya .hy-ja {
+  display: block; font-family: var(--f-jp, inherit);
+  font-size: .78em; color: var(--ink-3);
+}
+td.name a { color: var(--ink); text-decoration: none; }
+td.name a:hover { text-decoration: underline; }
+
+/* ── 검색 ───────────────────────────── */
+.search-box { margin: 0 0 20px; }
+.search-box input {
+  width: 100%; font-family: var(--f-body); font-size: 1rem;
+  padding: 12px 15px; border: 1px solid var(--rule-strong);
+  background: var(--surface); color: var(--ink); border-radius: 2px;
+}
+.search-box .hint { font-size: .8rem; color: var(--ink-3); margin-top: 7px; }
+.search-empty { color: var(--ink-3); padding: 20px 0; }
+
+/* ── 오늘의 대전 (today.html) ──────────────
+   반즈케 표와 같은 뼈대 — 동 | 가운데 | 서. 단 이름 띠(.div-break)도 같은
+   것을 쓴다. 대전 하나가 한 줄이고, 이긴 쪽 이름만 진하게. */
+/* 날짜 단추 줄 — 고르기 단추(.jump)와 같은 테두리 단추. 15일이 한 줄에
+   다 보이고, 자료가 없는 날(모레 이후)은 흐린 글자로 자리만 남긴다.
+   대진표만 있고 아직 치르지 않은 날은 아래에 작은 점. */
+.tb-days { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.tb-day {
+  display: inline-block; padding: 5px 10px; font-size: .8rem; font-weight: 500;
+  border: 1px solid var(--rule-strong); border-radius: 2px; background: var(--surface);
+  color: var(--ink-2); text-decoration: none; white-space: nowrap; position: relative;
+}
+a.tb-day:hover { border-color: var(--indigo); color: var(--indigo); }
+.tb-day.is-on { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.tb-day.is-off { color: var(--ink-3); border-color: var(--rule); background: transparent; opacity: .6; }
+.tb-day.is-card::after {
+  content: ""; position: absolute; left: 50%; bottom: 2px; width: 4px; height: 4px;
+  margin-left: -2px; border-radius: 50%; background: var(--indigo);
+}
+.tb-day-now { font-weight: 600; margin-right: 6px; }
+@media (max-width: 640px) { .tb-day { padding: 5px 8px; font-size: .76rem; } }
+.tb-hint { font-size: .8rem; color: var(--ink-3); margin: 0 0 6px; word-break: keep-all; }
+.tb-count { font-family: var(--f-body); font-size: .8rem; font-weight: 400;
+            color: var(--ink-3); margin-left: 8px; }
+.tb-list { border: 1px solid var(--rule); background: var(--surface); margin: 0 0 22px; }
+.tb-row {
+  display: grid; grid-template-columns: 1fr minmax(118px, auto) 1fr;
+  align-items: stretch; border-bottom: 1px solid var(--rule);
+}
+.tb-row:last-child { border-bottom: none; }
+/* 한쪽은 두 줄 — 윗줄 '지위 [승]', 아랫줄 '이름 (한자)'. 동·서가 같은 모양이라
+   좌우 높이가 맞고, 가운데로 모아 두어 한쪽 이름이 길어도 균형이 무너지지 않는다. */
+.tb-side {
+  display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  padding: 9px 16px; min-width: 0;
+}
+.tb-side.w { align-items: flex-end; text-align: right; }
+.tb-top { display: flex; align-items: center; gap: 6px; }
+.tb-side.w .tb-top { flex-direction: row-reverse; }
+.tb-rank { font-size: .74rem; color: var(--ink-3); white-space: nowrap; }
+.tb-who { word-break: keep-all; line-height: 1.45; }
+.tb-name { font-weight: 500; }
+.tb-name a { color: var(--ink); text-decoration: none; }
+.tb-name a:hover { text-decoration: underline; }
+.tb-ja { font-size: .84rem; color: var(--ink-2); white-space: nowrap; }
+.tb-side.is-win .tb-name { font-weight: 700; }
+.tb-mid {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2px; padding: 8px 10px; background: var(--surface-2); text-align: center;
+}
+.tb-kim { font-size: .86rem; font-weight: 600; color: var(--ink); white-space: nowrap; }
+/* '역대 3–1' — 본문 글꼴로. 숫자용 글꼴(IBM Plex Mono)에는 한글이 없어서
+   '역 대' 처럼 글자 사이가 벌어져 보였다. 숫자 폭만 고르게 맞춘다. */
+.tb-rec { font-size: .72rem; color: var(--ink-3); white-space: nowrap;
+          font-variant-numeric: tabular-nums; }
+.tb-rec a { color: var(--indigo); text-decoration: none; }
+.tb-rec a:hover { text-decoration: underline; }
+/* '최신 결과 받기' 단추 — 스크립트가 있을 때만 보인다 */
+.tb-refresh { display: none; margin: .4rem 0 1rem; }
+:root.has-js .tb-refresh { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; }
+.tb-refresh-btn {
+  font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+  padding: .45rem .9rem; border-radius: 6px;
+  border: 1px solid var(--vermilion); background: var(--vermilion); color: #fff;
+}
+.tb-refresh-btn:hover { filter: brightness(1.08); }
+.tb-refresh-btn:disabled { opacity: .6; cursor: progress; }
+.tb-refresh-msg { font-size: .85rem; color: var(--ink-2); }
+.tb-refresh-note { flex-basis: 100%; margin: 0; font-size: .78rem; color: var(--ink-3); }
+.tb-row.is-fresh .tb-mid { background: var(--vermilion-soft); border-radius: 4px; }
+.tb-day { display: block; }
+/* 대전 꼬리표 — 우승 경쟁 · 금성 기회 · 7승 7패 … (가운데 칸 맨 아래) */
+.tb-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; margin-top: 3px; }
+.tb-badge {
+  font-size: .64rem; font-weight: 600; line-height: 1.5; padding: 0 6px;
+  border-radius: 2px; white-space: nowrap; border: 1px solid var(--rule-strong); color: var(--ink-2);
+}
+.tb-badge.b-race, .tb-badge.b-lead { background: var(--vermilion); border-color: var(--vermilion); color: #fff; }
+.tb-badge.b-kinboshi { background: var(--clay); border-color: var(--clay); color: #fff; }
+.tb-badge.b-decider { border-color: var(--moss); color: var(--moss); }
+.tb-badge.b-sanyaku { border-color: var(--indigo); color: var(--indigo); }
+.tb-feat { border-color: var(--vermilion); }
+/* 아래 단별 목록에서도 주목 대전은 왼쪽에 주색 줄 */
+.tb-row.is-feat { box-shadow: inset 3px 0 0 var(--vermilion); }
+.div-break.feat { background: var(--vermilion); color: #fff; }
+:root[data-theme="dark"] .div-break.feat { color: #11151A; }
+@media (max-width: 640px) {
+  .tb-row { grid-template-columns: 1fr 84px 1fr; }
+  .tb-side { padding: 8px 10px; }
+  .tb-ja { display: block; font-size: .76rem; color: var(--ink-3); }
+  .tb-kim { font-size: .78rem; white-space: normal; }
+  .tb-mid { padding: 6px 4px; }
+}
+
+/* ── 역대 상대전적 검색 (h2h.html) ─────────
+   **선수 검색 탭과 같은 옷**을 입힌다. 입력칸은 .search-box 를 그대로 쓰고
+   (같은 높이·테두리·✕), 안내 글은 칸 아래 같은 작은 글씨, 결과 머리는 선수
+   검색 결과와 같은 카드다. 한 사이트 안에서 '이름으로 찾는 칸' 이 두 가지
+   모양이면, 같은 일을 하는데도 다른 물건처럼 보인다.
+
+   '선수 1 [칸] vs 선수 2 [칸] [검색]' 한 줄. 좁은 화면에서는 칸이 한 줄씩
+   내려간다 — 두 칸을 억지로 나란히 두면 이름이 잘린다. */
+.h2h-form {
+  display: flex; align-items: center; gap: 10px 12px; flex-wrap: wrap;
+  margin: 0;
+}
+.h2h-pick.search-box { position: relative; flex: 1 1 260px; min-width: 0; margin: 0; }
+.h2h-vs {
+  font-family: var(--f-display); font-weight: 700; font-size: 1rem;
+  color: var(--ink-3);
+}
+/* 칸과 같은 높이·같은 테두리. 채운 단추는 이 사이트에 없으므로 쓰지 않는다
+   (고르기 단추·언어 단추와 같은 테두리 단추). */
+.h2h-go {
+  font-family: inherit; font-size: 1rem; font-weight: 600; cursor: pointer;
+  padding: 12px 22px; border: 1px solid var(--rule-strong); border-radius: 2px;
+  background: var(--surface); color: var(--ink);
+}
+.h2h-go:hover { border-color: var(--indigo); color: var(--indigo); }
+.h2h-hint { font-size: .8rem; color: var(--ink-3); margin: 7px 0 20px; }
+/* 한국어는 어절 단위로 끊는다. 이게 없으면 좁은 화면에서 '니쇼노 / 세키',
+   '이 / 름도' 처럼 낱말 한가운데가 잘린다 (표 칸에 이미 쓰는 것과 같은 규칙). */
+.h2h-hint, .h2h-card, .h2h-sum, .page-head .sub, .search-box .hint { word-break: keep-all; }
+
+/* 펼쳐지는 목록 — 한 줄이 선수 검색 카드의 세 줄을 옆으로 편 모양이다.
+   머리말(z-index 10)보다 위에 떠야 아래로 가려지지 않는다. */
+.h2h-list {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 20;
+  margin: 2px 0 0; padding: 4px 0; list-style: none;
+  max-height: 22rem; overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--rule-strong);
+  border-radius: 2px; box-shadow: var(--shadow);
+}
+.h2h-opt {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 12px; padding: 8px 15px; cursor: pointer; outline: none;
+  border-bottom: 1px solid var(--rule);
+}
+.h2h-opt:last-child { border-bottom: none; }
+.h2h-opt:hover, .h2h-opt:focus, .h2h-opt.is-active { background: var(--surface-2); }
+.h2h-opt.is-picked .h2h-name { color: var(--indigo); }
+.h2h-who { display: flex; align-items: baseline; gap: 9px; min-width: 0; }
+/* 아래 셋은 .card .t / .card .ja / .card .m 과 같은 글꼴·크기·색이다 */
+.h2h-name { font-weight: 600; font-size: 1rem; white-space: nowrap; }
+.h2h-sub {
+  font-family: var(--f-display); font-size: .84rem; color: var(--ink-3);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.h2h-rank { font-size: .8rem; color: var(--ink-2); white-space: nowrap; }
+.h2h-none { padding: 12px 15px; color: var(--ink-3); font-size: .9rem; }
+.h2h-out { min-height: 2rem; }
+
+/* 결과 머리 — 선수 검색 결과와 같은 카드 두 장 사이에 '–'.
+   카드 안에 승수만 하나 더 얹는다. 이긴 쪽 숫자만 붉게. */
+.h2h-head {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: stretch;
+  gap: 12px; margin: 0 0 10px;
+}
+.h2h-card.r { text-align: right; }
+.h2h-wins {
+  font-family: var(--f-mono); font-size: 2.2rem; font-weight: 500;
+  line-height: 1.1; color: var(--ink-3); margin-top: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.h2h-card.lead .h2h-wins { color: var(--vermilion); font-weight: 600; }
+.h2h-dash { align-self: end; font-size: 1.5rem; color: var(--ink-3); padding-bottom: 18px; }
+.h2h-sum { font-size: .85rem; color: var(--ink-2); margin: 0 0 18px; }
+.h2h-table td { vertical-align: middle; }
+.h2h-basho { white-space: nowrap; }
+.h2h-cell { white-space: nowrap; }
+.h2h-cell .h2h-r { margin-right: 6px; color: var(--ink-2); }
+.h2h-kim { white-space: nowrap; }
+.h2h-table tr.is-pending td { background: var(--indigo-soft); }
+@media (max-width: 640px) {
+  .h2h-vs { width: 100%; text-align: center; }
+  .h2h-go { width: 100%; }
+  .h2h-head { gap: 8px; }
+  .h2h-wins { font-size: 1.8rem; }
+  .h2h-rank { display: none; }
+  .h2h-card { padding: 13px 13px; }
+}
+
+/* ── 확신도 막대 ────────────────────── */
+.conf { display: flex; align-items: center; gap: 7px; }
+.conf-bar {
+  width: 42px; height: 5px; background: var(--surface-2);
+  border-radius: 3px; overflow: hidden; flex: none;
+}
+.conf-bar i { display: block; height: 100%; background: var(--indigo); }
+.conf span { font-family: var(--f-mono); font-size: .74rem; color: var(--ink-2); }
+
+/* ── 예상 반즈케 — 현재 반즈케와 같은 東|지위|西 뼈대 ──
+   칸 안에 예측만의 작은 줄이 붙는다: 직전 지위·성적 / 확신도·근거 / (발표 뒤) 실제.
+   작은 줄은 '오늘 상대' 한 줄(.bz-bout)과 같은 크기·같은 꼬리표(.bt-day)를 써서
+   사이트 안에서 한 가지 말투로 읽히게 한다. */
+.yz-one + .yz-one { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--rule); }
+.yz-line {
+  display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap;
+  font-size: .78rem; color: var(--ink-2); margin-top: 3px;
+}
+.bz-side.w .yz-line { justify-content: flex-end; }
+.yz-line .bz-rec { margin-top: 0; }
+.yz-why .conf { gap: 5px; align-self: center; }
+.yz-why .conf-bar { width: 34px; }
+.yz-basis { font-size: .74rem; color: var(--ink-3); word-break: keep-all; }
+.yz-none { color: var(--ink-3); }
+.yz-act { font-weight: 500; }
+@media (max-width: 640px) {
+  .bz-side.w .yz-line { justify-content: flex-start; }
+}
+
+/* ── 예상 반즈케: 반즈케 / 헤야별 탭 ──
+   헤야별은 고른 헤야의 선수만 지위 순서로 한 줄씩. 반즈케 탭의 칸과 같은
+   정보(직전 지위·성적, 확신도, 발표 뒤 실제)를 표로 늘어놓는다. */
+.yz-tabs { margin-bottom: 14px; position: static; }  /* 아래 단 고르기 막대만 따라온다 */
+.yz-pick { display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 4px 0 14px; font-size: .9rem; }
+.yz-pick select {
+  font: inherit; color: var(--ink); background: var(--ground);
+  border: 1px solid var(--rule); border-radius: 6px; padding: 6px 10px;
+  min-width: 14em; max-width: 100%;
+}
+.yz-heya h3 { margin: 6px 0 8px; font-size: 1.05rem; }
+/* 마쿠시타 상위의 쥬료 승진 조건 — 칸 안 한 줄과 구분선 아래 요약표 */
+.yz-promo { color: var(--purple); }
+.yz-promo .bt-day { color: var(--purple); border-color: currentColor; }
+.yz-promo-sum { padding: 14px 16px 4px; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.yz-promo-sum { display: block; }
+.yz-promo-sum > summary {
+  cursor: pointer; list-style: none; display: flex; align-items: center;
+  justify-content: space-between; gap: 10px; padding: 2px 0 10px; font-weight: 700;
+}
+.yz-promo-sum > summary::-webkit-details-marker { display: none; }
+.yz-promo-sum > summary .more {
+  font-size: .78rem; font-weight: 600; color: var(--indigo); white-space: nowrap;
+  border: 1px solid var(--rule-strong); padding: 4px 10px;
+}
+.yz-promo-sum > summary .more::after { content: " ▾"; }
+.yz-promo-sum[open] > summary .more::after { content: " ▴"; }
+.yz-promo-sum > summary .c, .yz-promo-sum[open] > summary .o { display: none; }
+.yz-promo-sum[open] > summary .c { display: inline; }
+.yz-promo-sum > summary:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+.yz-promo-sum .table-scroll { margin-bottom: 12px; }
+.yz-promo-sum td { font-size: .86rem; }
+.yz-promo-sum td.cond { color: var(--purple); }
+@media (max-width: 640px) {
+  .yz-promo-sum { padding: 12px 10px 2px; }
+  .yz-promo-sum th, .yz-promo-sum td { padding: 7px 8px; }
+  .yz-promo-sum td.cond { min-width: 9em; }
+}
+.yz-heya h3 span { color: var(--ink-3); font-weight: 400; font-size: .85rem; margin-left: 6px; }
+.yz-heya td.rk { white-space: nowrap; font-weight: 600; }
+.yz-heya td .sub { display: block; color: var(--ink-3); font-size: .78rem; }
+.yz-heya .conf { display: inline-flex; gap: 5px; align-items: center; }
+.yz-heya .conf-bar { width: 34px; }
+@media (max-width: 640px) {
+  .yz-heya table { font-size: .82rem; }
+  .yz-heya th, .yz-heya td { padding: 7px 8px; }
+  .yz-heya .bz-rec { display: block; }
+}
+
+.move-up   { color: var(--moss); }
+.move-down { color: var(--vermilion); }
+.hit { color: var(--indigo); font-weight: 600; }
+
+/* 은퇴 표시 — 현역과 한눈에 구분되게 하되, 이름을 가리지는 않는다 */
+.tag-retired {
+  display: inline-block;
+  margin-left: .4em;
+  padding: .1em .45em;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--surface-2);
+  color: var(--ink-3);
+  font-size: .68em;
+  font-weight: 500;
+  vertical-align: middle;
+  letter-spacing: .02em;
+}
+.card.is-retired .t { color: var(--ink-2); }
+.move-flat { color: var(--ink-3); }
+
+/* ── 알림 ───────────────────────────── */
+.note {
+  border-left: 3px solid var(--clay); background: var(--clay-soft);
+  padding: 13px 17px; margin: 0 0 22px; font-size: .9rem; color: var(--ink-2);
+}
+.note.go { border-left-color: var(--moss); background: var(--moss-soft); }
+.note.ok { border-left-color: var(--indigo); background: var(--indigo-soft); }
+.note strong { color: var(--ink); }
+.note :last-child { margin-bottom: 0; }
+
+/* ── 바로가기 단추 ──────────────────── */
+.jumpbar {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  position: sticky; top: 0; z-index: 5;
+  padding: 10px 0; margin: 0 0 18px;
+  background: var(--ground); border-bottom: 1px solid var(--rule);
+}
+.jump {
+  display: inline-flex; align-items: baseline; gap: 6px;
+  padding: 7px 14px; border: 1px solid var(--rule-strong);
+  background: var(--surface); color: var(--ink);
+  font-size: .84rem; font-weight: 600; text-decoration: none;
+}
+.jump span { font-family: var(--f-display); font-weight: 400;
+             font-size: .76rem; color: var(--ink-3); }
+.jump:hover { border-color: var(--indigo); color: var(--indigo); }
+button.jump { cursor: pointer; font-family: inherit; }
+button.jump.is-on {
+  background: var(--ink); color: var(--ground); border-color: var(--ink);
+}
+button.jump.is-on span { color: var(--ground); opacity: .7; }
+:root[data-theme="dark"] button.jump.is-on,
+:root[data-theme="dark"] button.jump.is-on span { color: #11151A; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) button.jump.is-on,
+  :root:not([data-theme="light"]) button.jump.is-on span { color: #11151A; }
+}
+
+/* 헤야 카드의 일문 줄 */
+.card .mon {
+  font-size: .76rem; color: var(--indigo); margin-top: 5px; font-weight: 500;
+}
+.card .mon span { font-family: var(--f-display); color: var(--ink-3); font-weight: 400; }
+.card .mon.unknown { color: var(--ink-3); font-weight: 400; }
+/* 고정된 단추 줄에 가려지지 않도록 목적지를 조금 내린다 */
+.div-break, h2[id] { scroll-margin-top: 58px; }
+
+/* ── 휴장 표시 ──────────────────────── */
+.bz-kyujo {
+  display: inline-block; margin-left: .45em; padding: .05em .45em;
+  background: var(--clay-soft); color: var(--clay);
+  font-size: .68rem; font-weight: 600; vertical-align: .08em;
+}
+
+/* ── 자료 기준 시각 줄 ───────────────
+   화면은 스스로 새로 고치지 않는다. 점은 '대회가 진행 중' 이라는 표시일
+   뿐이고, 깜빡이던 애니메이션도 뺐다 — 뭔가 움직이고 있다는 인상을 주면
+   기다리면 바뀌는 줄 알게 된다. 실제로는 새로고침해야 바뀐다. */
+.live-bar {
+  display: flex; align-items: center; gap: 8px;
+  font-size: .82rem; color: var(--ink-2); margin: 0 0 16px;
+}
+.live-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--vermilion); flex: none;
+}
+
+/* ── 반즈케 안의 '오늘 상대' 한 줄 ──── */
+.bz-note {
+  font-size: .84rem; color: var(--ink-2); margin: 0 0 14px; max-width: 70ch;
+}
+.bz-note strong { color: var(--ink); }
+/* 안내문이 '발표됩니 / 다', '붙 / 어' 처럼 낱말 가운데서 끊기지 않게 */
+.note p, .bz-note { word-break: keep-all; }
+/* keep-all 은 **한국어 띄어쓰기**를 믿는 설정이다. 일본어는 띄어 쓰지 않으므로
+   keep-all 이면 한 문장 전체가 끊을 곳이 없는 한 덩어리가 되어, 좁은 화면에서
+   가로로 삐져나간다 (조노쿠치 신입 안내문에서 휴대폰 화면이 488px 로 밀렸다).
+   일본어 화면에서는 보통 줄바꿈으로 되돌린다. */
+html:lang(ja) * { word-break: normal !important; line-break: strict; }
+.bz-bout {
+  font-size: .78rem; color: var(--ink-2); margin-top: 3px;
+  display: flex; align-items: baseline; gap: 5px; flex-wrap: wrap;
+}
+.bz-side.w .bz-bout { justify-content: flex-end; }
+.bz-bout a { color: var(--indigo); text-decoration: none; font-weight: 500; }
+.bz-bout a:hover { text-decoration: underline; }
+.bt-day {
+  font-family: var(--f-mono); font-size: .64rem; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); padding: 0 4px;
+}
+.bt-win, .bt-lose, .bt-pending {
+  font-size: .68rem; font-weight: 600; padding: .05em .4em;
+}
+.bt-win  { background: var(--moss-soft); color: var(--moss); }
+/* 다크 모드에서 ink-3 는 surface-2 위에서 거의 안 보였다 — 한 단계 진하게 */
+.bt-lose { background: var(--surface-2); color: var(--ink-2); }
+.bt-pending { background: var(--indigo-soft); color: var(--indigo); font-weight: 500; }
+.bt-rec {
+  font-family: var(--f-mono); font-size: .7rem; color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.bt-rec b { color: var(--ink-2); font-weight: 600; }
+
+/* 상대의 지위 — 이름 바로 뒤에 괄호로 붙는다.
+   이름보다 흐리게 두어 '누구' 가 먼저 읽히고 '어느 자리' 가 뒤따르게 한다.
+   gap 을 -2px 로 당기는 것은 이름과 괄호를 한 덩어리로 붙이기 위해서다
+   (.bz-bout 이 flex 라 그냥 두면 이름과 5px 떨어져 남의 말처럼 보인다). */
+.bt-rank { color: var(--ink-3); font-size: .72rem; margin-left: -2px; }
+
+/* ── 결정수 목록 ────────────────────── */
+.km-h {
+  font-family: var(--f-display); font-weight: 700; font-size: 1rem;
+  margin: 26px 0 2px; display: flex; align-items: baseline; gap: 8px;
+}
+.km-h span { font-size: .8rem; color: var(--ink-3); font-weight: 400; }
+.km-why { margin: 0 0 12px !important; }
+.km-list {
+  display: grid; gap: 1px; background: var(--rule);
+  border: 1px solid var(--rule); margin: 0 0 8px;
+}
+.km { background: var(--surface); padding: 10px 14px;
+      display: grid; grid-template-columns: 190px 1fr; gap: 14px; }
+.km-n { font-weight: 600; font-size: .92rem; }
+.km-ja { display: block; font-family: var(--f-display); font-weight: 400;
+         font-size: .78rem; color: var(--ink-3); }
+.km-d { color: var(--ink-2); font-size: .9rem; }
+@media (max-width: 640px) {
+  .km { grid-template-columns: 1fr; gap: 3px; }
+  .km-ja { display: inline; margin-left: 6px; }
+}
+
+/* ── 기초 지식 ──────────────────────── */
+.g-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 34px; }
+.g-sec { margin: 0 0 40px; scroll-margin-top: 20px; }
+.g-sec h2 {
+  font-family: var(--f-display); font-weight: 700; font-size: 1.28rem;
+  margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+.g-table td:first-child { font-weight: 600; white-space: nowrap; }
+.g-table td:nth-child(2) { font-family: var(--f-display); color: var(--ink-3); }
+.g-foot { font-size: .8rem; color: var(--ink-3); margin: -16px 0 26px; }
+.g-dl { margin: 0 0 18px; }
+.g-dl dt {
+  font-weight: 600; margin-top: 16px;
+  display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+}
+.g-dl dt:first-child { margin-top: 0; }
+.g-dl dd {
+  margin: 4px 0 0; padding-left: 13px;
+  border-left: 2px solid var(--rule); color: var(--ink-2); max-width: 68ch;
+}
+.g-ja {
+  font-family: var(--f-display); font-weight: 400;
+  font-size: .84rem; color: var(--ink-3);
+}
+.g-src { margin: 0; padding-left: 20px; color: var(--ink-2); font-size: .9rem; }
+.g-src li { margin-bottom: 5px; }
+
+/* ── 꼬리말 ─────────────────────────── */
+.site-foot {
+  border-top: 1px solid var(--rule); background: var(--surface);
+  padding-block: 26px 40px; font-size: .82rem; color: var(--ink-3);
+}
+.site-foot p { max-width: 70ch; margin-bottom: 8px; }
+.site-foot a { color: var(--ink-2); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ── 광고 자리 / 広告枠 (PYXISUMO_ADS=placeholder 로 빌드할 때만 HTML 에 나온다) ──
+   높이를 먼저 잡아 두면 광고가 늦게 떠도 본문이 밀리지 않는다.
+   高さを先に確保すれば、広告が遅れて出ても本文が押し下げられない。 */
+.ad-slot {
+  display: flex; align-items: center; justify-content: center;
+  margin-block: 28px; border: 1px dashed var(--rule); border-radius: 6px;
+  color: var(--ink-3); font-size: .74rem; letter-spacing: .08em;
+}
+.ad-slot--top { min-height: 90px; }
+.ad-slot--bottom { min-height: 250px; }
+@media (max-width: 640px) {
+  .ad-slot--top { min-height: 100px; }
+}
+
+/* 진짜 광고 — 점선 없이, 위에 '광고' 표시 / 本物の広告 — 点線なし、上に「広告」表示 */
+.ad-slot.ad-live { display: block; border: 0; min-height: 0; text-align: center; }
+.ad-slot .ad-label { display: block; margin-bottom: 4px; font-size: .68rem; color: var(--ink-3); letter-spacing: .08em; }
+.site-foot .foot-links a { color: inherit; }

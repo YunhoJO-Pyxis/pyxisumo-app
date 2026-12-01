@@ -1,0 +1,21 @@
+# kind	input	expected — 파이썬 build.py 가 만든 정답 / Python が作った正解
+domain		
+domain	https://www.PyxiSUMO.com/	www.pyxisumo.com
+domain	 pyxisumo.jp 	pyxisumo.jp
+domain	http://sumo.example.co.jp//	sumo.example.co.jp
+domain	localhost	
+domain	pyxi sumo.com	
+domain	a/b.com/x	
+domain	-bad.com	
+domain	x.y	
+domain	PyxiSUMO.COM	pyxisumo.com
+domain	pyxisumo.com/path	
+pub		
+pub	ca-pub-1234567890123456	pub-1234567890123456
+pub	pub-1234567890123456	pub-1234567890123456
+pub	PUB-1234567890	pub-1234567890
+pub	pub-12	
+pub	1234567890123456	
+pub	pub-123456789012345x	
+pub	 ca-pub-9876543210987654 	pub-9876543210987654
+adstxt	pub-1234567890123456	google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0

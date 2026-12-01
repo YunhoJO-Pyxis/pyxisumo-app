@@ -1,0 +1,160 @@
+# raw	hint	division	kind	num	side	value  (ERROR = 예외)
+Jonidan 1 East		Jonidan	Numbered	1	E	60000
+Jonidan 1 West		Jonidan	Numbered	1	W	60001
+Jonidan 10 East		Jonidan	Numbered	10	E	60018
+Jonidan 10 West		Jonidan	Numbered	10	W	60019
+Jonidan 11 East		Jonidan	Numbered	11	E	60020
+Jonidan 11 West		Jonidan	Numbered	11	W	60021
+Jonidan 12 East		Jonidan	Numbered	12	E	60022
+Jonidan 12 West		Jonidan	Numbered	12	W	60023
+Jonidan 13 East		Jonidan	Numbered	13	E	60024
+Jonidan 13 West		Jonidan	Numbered	13	W	60025
+Jonidan 14 East		Jonidan	Numbered	14	E	60026
+Jonidan 14 West		Jonidan	Numbered	14	W	60027
+Jonidan 15 East		Jonidan	Numbered	15	E	60028
+Jonidan 15 West		Jonidan	Numbered	15	W	60029
+Jonidan 16 East		Jonidan	Numbered	16	E	60030
+Jonidan 16 West		Jonidan	Numbered	16	W	60031
+Jonidan 17 East		Jonidan	Numbered	17	E	60032
+Jonidan 17 West		Jonidan	Numbered	17	W	60033
+Jonidan 18 East		Jonidan	Numbered	18	E	60034
+Jonidan 18 West		Jonidan	Numbered	18	W	60035
+Jonidan 19 East		Jonidan	Numbered	19	E	60036
+Jonidan 19 West		Jonidan	Numbered	19	W	60037
+Jonidan 2 East		Jonidan	Numbered	2	E	60002
+Jonidan 2 West		Jonidan	Numbered	2	W	60003
+Jonidan 20 East		Jonidan	Numbered	20	E	60038
+Jonidan 20 West		Jonidan	Numbered	20	W	60039
+Jonidan 21 East		Jonidan	Numbered	21	E	60040
+Jonidan 21 West		Jonidan	Numbered	21	W	60041
+Jonidan 22 East		Jonidan	Numbered	22	E	60042
+Jonidan 22 West		Jonidan	Numbered	22	W	60043
+Jonidan 23 East		Jonidan	Numbered	23	E	60044
+Jonidan 23 West		Jonidan	Numbered	23	W	60045
+Jonidan 24 East		Jonidan	Numbered	24	E	60046
+Jonidan 24 West		Jonidan	Numbered	24	W	60047
+Jonidan 25 East		Jonidan	Numbered	25	E	60048
+Jonidan 25 West		Jonidan	Numbered	25	W	60049
+Jonidan 26 East		Jonidan	Numbered	26	E	60050
+Jonidan 26 West		Jonidan	Numbered	26	W	60051
+Jonidan 27 East		Jonidan	Numbered	27	E	60052
+Jonidan 27 West		Jonidan	Numbered	27	W	60053
+Jonidan 28 East		Jonidan	Numbered	28	E	60054
+Jonidan 28 West		Jonidan	Numbered	28	W	60055
+Jonidan 29 East		Jonidan	Numbered	29	E	60056
+Jonidan 29 West		Jonidan	Numbered	29	W	60057
+Jonidan 3 East		Jonidan	Numbered	3	E	60004
+Jonidan 3 West		Jonidan	Numbered	3	W	60005
+Jonidan 30 East		Jonidan	Numbered	30	E	60058
+Jonidan 30 West		Jonidan	Numbered	30	W	60059
+Jonidan 4 East		Jonidan	Numbered	4	E	60006
+Jonidan 4 West		Jonidan	Numbered	4	W	60007
+Jonidan 5 East		Jonidan	Numbered	5	E	60008
+Jonidan 5 West		Jonidan	Numbered	5	W	60009
+Jonidan 6 East		Jonidan	Numbered	6	E	60010
+Jonidan 6 West		Jonidan	Numbered	6	W	60011
+Jonidan 7 East		Jonidan	Numbered	7	E	60012
+Jonidan 7 West		Jonidan	Numbered	7	W	60013
+Jonidan 8 East		Jonidan	Numbered	8	E	60014
+Jonidan 8 West		Jonidan	Numbered	8	W	60015
+Jonidan 9 East		Jonidan	Numbered	9	E	60016
+Jonidan 9 West		Jonidan	Numbered	9	W	60017
+Jonokuchi 1 East		Jonokuchi	Numbered	1	E	80000
+Jonokuchi 1 West		Jonokuchi	Numbered	1	W	80001
+Jonokuchi 10 East		Jonokuchi	Numbered	10	E	80018
+Jonokuchi 10 West		Jonokuchi	Numbered	10	W	80019
+Jonokuchi 11 East		Jonokuchi	Numbered	11	E	80020
+Jonokuchi 11 West		Jonokuchi	Numbered	11	W	80021
+Jonokuchi 12 East		Jonokuchi	Numbered	12	E	80022
+Jonokuchi 12 West		Jonokuchi	Numbered	12	W	80023
+Jonokuchi 13 East		Jonokuchi	Numbered	13	E	80024
+Jonokuchi 13 West		Jonokuchi	Numbered	13	W	80025
+Jonokuchi 14 East		Jonokuchi	Numbered	14	E	80026
+Jonokuchi 14 West		Jonokuchi	Numbered	14	W	80027
+Jonokuchi 15 East		Jonokuchi	Numbered	15	E	80028
+Jonokuchi 15 West		Jonokuchi	Numbered	15	W	80029
+Jonokuchi 16 East		Jonokuchi	Numbered	16	E	80030
+Jonokuchi 16 West		Jonokuchi	Numbered	16	W	80031
+Jonokuchi 17 East		Jonokuchi	Numbered	17	E	80032
+Jonokuchi 17 West		Jonokuchi	Numbered	17	W	80033
+Jonokuchi 18 East		Jonokuchi	Numbered	18	E	80034
+Jonokuchi 18 West		Jonokuchi	Numbered	18	W	80035
+Jonokuchi 19 East		Jonokuchi	Numbered	19	E	80036
+Jonokuchi 19 West		Jonokuchi	Numbered	19	W	80037
+Jonokuchi 2 East		Jonokuchi	Numbered	2	E	80002
+Jonokuchi 2 West		Jonokuchi	Numbered	2	W	80003
+Jonokuchi 20 East		Jonokuchi	Numbered	20	E	80038
+Jonokuchi 20 West		Jonokuchi	Numbered	20	W	80039
+Jonokuchi 21 East		Jonokuchi	Numbered	21	E	80040
+Jonokuchi 21 West		Jonokuchi	Numbered	21	W	80041
+Jonokuchi 22 East		Jonokuchi	Numbered	22	E	80042
+Jonokuchi 3 East		Jonokuchi	Numbered	3	E	80004
+Jonokuchi 3 West		Jonokuchi	Numbered	3	W	80005
+Jonokuchi 4 East		Jonokuchi	Numbered	4	E	80006
+Jonokuchi 4 West		Jonokuchi	Numbered	4	W	80007
+Jonokuchi 5 East		Jonokuchi	Numbered	5	E	80008
+Jonokuchi 5 West		Jonokuchi	Numbered	5	W	80009
+Jonokuchi 6 East		Jonokuchi	Numbered	6	E	80010
+Jonokuchi 6 West		Jonokuchi	Numbered	6	W	80011
+Jonokuchi 7 East		Jonokuchi	Numbered	7	E	80012
+Jonokuchi 7 West		Jonokuchi	Numbered	7	W	80013
+Jonokuchi 8 East		Jonokuchi	Numbered	8	E	80014
+Jonokuchi 8 West		Jonokuchi	Numbered	8	W	80015
+Jonokuchi 9 East		Jonokuchi	Numbered	9	E	80016
+Jonokuchi 9 West		Jonokuchi	Numbered	9	W	80017
+3 East		ERROR				
+3 East	Makuuchi	Makuuchi	Maegashira	3	E	404
+3 East	Juryo	Juryo	Numbered	3	E	10004
+3 East	Jonidan	Jonidan	Numbered	3	E	60004
+3 W		ERROR				
+3 W	Makuuchi	Makuuchi	Maegashira	3	W	405
+3 W	Juryo	Juryo	Numbered	3	W	10005
+3 W	Jonidan	Jonidan	Numbered	3	W	60005
+12 West		ERROR				
+12 West	Makuuchi	Makuuchi	Maegashira	12	W	423
+12 West	Juryo	Juryo	Numbered	12	W	10023
+12 West	Jonidan	Jonidan	Numbered	12	W	60023
+1 東		ERROR				
+1 東	Makuuchi	Makuuchi	Maegashira	1	E	400
+1 東	Juryo	Juryo	Numbered	1	E	10000
+1 東	Jonidan	Jonidan	Numbered	1	E	60000
+5		ERROR				
+5	Makuuchi	ERROR				
+5	Juryo	ERROR				
+5	Jonidan	ERROR				
+東前頭1		Makuuchi	Maegashira	1	E	400
+西前頭12枚目		Makuuchi	Maegashira	12	W	423
+East Maegashira 1		Makuuchi	Maegashira	1	E	400
+west Juryo 3		Juryo	Numbered	3	W	10005
+横綱大関 1 東		Makuuchi	Yokozuna	1	E	0
+Yokozuna-Ozeki 1 West		Makuuchi	Yokozuna	1	W	1
+yokozuna 1 e		Makuuchi	Yokozuna	1	E	0
+Makushita 15 TD		ERROR				
+Makushita 60 TD		ERROR				
+Banzukegai 1 East		Banzukegai	Numbered	1	E	99000
+  Sekiwake  2   West 		Makuuchi	Sekiwake	2	W	203
+Maegashira		ERROR				
+Maegashira 3		ERROR				
+		ERROR				
+Unknown 1 East		ERROR				
+幕下 5 東		Makushita	Numbered	5	E	20008
+三段目 3 西		Sandanme	Numbered	3	W	40005
+序ノ口 12 East		Jonokuchi	Numbered	12	E	80022
+Jūryō 1 East		ERROR				
+makunouchi 1 East		ERROR				
+Maegashira 1 East	Juryo	Makuuchi	Maegashira	1	E	400
+Maegashira 1 East	Makushita	Makuuchi	Maegashira	1	E	400
+Maegashira 1 East	Makuuchi	Makuuchi	Maegashira	1	E	400
+Maegashira 1 East	Sandanme	Makuuchi	Maegashira	1	E	400
+Juryo 2 West	Juryo	Juryo	Numbered	2	W	10003
+Juryo 2 West	Makushita	Makushita	Numbered	2	W	20003
+Juryo 2 West	Makuuchi	ERROR				
+Juryo 2 West	Sandanme	Sandanme	Numbered	2	W	40003
+Makushita 3 East	Juryo	Juryo	Numbered	3	E	10004
+Makushita 3 East	Makushita	Makushita	Numbered	3	E	20004
+Makushita 3 East	Makuuchi	ERROR				
+Makushita 3 East	Sandanme	Sandanme	Numbered	3	E	40004
+Yokozuna 1 East	Juryo	Makuuchi	Yokozuna	1	E	0
+Yokozuna 1 East	Makushita	Makuuchi	Yokozuna	1	E	0
+Yokozuna 1 East	Makuuchi	Makuuchi	Yokozuna	1	E	0
+Yokozuna 1 East	Sandanme	Makuuchi	Yokozuna	1	E	0

@@ -1,0 +1,79 @@
+{
+ "ICHIMON_NAMES": {
+  "dewanoumi": [
+   "데와노우미",
+   "出羽海"
+  ],
+  "nishonoseki": [
+   "니쇼노세키",
+   "二所ノ関"
+  ],
+  "tokitsukaze": [
+   "토키츠카제",
+   "時津風"
+  ],
+  "takasago": [
+   "타카사고",
+   "高砂"
+  ],
+  "isegahama": [
+   "이세가하마",
+   "伊勢ヶ濱"
+  ]
+ },
+ "ICHIMON_ORDER": [
+  "nishonoseki",
+  "dewanoumi",
+  "tokitsukaze",
+  "isegahama",
+  "takasago"
+ ],
+ "HEYA_ICHIMON": {
+  "dewanoumi": "dewanoumi",
+  "kasugano": "dewanoumi",
+  "tamanoi": "dewanoumi",
+  "ikazuchi": "dewanoumi",
+  "yamahibiki": "dewanoumi",
+  "shikihide": "dewanoumi",
+  "kise": "dewanoumi",
+  "onoe": "dewanoumi",
+  "fujishima": "dewanoumi",
+  "musashigawa": "dewanoumi",
+  "futagoyama": "dewanoumi",
+  "sakaigawa": "dewanoumi",
+  "takekuma": "dewanoumi",
+  "tatsunami": "dewanoumi",
+  "nishonoseki": "nishonoseki",
+  "nakamura": "nishonoseki",
+  "hanaregoma": "nishonoseki",
+  "sadogatake": "nishonoseki",
+  "oshiogawa": "nishonoseki",
+  "naruto": "nishonoseki",
+  "hidenoyama": "nishonoseki",
+  "kataonami": "nishonoseki",
+  "tagonoura": "nishonoseki",
+  "nishiiwa": "nishonoseki",
+  "takadagawa": "nishonoseki",
+  "shibatayama": "nishonoseki",
+  "otake": "nishonoseki",
+  "onomatsu": "nishonoseki",
+  "minatogawa": "nishonoseki",
+  "tokiwayama": "nishonoseki",
+  "minato": "nishonoseki",
+  "shikoroyama": "nishonoseki",
+  "tokitsukaze": "tokitsukaze",
+  "arashio": "tokitsukaze",
+  "isenoumi": "tokitsukaze",
+  "otowayama": "tokitsukaze",
+  "oitekaze": "tokitsukaze",
+  "takasago": "takasago",
+  "nishikido": "takasago",
+  "kokonoe": "takasago",
+  "hakkaku": "takasago",
+  "isegahama": "isegahama",
+  "ajigawa": "isegahama",
+  "oshima": "isegahama",
+  "asakayama": "isegahama",
+  "asahiyama": "isegahama"
+ }
+}

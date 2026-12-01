@@ -1,0 +1,30 @@
+{
+  "name": "pyxisumo-web",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PyxiSUMO 화면 (Next.js 정적 내보내기) / 画面（Next.js 静的書き出し）",
+  "scripts": {
+    "prebuild": "tsx --tsconfig tsconfig.scripts.json scripts/prebuild.ts",
+    "build": "next build && node scripts/finalize.mjs",
+    "dev": "tsx --tsconfig tsconfig.scripts.json scripts/prebuild.ts && next dev",
+    "preview": "serve out -l 3000",
+    "check": "tsx --tsconfig tsconfig.scripts.json scripts/render-check.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.0.7",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "serve": "^14.2.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

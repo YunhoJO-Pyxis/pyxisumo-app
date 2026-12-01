@@ -1,0 +1,39 @@
+package com.pyxisumo.app.repository.row;
+
+/**
+ * 조회 결과 한 줄의 모양 — 한 해의 대전 (선수 페이지의 '이 대회 대전'·승패 줄 재료).
+ * <br>クエリ結果一行の形 — 一年分の取組（力士ページの「この場所の取組」・星取の材料）。
+ *
+ * <p>Spring Data JPA 가 SQL 의 별칭(AS "rikishiId" 등)과 같은 이름의 getter 에 값을 넣어 준다.
+ * <br>Spring Data JPA が SQL の別名（AS "rikishiId" など）と同じ名前の getter に値を入れる。
+ * <p>쓰는 조회 / 使うクエリ: BOUTS_RANGE (파이썬판 site/queries.py 와 같은 이름 / Python 版と同じ名前)
+ */
+public interface BoutRow {
+
+    /** 대회 번호 (YYYYMM) / 場所番号（YYYYMM） */
+    String getBashoId();
+
+    /** 며칠째 (1~15) / 何日目（1〜15） */
+    Short getDay();
+
+    /** 동 선수 번호 / 東の力士番号 */
+    Long getEastId();
+
+    /** 서 선수 번호 / 西の力士番号 */
+    Long getWestId();
+
+    /** 이긴 선수 번호 (아직이면 null) / 勝った力士の番号（未了なら null） */
+    Long getWinnerId();
+
+    /** 부전(不戦)인가 / 不戦か */
+    Boolean getIsFusen();
+
+    /** 결정수 (한국어) / 決まり手（韓国語） */
+    String getKimariteKo();
+
+    /** 결정수 (일본어) / 決まり手（日本語） */
+    String getKimariteJa();
+
+    /** 결정수 (영어) / 決まり手（英語） */
+    String getKimariteEn();
+}

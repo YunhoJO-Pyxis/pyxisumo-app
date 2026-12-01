@@ -1,0 +1,60 @@
+# PyxiSUMO Java 판 — 공통 설정 / 共通設定
+#
+# DB 접속은 DATABASE_URL (파이썬판과 같은 값, C:\pyxisumo\.env) 에서 만든다 — DataSourceConfig 참고.
+# DB 接続は DATABASE_URL（Python 版と同じ値、C:\pyxisumo\.env）から作る — DataSourceConfig を参照。
+spring:
+  application:
+    name: pyxisumo
+  # 기본은 batch (명령 하나 실행하고 끝) — 웹 서버를 띄우지 않는다
+  # 既定は batch（コマンドを一つ実行して終了）— Web サーバーは起動しない
+  main:
+    web-application-type: none
+    banner-mode: off
+  jpa:
+    # 표는 만들지도 고치지도 않는다 — 표 구조는 db/migration/*.sql 이 정한다
+    # テーブルは作りも変えもしない — テーブル構造は db/migration/*.sql が決める
+    hibernate:
+      ddl-auto: none
+    # 화면 요청이 끝나면 DB 연결을 바로 돌려준다 (서버 모드) / 画面リクエストが終わったら DB 接続をすぐ返す
+    open-in-view: false
+    properties:
+      hibernate:
+        # 처음 켤 때 DB 에 물어보지 않고 PostgreSQL 로 정한다 (DB 가 꺼져 있어도 도움말은 나온다)
+        # 起動時に DB へ問い合わせず PostgreSQL と決める
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        boot.allow_jdbc_metadata_access: false
+  flyway:
+    # 표 구조 (src/main/resources/db/migration) / テーブル構造
+    #
+    # 전환 기간에는 표 구조를 파이썬판(python -m pyxisumo.migrate)이 맡으므로 꺼 둔다.
+    # 켜 두면 '읽기 전용 비교' 를 할 때도 DB 에 flyway_schema_history 표를 만들어 버린다.
+    # 미니 PC 에 새 DB 를 만들 때만 --spring.flyway.enabled=true 로 켠다.
+    # 移行期間はテーブル構造を Python 版が管理するので無効にしておく。
+    # 有効だと「読み取り専用の比較」でも DB に flyway_schema_history 表を作ってしまう。
+    # ミニ PC で新しい DB を作るときだけ --spring.flyway.enabled=true で有効にする。
+    enabled: false
+    locations: classpath:db/migration
+    # 이미 파이썬판이 표를 만들어 둔 DB 라면 V7 까지는 '적용됨' 으로 보고 건너뛴다.
+    # 빈 DB 라면 V1 부터 차례로 만든다.
+    # 既に Python 版がテーブルを作った DB なら V7 までは「適用済み」とみなしてスキップ。空の DB なら V1 から順に作る。
+    baseline-on-migrate: true
+    baseline-version: 7
+
+pyxisumo:
+  sumo-api:
+    base-url: https://www.sumo-api.com/api
+    min-interval-ms: 600      # 호출 사이 최소 간격 (무료 API 에 대한 예의) / 呼び出し間の最小間隔
+    max-retries: 4
+    timeout-seconds: 30
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss} %-5level %msg%n"
+  level:
+    root: WARN
+    com.pyxisumo: INFO
+    org.flywaydb: INFO
+    # 실행되는 SQL 을 보고 싶으면 DEBUG 로 / 実行される SQL を見たいときは DEBUG に
+    org.hibernate.SQL: WARN
+    # Hibernate 의 '설정이 필요 없다' 안내는 숨긴다 / Hibernate の「設定不要」案内は隠す
+    org.hibernate.orm.deprecation: ERROR

@@ -1,0 +1,9 @@
+{
+  "사이트 소개": { "ja": "サイトについて", "en": "About" },
+  "개인정보 처리방침": { "ja": "プライバシーポリシー", "en": "Privacy policy" },
+  "광고": { "ja": "広告", "en": "Advertisement" },
+  "PyxiSUMO는 개인이 운영하는 비공식 팬 사이트이며, 일본스모협회(日本相撲協会)와 관계가 없습니다.": {
+    "ja": "PyxiSUMO は個人が運営する非公式のファンサイトで、日本相撲協会とは関係ありません。",
+    "en": "PyxiSUMO is an unofficial fan site run by an individual and is not affiliated with the Japan Sumo Association (日本相撲協会)."
+  }
+}

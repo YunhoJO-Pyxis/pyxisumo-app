@@ -1,0 +1,10 @@
+# 매일 03:20 (일본 시간) / 毎日 03:20（日本時間）
+[Unit]
+Description=PyxiSUMO database backup at 03:20 JST
+
+[Timer]
+OnCalendar=*-*-* 03:20:00 Asia/Tokyo
+Persistent=true
+
+[Install]
+WantedBy=timers.target

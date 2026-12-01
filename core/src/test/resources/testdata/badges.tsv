@@ -1,0 +1,1501 @@
+# day	we	le	ww	lw	div_e	div_w	kind_e	kind_w	lead(div:n,...)	expected
+11	6	4	9	1	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+6	2	3	4	1	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:1,Juryo:0	sanyaku
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	3	7	5	5	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:5,Juryo:4	lead,sanyaku
+9	8	0	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+4	3	0	2	1	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+4	2	1	2	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:1	sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+10	3	6	9	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0	lead,sanyaku
+9	6	2	2	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	lead
+13	6	6	2	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+11	5	5	9	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+12	2	9	8	3	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:2,Juryo:2	sanyaku
+4	1	2	1	2	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:1,Juryo:1	
+3	2	0	2	0	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:0,Juryo:0	
+10	5	4	9	0	Makuuchi	Juryo	Maegashira	Numbered	Makuuchi:0,Juryo:0	lead
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+5	3	1	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	9	3	3	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+3	1	1	1	1	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:1	sanyaku
+6	2	3	2	3	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:1,Juryo:2	sanyaku
+7	1	5	3	3	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+4	0	3	3	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+9	3	5	5	3	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:1,Juryo:3	sanyaku
+12	4	7	7	4	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:4,Juryo:4	lead,sanyaku
+6	5	0	2	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	1	3	1	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+10	7	2	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+10	6	3	9	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+15	7	7	1	13	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:5,Juryo:7	decider
+10	3	6	4	5	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:5	sanyaku
+6	4	1	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+8	1	6	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	3	8	11	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Juryo:0	
+8	3	4	1	6	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:4,Juryo:2	lead,sanyaku
+9	2	6	1	7	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:5,Juryo:4	kinboshi
+6	2	3	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+3	2	0	0	2	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+8	0	7	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+5	1	3	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	3	1	2	2	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0	kinboshi
+9	8	0	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	0	12	5	7	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:6,Juryo:5	kinboshi
+14	0	13	13	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+6	4	1	5	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+10	0	9	5	4	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:3	sanyaku
+15	4	10	11	3	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:2,Juryo:2	sanyaku
+9	3	5	4	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+10	5	4	2	7	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2	sanyaku
+5	2	2	1	3	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:1,Juryo:1	
+11	2	8	1	9	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:6,Juryo:7	kinboshi
+8	1	6	2	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+5	2	2	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+9	5	3	8	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	lead
+11	7	3	7	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+5	1	3	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	1	1	1	1	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+14	11	2	3	10	Juryo	Makuuchi	Numbered	Yokozuna	Juryo:1	
+2	0	1	1	0	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	4	1	0	5	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+15	5	9	7	7	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:5,Juryo:6	decider
+4	3	0	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	1	6	1	6	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:6,Juryo:5	race
+15	6	8	10	4	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:2,Juryo:2	sanyaku
+13	0	12	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:8	lead
+5	0	4	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+8	6	1	4	3	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+13	10	2	8	4	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2,Juryo:0	lead,sanyaku
+7	5	1	1	5	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:1,Juryo:1	
+8	7	0	5	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Juryo:0	sanyaku
+10	9	0	1	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0	sanyaku
+14	12	1	6	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	lead
+4	0	3	2	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+13	2	10	10	2	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+4	2	1	3	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+6	0	5	3	2	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:1,Juryo:1	
+9	2	6	5	3	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:1,Juryo:3	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	4	0	4	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+15	13	1	8	6	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0	
+10	6	3	0	9	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:2,Juryo:2	
+5	3	1	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	2	0	1	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+6	1	4	1	4	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:4,Juryo:3	sanyaku
+3	2	0	2	0	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:0,Juryo:0	
+13	9	3	1	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+11	9	1	8	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0	
+14	3	10	1	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:8	
+14	2	11	8	5	Juryo	Juryo	Numbered	Numbered		
+7	0	6	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	1	1	2	0	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0	
+3	1	1	1	1	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+7	6	0	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+12	9	2	4	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+8	2	5	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+12	6	5	6	5	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:3,Juryo:5	sanyaku
+3	1	1	1	1	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+4	0	3	0	3	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:3,Juryo:3	kinboshi
+9	0	8	7	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+10	1	8	4	5	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:4,Juryo:3	sanyaku
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+15	2	12	9	5	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:5,Juryo:5	lead,sanyaku
+8	1	6	6	1	Makuuchi	Makuuchi	Komusubi	Komusubi		sanyaku
+8	2	5	7	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	lead
+4	1	2	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	5	0	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+15	7	7	3	11	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:5,Juryo:5	decider
+2	1	0	1	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+7	1	5	2	4	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:3	sanyaku
+5	4	0	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	7	3	8	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	race
+10	5	4	7	2	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:2,Juryo:1	lead,sanyaku
+5	4	0	3	1	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+12	5	6	6	5	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:5,Juryo:5	race
+14	10	3	2	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+5	2	2	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+9	2	6	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	lead
+15	8	6	14	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	2	10	10	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+13	7	5	4	8	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:3,Juryo:5	kinboshi
+9	5	3	7	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+5	1	3	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:3	
+11	8	2	9	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+5	4	0	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+5	3	1	0	4	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:1,Juryo:0	sanyaku
+10	8	1	6	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+15	11	3	9	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+14	12	1	0	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	6	3	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	1	11	10	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1	
+9	3	5	8	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	lead
+12	5	6	8	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:3,Juryo:2	lead
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+13	11	1	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+3	1	1	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	7	1	0	8	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+4	2	1	3	0	Makuuchi	Makuuchi	Komusubi	Komusubi	Juryo:0	sanyaku
+8	6	1	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+6	1	4	3	2	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:1,Juryo:1	sanyaku
+14	7	6	4	9	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:5,Juryo:4	
+8	6	1	0	7	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+11	6	4	3	7	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:4,Juryo:2	lead,sanyaku
+12	8	3	3	8	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:2,Juryo:3	sanyaku
+15	8	6	14	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+10	8	1	6	3	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	7	3	2	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+5	4	0	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	3	8	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:6	
+3	0	2	2	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	7	0	5	2	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+4	0	3	1	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+6	1	4	1	4	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:2,Juryo:3	kinboshi
+14	5	8	9	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	lead
+15	14	0	13	1	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	race,sanyaku
+5	3	1	1	3	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+9	6	2	6	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+2	0	1	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	7	6	8	5	Makuuchi	Makuuchi	Maegashira	Yokozuna	Juryo:3	kinboshi
+5	1	3	1	3	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:1,Juryo:2	sanyaku
+7	5	1	3	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	5	0	5	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0	kinboshi
+9	5	3	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:3	lead
+2	0	1	1	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+8	7	0	0	7	Juryo	Juryo	Numbered	Numbered	Juryo:0	lead
+7	3	3	4	2	Makuuchi	Makuuchi	Ozeki	Ozeki	Juryo:2	sanyaku
+15	5	9	1	13	Makuuchi	Makuuchi	Maegashira	Yokozuna	Juryo:8	kinboshi
+13	1	11	5	7	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:6,Juryo:5	sanyaku
+8	3	4	0	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	lead
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+9	6	2	3	5	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:1,Juryo:2	kinboshi
+12	9	2	9	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	race
+5	1	3	1	3	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:2,Juryo:2	sanyaku
+11	2	8	3	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:7	race
+2	1	0	1	0	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+15	7	7	0	14	Juryo	Juryo	Numbered	Numbered	Juryo:6	decider
+7	3	3	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+15	6	8	6	8	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:6,Juryo:8	
+9	7	1	2	6	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:1	
+15	11	3	11	3	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:3,Juryo:1	race,kinboshi
+7	3	3	5	1	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:1	sanyaku
+12	6	5	10	1	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:1,Juryo:0	
+15	8	6	8	6	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:6	race
+10	1	8	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+4	0	3	1	2	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:1,Juryo:0	sanyaku
+11	2	8	1	9	Juryo	Juryo	Numbered	Numbered	Juryo:8	race
+7	4	2	1	5	Juryo	Juryo	Numbered	Numbered	Juryo:2	
+3	1	1	1	1	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+3	0	2	0	2	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2,Juryo:0	sanyaku
+9	0	8	2	6	Makuuchi	Makuuchi	Ozeki	Ozeki	Juryo:6	sanyaku
+3	1	1	0	2	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+7	6	0	3	3	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0	sanyaku
+14	3	10	0	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:10,Juryo:9	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+5	1	3	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	2	6	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+6	5	0	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	8	6	3	11	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:5,Juryo:4	sanyaku
+6	1	4	3	2	Makuuchi	Makuuchi	Maegashira	Sekiwake	Juryo:1	
+15	2	12	13	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+15	7	7	0	14	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	decider
+5	3	1	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0	sanyaku
+9	8	0	4	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	10	2	12	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+9	7	1	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	1	5	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+10	1	8	5	4	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:3,Juryo:2	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	6	6	11	1	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:1,Juryo:1	lead
+5	1	3	0	4	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:3,Juryo:1	sanyaku
+7	0	6	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	12	2	7	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	lead,decider
+10	6	3	9	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+12	0	11	3	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:7	
+10	7	2	1	8	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:1	sanyaku
+13	7	5	7	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	race
+14	0	13	12	1	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:1,Juryo:0	lead,sanyaku
+10	4	5	1	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+6	5	0	5	0	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+12	5	6	3	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	lead
+2	1	0	1	0	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+2	1	0	1	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+4	1	2	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	0	10	0	10	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:10,Juryo:9	race
+8	1	6	3	4	Juryo	Makuuchi	Numbered	Maegashira	Makuuchi:4,Juryo:3	lead
+10	5	4	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+12	5	6	0	11	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:6,Juryo:5	lead
+8	1	6	7	0	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	lead,sanyaku
+14	11	2	13	0	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+2	1	0	1	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+14	7	6	5	8	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:6	
+13	0	12	8	4	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2,Juryo:3	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	5	9	5	9	Makuuchi	Juryo	Yokozuna	Numbered	Juryo:7	
+13	9	3	6	6	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:2,Juryo:1	
+14	4	9	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:9	race
+15	7	7	1	13	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:6,Juryo:5	decider,sanyaku
+9	7	1	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+12	9	2	5	6	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:1,Juryo:0	
+3	2	0	1	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+14	0	13	4	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:9	lead
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	7	1	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	10	1	5	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	3	6	0	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:4	
+6	0	5	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+12	9	2	4	7	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:1	
+6	2	3	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	1	8	8	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+9	6	2	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	race
+12	8	3	10	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+5	1	3	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+7	6	0	4	2	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+14	1	12	0	13	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:12	sanyaku
+7	4	2	0	6	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:1,Juryo:2	
+7	5	1	1	5	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+11	7	3	0	10	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:3	sanyaku
+8	5	2	7	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0	lead,sanyaku
+11	9	1	5	5	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:1,Juryo:1	lead,sanyaku
+12	0	11	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:10,Juryo:11	race
+6	4	1	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	5	0	3	2	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+15	14	0	3	11	Juryo	Makuuchi	Numbered	Komusubi	Juryo:0	lead
+12	3	8	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:8	lead
+6	4	1	2	3	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0	sanyaku
+8	1	6	3	4	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:2	sanyaku
+3	1	1	2	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	2	2	1	3	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:2,Juryo:2	
+14	1	12	9	4	Juryo	Juryo	Numbered	Numbered	Juryo:3	
+4	2	1	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+4	3	0	3	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:0	
+15	10	4	12	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	lead
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:0,Juryo:0	
+9	4	4	0	8	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:2	lead,sanyaku
+3	2	0	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	1	5	2	4	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:3,Juryo:4	sanyaku
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	3	3	3	3	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:1,Juryo:3	
+14	2	11	2	11	Makuuchi	Makuuchi	Komusubi	Yokozuna	Juryo:11	sanyaku
+6	2	3	2	3	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:1,Juryo:2	
+9	2	6	4	4	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:4,Juryo:3	lead,sanyaku
+13	2	10	11	1	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+3	2	0	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+4	0	3	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	4	6	6	4	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:4,Juryo:2	lead
+1	0	0	0	0	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:0	
+14	6	7	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+14	4	9	10	3	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:2	
+5	0	4	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+5	0	4	2	2	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:1,Juryo:2	sanyaku
+13	8	4	9	3	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:3	race
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	8	5	9	4	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:3,Juryo:2	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	4	8	3	9	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:6,Juryo:7	sanyaku
+13	8	4	7	5	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:4,Juryo:2	lead
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	1	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+6	1	4	3	2	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:1	
+5	1	3	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+14	4	9	11	2	Makuuchi	Juryo	Maegashira	Numbered	Makuuchi:2,Juryo:0	
+10	4	5	2	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:4	
+5	4	0	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	2	4	1	5	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:3,Juryo:4	
+5	1	3	0	4	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:1	
+15	7	7	7	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	decider
+15	12	2	8	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	lead
+14	4	9	10	3	Makuuchi	Makuuchi	Yokozuna	Yokozuna		sanyaku
+11	0	10	7	3	Juryo	Juryo	Numbered	Numbered		
+7	3	3	4	2	Makuuchi	Makuuchi	Yokozuna	Komusubi	Juryo:0	sanyaku
+11	1	9	2	8	Makuuchi	Makuuchi	Maegashira	Komusubi		
+2	1	0	1	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+8	0	7	7	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	lead
+12	8	3	9	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	race
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+6	1	4	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+6	1	4	0	5	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:3,Juryo:3	
+2	1	0	1	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+6	0	5	3	2	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:0,Juryo:1	
+7	6	0	1	5	Makuuchi	Makuuchi	Ozeki	Ozeki	Juryo:0	sanyaku
+6	1	4	3	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	7	5	1	11	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:5,Juryo:4	lead
+4	3	0	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	1	3	4	0	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0	sanyaku
+5	1	3	3	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:1	sanyaku
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+10	2	7	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+11	2	8	9	1	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	7	2	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+2	0	1	1	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+9	7	1	4	4	Juryo	Juryo	Numbered	Numbered	Juryo:1	lead
+15	7	7	10	4	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:4,Juryo:4	lead,decider
+15	13	1	5	9	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+13	11	1	11	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+15	11	3	6	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:3	lead
+9	4	4	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+6	0	5	2	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+5	3	1	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+13	6	6	12	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:0	sanyaku
+3	0	2	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	3	10	10	3	Juryo	Juryo	Numbered	Numbered	Juryo:3	lead
+5	4	0	3	1	Makuuchi	Makuuchi	Yokozuna	Maegashira	Juryo:0	kinboshi
+10	4	5	0	9	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:3	sanyaku
+8	3	4	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+8	4	3	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+10	2	7	1	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:7	race
+7	3	3	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	1	5	1	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+8	0	7	2	5	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:3,Juryo:5	lead
+8	4	3	6	1	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:1,Juryo:1	lead,sanyaku
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:1	sanyaku
+8	6	1	1	6	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:1	lead
+10	9	0	2	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+6	5	0	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+6	1	4	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+8	4	3	5	2	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:2	sanyaku
+8	5	2	6	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	race
+9	8	0	4	4	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+8	3	4	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	6	7	7	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	race
+4	2	1	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+13	0	12	6	6	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:4	sanyaku
+4	2	1	1	2	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:1,Juryo:0	
+4	3	0	0	3	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+13	8	4	4	8	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:2	
+15	9	5	7	7	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:5	decider
+13	1	11	9	3	Makuuchi	Makuuchi	Maegashira	Yokozuna	Juryo:2	kinboshi
+10	4	5	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+12	1	10	8	3	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:3,Juryo:3	lead,sanyaku
+9	5	3	7	1	Makuuchi	Juryo	Maegashira	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	2	11	12	1	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0	
+11	4	6	5	5	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:5,Juryo:5	race
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	1	3	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	8	4	5	7	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:3	
+8	1	6	6	1	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0	sanyaku
+8	1	6	0	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+4	3	0	1	2	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+4	3	0	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	4	1	3	2	Makuuchi	Makuuchi	Ozeki	Komusubi		sanyaku
+9	3	5	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+9	5	3	4	4	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:2	
+8	1	6	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4	
+13	10	2	11	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	2	2	1	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+3	0	2	1	1	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:1	kinboshi
+5	0	4	3	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+14	10	3	9	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+11	8	2	6	4	Makuuchi	Makuuchi	Komusubi	Yokozuna	Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	10	4	9	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	race
+6	5	0	4	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+11	10	0	0	10	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	lead
+11	4	6	0	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+3	0	2	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+6	0	5	0	5	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:3,Juryo:3	
+14	10	3	3	10	Makuuchi	Makuuchi	Ozeki	Sekiwake	Juryo:1	sanyaku
+8	2	5	0	7	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:5,Juryo:3	
+4	0	3	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	0	2	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:2,Juryo:2	kinboshi
+7	5	1	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	12	0	4	8	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	lead
+13	5	7	1	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:7	lead
+10	1	8	3	6	Juryo	Juryo	Numbered	Numbered	Juryo:6	lead
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	2	11	6	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	
+12	6	5	4	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+12	0	11	4	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:7	lead
+5	3	1	1	3	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+9	4	4	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+3	2	0	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	0	9	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+6	2	3	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	1	10	11	0	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	lead
+11	7	3	4	6	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:2,Juryo:3	
+13	9	3	5	7	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:2	
+10	7	2	0	9	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:2,Juryo:0	lead,sanyaku
+4	3	0	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	2	10	12	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+6	0	5	0	5	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:5,Juryo:4	sanyaku
+4	1	2	0	3	Juryo	Makuuchi	Numbered	Yokozuna	Makuuchi:2,Juryo:1	
+5	2	2	1	3	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:2,Juryo:1	
+14	9	4	2	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:2	
+13	2	10	5	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	5	9	14	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+10	9	0	7	2	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+11	4	6	7	3	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:1,Juryo:3	sanyaku
+6	1	4	2	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+9	7	1	5	3	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0	sanyaku
+11	7	3	10	0	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:0,Juryo:0	lead
+9	0	8	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+9	1	7	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	lead
+9	6	2	3	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+5	2	2	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+2	0	1	1	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+13	4	8	6	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:4	
+4	1	2	3	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0	
+2	1	0	0	1	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+13	7	5	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	lead
+6	5	0	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	6	5	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:5	lead
+11	4	6	3	7	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:6,Juryo:4	race,sanyaku
+4	2	1	1	2	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:1,Juryo:0	
+12	2	9	7	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+12	9	2	9	2	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:2,Juryo:2	race
+8	3	4	5	2	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+9	1	7	4	4	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:3	sanyaku
+7	0	6	2	4	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:3,Juryo:4	sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0,Juryo:0	
+4	3	0	2	1	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:0	
+9	3	5	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+8	4	3	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	race
+12	1	10	2	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:7	
+13	12	0	3	9	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	lead,sanyaku
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+3	2	0	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	4	0	2	2	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+12	5	6	3	8	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:6,Juryo:6	lead
+14	5	8	12	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	lead
+5	2	2	3	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0	
+3	2	0	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	4	3	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+9	1	7	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+15	11	3	1	13	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:3,Juryo:1	lead
+15	8	6	6	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:6	lead
+3	0	2	0	2	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:1,Juryo:1	
+7	2	4	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	0	7	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+10	1	8	6	3	Juryo	Makuuchi	Numbered	Maegashira	Makuuchi:3,Juryo:2	lead
+4	1	2	0	3	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:1	kinboshi
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0	sanyaku
+10	9	0	2	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+4	0	3	3	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+8	6	1	1	6	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+12	9	2	4	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+9	3	5	5	3	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:1	
+14	6	7	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:3	lead
+7	2	4	5	1	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:1,Juryo:1	
+9	3	5	8	0	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+9	3	5	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:5	lead
+9	0	8	6	2	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:1,Juryo:2	
+6	3	2	3	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:2	sanyaku
+8	3	4	3	4	Makuuchi	Makuuchi	Maegashira	Komusubi	Juryo:4	
+7	4	2	3	3	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:2,Juryo:2	
+13	10	2	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+11	6	4	4	6	Juryo	Juryo	Numbered	Numbered	Juryo:4	lead
+12	5	6	10	1	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	
+7	2	4	6	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+12	5	6	8	3	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:2,Juryo:3	sanyaku
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:0	sanyaku
+3	1	1	2	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+3	0	2	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+9	7	1	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	5	0	4	1	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:0,Juryo:0	
+9	1	7	4	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:2	
+10	2	7	9	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+14	7	6	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+12	2	9	1	10	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:7,Juryo:8	
+14	12	1	10	3	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+13	1	11	7	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	lead
+14	11	2	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	lead
+14	7	6	2	11	Juryo	Juryo	Numbered	Numbered	Juryo:5	
+8	3	4	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	lead
+3	0	2	2	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+9	5	3	3	5	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:3,Juryo:1	
+5	1	3	4	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+10	4	5	9	0	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0	lead,kinboshi
+4	3	0	1	2	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+7	1	5	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	
+7	4	2	5	1	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0	sanyaku
+8	6	1	7	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	race
+10	8	1	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	2	10	1	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:8	
+14	11	2	0	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+14	12	1	4	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+5	0	4	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	6	7	12	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+10	7	2	6	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+8	3	4	3	4	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:3,Juryo:4	race,sanyaku
+13	8	4	2	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+14	6	7	13	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	lead
+12	4	7	6	5	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:3,Juryo:5	lead
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+3	2	0	2	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+15	6	8	9	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	
+13	6	6	8	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+11	4	6	2	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:6	lead
+11	6	4	8	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+5	0	4	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+2	1	0	0	1	Makuuchi	Makuuchi	Ozeki	Ozeki	Juryo:0	sanyaku
+8	1	6	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	9	0	6	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Juryo:0	
+5	1	3	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+9	0	8	0	8	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:6,Juryo:8	
+5	4	0	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	14	0	13	1	Makuuchi	Juryo	Ozeki	Numbered	Makuuchi:0,Juryo:0	race
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Juryo:1	sanyaku
+10	5	4	0	9	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:4,Juryo:4	lead,sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+4	3	0	0	3	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:0,Juryo:0	
+6	2	3	0	5	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:2	sanyaku
+12	0	11	11	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+6	4	1	3	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+12	7	4	1	10	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:3,Juryo:3	
+8	6	1	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+4	1	2	1	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Juryo:1	sanyaku
+14	2	11	6	7	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:5,Juryo:7	sanyaku
+8	0	7	1	6	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:6,Juryo:4	lead
+7	6	0	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	4	1	4	1	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+5	1	3	0	4	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:1,Juryo:1	sanyaku
+1	0	0	0	0	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:0,Juryo:0	
+10	2	7	3	6	Juryo	Makuuchi	Numbered	Yokozuna	Makuuchi:4,Juryo:5	
+3	1	1	2	0	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+12	9	2	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+11	1	9	7	3	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:3,Juryo:3	lead,sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	6	6	3	9	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:4,Juryo:5	sanyaku
+11	1	9	2	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:8	race
+11	8	2	8	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+5	1	3	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	0	7	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+12	8	3	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+6	4	1	2	3	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:1	sanyaku
+10	2	7	7	2	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:2,Juryo:0	lead
+7	3	3	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	0	9	1	8	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:7,Juryo:7	
+4	0	3	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+7	3	3	5	1	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:1,Juryo:0	sanyaku
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+7	2	4	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	7	1	2	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	0	3	Juryo	Juryo	Numbered	Numbered	Juryo:2	
+8	0	7	6	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+3	1	1	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	3	6	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+8	4	3	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+3	1	1	0	2	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	2	1	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:1,Juryo:1	kinboshi
+7	0	6	0	6	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:6	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+15	2	12	8	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	lead
+12	0	11	4	7	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:6,Juryo:5	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+15	13	1	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+4	3	0	2	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+14	9	4	12	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+14	4	9	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+6	3	2	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+9	8	0	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+12	0	11	3	8	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:6,Juryo:7	sanyaku
+6	5	0	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	2	0	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	9	1	2	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+6	1	4	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	4	0	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	14	0	7	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead,decider
+15	13	1	11	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+14	2	11	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:10	race
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+11	0	10	9	1	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:1,Juryo:1	lead
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	1	1	1	1	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:1,Juryo:0	sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	2	8	10	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+9	8	0	5	3	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	lead
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	6	3	6	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	race
+4	0	3	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	0	3	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+5	2	2	2	2	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+14	10	3	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+12	6	5	4	7	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:5	lead
+14	7	6	0	13	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:4	
+10	8	1	1	8	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:1,Juryo:0	lead
+9	1	7	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+4	2	1	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+13	6	6	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	
+5	1	3	3	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+15	10	4	7	7	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:4,Juryo:2	lead,decider,sanyaku
+7	5	1	0	6	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+5	3	1	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	3	0	2	1	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+12	6	5	8	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+11	1	9	6	4	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:4,Juryo:3	lead,sanyaku
+4	1	2	3	0	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+8	3	4	1	6	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:3,Juryo:2	sanyaku
+12	9	2	7	4	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:2,Juryo:1	lead
+11	0	10	1	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:7	
+5	3	1	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+9	8	0	5	3	Juryo	Juryo	Numbered	Numbered	Juryo:0	lead
+4	3	0	1	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	7	7	1	13	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:7	lead,decider
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	2	12	12	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	11	3	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+5	1	3	0	4	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Juryo:3	sanyaku
+12	7	4	6	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+10	6	3	4	5	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:2,Juryo:2	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0	
+11	10	0	7	3	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	lead
+3	0	2	2	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+14	8	5	7	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+6	4	1	1	4	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:1	
+3	1	1	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+10	6	3	9	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	lead
+14	4	9	4	9	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:8,Juryo:7	race,sanyaku
+12	6	5	11	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+9	8	0	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+7	2	4	5	1	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:1	
+14	6	7	5	8	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:6,Juryo:5	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+6	1	4	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:2	
+15	4	10	14	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	lead
+3	0	2	1	1	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+5	2	2	3	1	Makuuchi	Juryo	Maegashira	Numbered	Makuuchi:0,Juryo:0	
+11	9	1	10	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	race,sanyaku
+14	9	4	8	5	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:2,Juryo:3	sanyaku
+9	5	3	8	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+9	6	2	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	1	5	4	2	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+5	2	2	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	3	0	3	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Juryo:0	
+10	1	8	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+5	1	3	3	1	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0	
+11	7	3	9	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+8	1	6	4	3	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:2,Juryo:1	sanyaku
+15	12	2	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+6	3	2	4	1	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	
+5	3	1	3	1	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+3	1	1	1	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:1	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	3	5	1	7	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:4,Juryo:4	
+9	7	1	6	2	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Juryo:0	
+7	1	5	3	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:3,Juryo:1	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+15	3	11	12	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+5	2	2	0	4	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:1,Juryo:0	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	4	0	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	6	5	6	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+15	12	2	13	1	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+9	2	6	6	2	Makuuchi	Makuuchi	Komusubi	Ozeki	Juryo:2	sanyaku
+14	6	7	8	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	
+13	0	12	0	12	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:11,Juryo:12	race,sanyaku
+9	5	3	1	7	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:1,Juryo:3	sanyaku
+9	4	4	2	6	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:2,Juryo:4	sanyaku
+10	2	7	9	0	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:0	
+6	0	5	3	2	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:2,Juryo:0	sanyaku
+8	0	7	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+8	7	0	7	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	race
+5	4	0	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	1	11	0	12	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:11	race,sanyaku
+15	1	13	1	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:12,Juryo:13	race
+3	0	2	0	2	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+4	3	0	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	3	6	3	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0	sanyaku
+15	11	3	6	8	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+12	7	4	2	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:4	
+15	10	4	9	5	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:3,Juryo:4	sanyaku
+8	7	0	1	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+11	8	2	3	7	Makuuchi	Makuuchi	Komusubi	Ozeki	Juryo:0	sanyaku
+2	0	1	0	1	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:0,Juryo:0	
+5	0	4	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	1	6	3	4	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:3,Juryo:3	sanyaku
+9	7	1	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	7	0	1	6	Makuuchi	Juryo	Maegashira	Numbered	Juryo:0	
+9	4	4	0	8	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:4,Juryo:2	lead,sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+6	2	3	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	3	0	3	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+10	7	2	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	lead
+12	1	10	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:10,Juryo:8	
+11	3	7	3	7	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:7,Juryo:7	race,sanyaku
+4	3	0	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	13	0	3	10	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	lead,sanyaku
+14	0	13	3	10	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:8,Juryo:10	lead
+4	3	0	3	0	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	0	5	2	3	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:1,Juryo:3	
+12	5	6	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:6	lead
+5	0	4	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+5	0	4	0	4	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:2,Juryo:3	sanyaku
+14	3	10	13	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+5	4	0	4	0	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+6	3	2	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+14	0	13	3	10	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:8,Juryo:9	sanyaku
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+9	7	1	7	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+7	3	3	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+15	10	4	14	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	lead,kinboshi
+3	2	0	2	0	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+6	1	4	0	5	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:4	
+3	2	0	1	1	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+8	1	6	6	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	0	6	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	2	6	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:4	
+13	11	1	1	11	Juryo	Juryo	Numbered	Numbered	Juryo:1	lead
+6	0	5	3	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+12	7	4	6	5	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:2,Juryo:3	sanyaku
+13	7	5	3	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+4	3	0	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	2	9	2	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:8	race
+4	1	2	1	2	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:2,Juryo:2	
+3	2	0	2	0	Makuuchi	Makuuchi	Sekiwake	Ozeki		sanyaku
+12	7	4	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	lead
+9	0	8	1	7	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:6,Juryo:6	
+15	7	7	10	4	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:2,Juryo:3	decider,sanyaku
+6	1	4	1	4	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:2,Juryo:2	sanyaku
+13	2	10	2	10	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:8,Juryo:10	sanyaku
+9	6	2	3	5	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+6	3	2	3	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+15	13	1	9	5	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:1,Juryo:1	lead
+8	4	3	2	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	lead
+2	1	0	0	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+10	6	3	3	6	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:2,Juryo:3	sanyaku
+4	0	3	1	2	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:1,Juryo:2	sanyaku
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	6	8	8	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:6	lead
+7	1	5	2	4	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:3,Juryo:4	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Komusubi	Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	6	2	6	2	Juryo	Juryo	Numbered	Numbered		
+15	0	14	1	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:13,Juryo:13	race
+3	1	1	1	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	6	2	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:1	
+10	5	4	4	5	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:2,Juryo:3	sanyaku
+15	7	7	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	decider
+9	7	1	6	2	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	4	8	9	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+10	5	4	9	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	5	7	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+8	2	5	6	1	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+14	11	2	10	3	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:2,Juryo:0	race,sanyaku
+7	0	6	1	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	4	5	3	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+14	1	12	7	6	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:6,Juryo:4	lead,kinboshi
+13	5	7	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	
+6	2	3	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+8	6	1	0	7	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:1	kinboshi
+4	0	3	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+7	4	2	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	3	8	9	2	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:1,Juryo:2	
+12	7	4	8	3	Makuuchi	Makuuchi	Sekiwake	Komusubi	Juryo:1	sanyaku
+7	5	1	3	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+5	1	3	1	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+4	2	1	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+4	2	1	0	3	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+7	4	2	0	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+9	1	7	8	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+13	8	4	9	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+10	1	8	0	9	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:7,Juryo:6	
+6	0	5	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+11	9	1	3	7	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Juryo:0	sanyaku
+2	1	0	1	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+12	0	11	7	4	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:4,Juryo:3	lead,sanyaku
+13	7	5	0	12	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:3,Juryo:5	
+8	0	7	2	5	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:5,Juryo:5	lead
+13	5	7	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+3	1	1	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	1	3	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+6	4	1	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+4	3	0	2	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+2	1	0	1	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:0	sanyaku
+4	1	2	3	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+13	7	5	1	11	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:4,Juryo:3	
+13	9	3	6	6	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:2,Juryo:1	
+3	0	2	0	2	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:2,Juryo:1	sanyaku
+7	0	6	0	6	Juryo	Juryo	Numbered	Numbered	Juryo:6	
+4	2	1	1	2	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0	
+5	3	1	4	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	5	7	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+6	0	5	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	0	5	0	5	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:5,Juryo:4	
+14	9	4	13	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+14	6	7	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+11	1	9	2	8	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:6,Juryo:8	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	2	1	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+12	11	0	3	8	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+12	0	11	9	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	0	8	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+9	8	0	2	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	7	5	9	3	Makuuchi	Makuuchi	Komusubi	Sekiwake	Juryo:1	sanyaku
+9	8	0	8	0	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	race,kinboshi
+13	7	5	5	7	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:3,Juryo:4	
+15	2	12	4	10	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:9,Juryo:10	sanyaku
+7	0	6	5	1	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:1,Juryo:0	sanyaku
+6	2	3	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	7	3	5	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	0	5	5	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+11	2	8	8	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+7	2	4	2	4	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:4,Juryo:2	
+13	3	9	1	11	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:8,Juryo:9	sanyaku
+10	2	7	7	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1	
+5	4	0	2	2	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+10	7	2	3	6	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:2,Juryo:2	lead
+11	4	6	9	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+5	0	4	4	0	Juryo	Juryo	Numbered	Numbered		
+2	0	1	1	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+10	6	3	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+3	2	0	1	1	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:0,Juryo:0	
+7	6	0	6	0	Makuuchi	Makuuchi	Maegashira	Sekiwake	Juryo:0	
+11	1	9	2	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:6	
+5	0	4	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	3	10	10	3	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:1,Juryo:2	sanyaku
+5	3	1	0	4	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:1	
+14	4	9	13	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+14	8	5	1	12	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:3,Juryo:5	sanyaku
+4	2	1	3	0	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+10	7	2	7	2	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:2,Juryo:2	race
+7	1	5	1	5	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:4,Juryo:5	
+7	6	0	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+3	2	0	2	0	Makuuchi	Makuuchi	Ozeki	Komusubi		sanyaku
+13	4	8	0	12	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:8,Juryo:6	lead,sanyaku
+1	0	0	0	0	Juryo	Makuuchi	Numbered	Maegashira	Makuuchi:0	
+15	2	12	3	11	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:10,Juryo:11	sanyaku
+9	4	4	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+4	2	1	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+15	0	14	3	11	Makuuchi	Makuuchi	Maegashira	Maegashira	Juryo:9	
+12	10	1	7	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	lead
+4	2	1	0	3	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+14	7	6	5	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:5	
+6	4	1	4	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+6	3	2	4	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+5	4	0	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+6	2	3	2	3	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:1,Juryo:3	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+7	2	4	4	2	Makuuchi	Makuuchi	Ozeki	Komusubi	Juryo:0	sanyaku
+8	7	0	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+10	1	8	7	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	1	7	4	4	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:4,Juryo:4	lead,sanyaku
+14	9	4	3	10	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:4,Juryo:4	lead
+9	0	8	0	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:8	race
+11	9	1	7	3	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:1	lead,sanyaku
+3	1	1	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+3	0	2	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+2	0	1	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	3	6	0	9	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:4,Juryo:4	sanyaku
+12	0	11	4	7	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:5,Juryo:6	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	1	6	1	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+4	3	0	1	2	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+12	4	7	11	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+10	2	7	5	4	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:3	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	10	4	9	5	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:3	
+10	6	3	0	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+10	0	9	6	3	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:2	
+8	7	0	4	3	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	lead,kinboshi
+9	4	4	2	6	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:3	lead,sanyaku
+11	7	3	0	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+9	6	2	7	1	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+4	0	3	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	5	2	7	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	lead
+15	9	5	13	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	3	11	5	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:8	
+2	1	0	0	1	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:0,Juryo:0	
+9	7	1	2	6	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+8	5	2	2	5	Juryo	Makuuchi	Numbered	Sekiwake	Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+9	0	8	1	7	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:5,Juryo:7	
+8	1	6	0	7	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:4,Juryo:5	sanyaku
+4	1	2	1	2	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:1,Juryo:2	
+4	3	0	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	6	1	7	0	Makuuchi	Makuuchi	Komusubi	Komusubi	Juryo:0	sanyaku
+6	2	3	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+9	2	6	6	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+12	5	6	7	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+3	0	2	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	4	2	3	3	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:2	
+2	0	1	1	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0	
+6	5	0	4	1	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+2	0	1	0	1	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:1,Juryo:1	sanyaku
+12	7	4	11	0	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	lead
+11	2	8	5	5	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:3,Juryo:4	kinboshi
+15	9	5	1	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:5	lead
+11	10	0	0	10	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	lead
+15	3	11	0	14	Makuuchi	Juryo	Komusubi	Numbered	Juryo:10	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	2	5	2	5	Juryo	Makuuchi	Numbered	Maegashira	Makuuchi:3,Juryo:4	
+10	4	5	4	5	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:5,Juryo:3	race,sanyaku
+3	0	2	0	2	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:2	sanyaku
+5	2	2	2	2	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:1,Juryo:1	sanyaku
+5	4	0	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	9	1	3	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+7	2	4	4	2	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+11	4	6	1	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+12	10	1	11	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+6	3	2	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	
+6	3	2	0	5	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:1,Juryo:2	
+15	7	7	8	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	decider
+13	9	3	1	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+8	4	3	0	7	Juryo	Juryo	Numbered	Numbered	Juryo:3	lead
+8	4	3	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+13	9	3	7	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+11	6	4	5	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+9	8	0	4	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+2	1	0	0	1	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+3	0	2	1	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0	sanyaku
+5	1	3	2	2	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:2	sanyaku
+8	2	5	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+15	0	14	4	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:9	
+11	7	3	1	9	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:3	lead
+10	6	3	2	7	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:1	sanyaku
+3	0	2	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	3	4	6	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Juryo:0	sanyaku
+9	8	0	3	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+8	1	6	6	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	3	6	7	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+8	6	1	7	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+6	0	5	3	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+14	1	12	12	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	lead
+4	1	2	2	1	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:1,Juryo:1	sanyaku
+14	10	3	11	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+4	1	2	0	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:1,Juryo:0	
+15	4	10	14	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+6	2	3	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	
+15	10	4	14	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+4	2	1	0	3	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:0,Juryo:0	
+10	0	9	2	7	Makuuchi	Makuuchi	Yokozuna	Komusubi	Juryo:5	sanyaku
+3	0	2	0	2	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:1	sanyaku
+15	6	8	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:7	
+4	1	2	3	0	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:0,Juryo:0	
+8	3	4	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	race
+9	7	1	6	2	Juryo	Makuuchi	Numbered	Ozeki		
+11	10	0	10	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	race,sanyaku
+12	11	0	11	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+4	0	3	0	3	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:1,Juryo:3	sanyaku
+14	1	12	13	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+9	2	6	0	8	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:6,Juryo:4	lead,kinboshi
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+10	6	3	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	2	6	8	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+7	2	4	2	4	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:3,Juryo:4	
+8	6	1	3	4	Makuuchi	Makuuchi	Yokozuna	Ozeki	Juryo:1	sanyaku
+4	3	0	1	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+15	8	6	11	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+15	6	8	0	14	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:8,Juryo:8	lead
+7	0	6	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	2	2	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	3	7	7	3	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:3,Juryo:3	lead,sanyaku
+9	2	6	3	5	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:5,Juryo:4	race,kinboshi
+10	8	1	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	lead
+7	1	5	3	3	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:1,Juryo:3	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0	
+7	5	1	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	5	1	1	5	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+11	9	1	6	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	4	5	9	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	1	1	2	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+13	1	11	2	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:10,Juryo:8	
+15	4	10	11	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+12	5	6	6	5	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:5,Juryo:3	lead
+10	6	3	6	3	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:1,Juryo:1	sanyaku
+8	7	0	0	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	1	3	2	2	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:2,Juryo:2	
+8	6	1	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+10	0	9	6	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+9	2	6	7	1	Makuuchi	Juryo	Maegashira	Numbered	Makuuchi:0,Juryo:0	
+14	6	7	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+4	2	1	1	2	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0,Juryo:1	
+15	7	7	11	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead,decider
+12	4	7	5	6	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:5,Juryo:4	sanyaku
+6	0	5	2	3	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:2,Juryo:1	sanyaku
+9	8	0	6	2	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+12	9	2	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	lead
+3	1	1	2	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+9	6	2	8	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+10	6	3	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	race
+12	7	4	5	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+11	1	9	6	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	lead
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+8	4	3	4	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:2,Juryo:3	race
+13	4	8	8	4	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:3	lead,sanyaku
+3	2	0	1	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Juryo:0	
+3	0	2	0	2	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+8	7	0	7	0	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0	lead
+3	1	1	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+5	4	0	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	kinboshi
+13	3	9	12	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+5	2	2	1	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:2,Juryo:2	
+14	6	7	2	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:6	
+11	5	5	7	3	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:1,Juryo:1	kinboshi
+4	3	0	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	8	4	3	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+13	10	2	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+8	7	0	4	3	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+11	9	1	4	6	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	
+3	1	1	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+7	4	2	6	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+9	7	1	7	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	race,sanyaku
+9	2	6	3	5	Makuuchi	Makuuchi	Yokozuna	Ozeki	Juryo:5	sanyaku
+10	8	1	3	6	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:1,Juryo:1	lead,sanyaku
+7	0	6	3	3	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:3,Juryo:3	sanyaku
+10	2	7	3	6	Juryo	Juryo	Numbered	Numbered	Juryo:6	race
+3	0	2	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+7	0	6	1	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+14	10	3	9	4	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:3	race,sanyaku
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+10	2	7	9	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	lead
+14	10	3	1	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+2	1	0	1	0	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	1	0	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:0	
+13	11	1	9	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+9	4	4	4	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:4	race
+11	7	3	7	3	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:1,Juryo:1	sanyaku
+4	2	1	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+15	1	13	0	14	Makuuchi	Makuuchi	Komusubi	Maegashira	Juryo:11	
+4	2	1	2	1	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+2	0	1	0	1	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+9	1	7	3	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+14	11	2	7	6	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:1,Juryo:0	
+11	9	1	0	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	lead
+10	3	6	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+12	0	11	10	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:1,Juryo:0	lead,sanyaku
+6	4	1	2	3	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:1	sanyaku
+12	3	8	7	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	lead
+2	1	0	1	0	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	2	1	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+13	9	3	10	2	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:2,Juryo:2	race,sanyaku
+5	0	4	2	2	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:1	sanyaku
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+8	1	6	2	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+13	6	6	9	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+4	0	3	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+12	5	6	11	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+5	2	2	3	1	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:1,Juryo:0	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	1	1	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+4	0	3	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+9	5	3	7	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+10	7	2	6	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	race
+4	0	3	0	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:3,Juryo:1	
+13	9	3	8	4	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:1	sanyaku
+6	5	0	0	5	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+7	6	0	5	1	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0	sanyaku
+6	4	1	2	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+6	4	1	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	4	5	5	4	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2	sanyaku
+13	7	5	1	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	lead
+3	2	0	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+5	2	2	3	1	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:1	sanyaku
+11	6	4	0	10	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:4	lead,sanyaku
+10	3	6	3	6	Makuuchi	Makuuchi	Komusubi	Sekiwake	Juryo:5	sanyaku
+9	4	4	6	2	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:2,Juryo:1	lead,sanyaku
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+15	14	0	10	4	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+14	7	6	0	13	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:4,Juryo:4	sanyaku
+6	4	1	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	6	7	13	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	9	3	4	8	Juryo	Juryo	Numbered	Numbered	Juryo:3	lead
+2	1	0	1	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	
+10	9	0	3	6	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0	lead,sanyaku
+8	4	3	5	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:2	sanyaku
+11	9	1	8	2	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0	sanyaku
+3	1	1	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+11	1	9	4	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+4	3	0	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0,Juryo:0	
+12	6	5	3	8	Makuuchi	Makuuchi	Maegashira	Yokozuna	Juryo:5	kinboshi
+13	1	11	9	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+5	4	0	1	3	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+5	3	1	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+5	0	4	2	2	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+15	7	7	6	8	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:7,Juryo:5	race,decider
+7	0	6	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+13	4	8	5	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:7,Juryo:5	
+14	11	2	12	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	6	4	6	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	
+9	3	5	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	lead
+7	0	6	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	1	10	10	1	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:1,Juryo:1	lead,sanyaku
+14	10	3	7	6	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:3,Juryo:2	lead,sanyaku
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+10	8	1	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	race
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+9	7	1	8	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+3	1	1	0	2	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+8	2	5	7	0	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0,Juryo:0	lead
+15	1	13	4	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:10	lead
+4	3	0	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	0	10	0	10	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:10,Juryo:10	race,sanyaku
+13	7	5	5	7	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:4,Juryo:5	sanyaku
+3	2	0	2	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Juryo:0	
+14	4	9	9	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+14	8	5	5	8	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:4,Juryo:3	sanyaku
+12	1	10	1	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:10	race
+6	0	5	0	5	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:3,Juryo:5	
+8	4	3	4	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	race
+8	4	3	5	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+12	1	10	10	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+9	7	1	5	3	Makuuchi	Makuuchi	Yokozuna	Ozeki	Juryo:0	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	5	2	1	6	Juryo	Juryo	Numbered	Numbered		
+9	7	1	1	7	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:1,Juryo:0	lead,sanyaku
+3	1	1	2	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+10	4	5	0	9	Makuuchi	Makuuchi	Ozeki	Yokozuna	Juryo:5	sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	kinboshi
+4	0	3	2	1	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:1	sanyaku
+4	2	1	3	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+9	1	7	4	4	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:3,Juryo:4	sanyaku
+15	7	7	9	5	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:5,Juryo:5	lead,decider,sanyaku
+10	9	0	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+15	7	7	11	3	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:3,Juryo:1	lead,decider
+1	0	0	0	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+6	0	5	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	9	2	2	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:2	lead
+8	6	1	1	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+3	0	2	0	2	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:1	sanyaku
+5	2	2	0	4	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:2,Juryo:0	sanyaku
+6	4	1	5	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+12	3	8	8	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+7	0	6	2	4	Juryo	Juryo	Numbered	Numbered	Juryo:2	
+6	3	2	4	1	Makuuchi	Makuuchi	Yokozuna	Komusubi	Juryo:0	sanyaku
+7	5	1	3	3	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+6	3	2	5	0	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+14	0	13	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:10,Juryo:10	lead
+5	4	0	1	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	2	3	2	3	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:2,Juryo:1	
+4	2	1	3	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0	kinboshi
+8	1	6	6	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	3	7	1	9	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:6,Juryo:6	kinboshi
+8	2	5	2	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+5	4	0	2	2	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0	sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+5	3	1	4	0	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	3	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+4	2	1	2	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:1	sanyaku
+7	3	3	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	2	9	8	3	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:2,Juryo:1	
+13	2	10	6	6	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:6	sanyaku
+4	0	3	3	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+7	5	1	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+7	6	0	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	11	1	8	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	6	3	8	1	Juryo	Makuuchi	Numbered	Ozeki	Makuuchi:0,Juryo:0	
+11	6	4	2	8	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:3,Juryo:2	sanyaku
+11	8	2	3	7	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+7	2	4	2	4	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:4	
+7	0	6	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+15	14	0	9	5	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	lead,sanyaku
+7	5	1	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+5	4	0	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	6	1	1	6	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+13	0	12	11	1	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:0,Juryo:0	
+9	4	4	2	6	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Juryo:2	sanyaku
+2	0	1	1	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Juryo	Yokozuna	Numbered	Juryo:0	
+6	2	3	4	1	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+10	7	2	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+3	1	1	2	0	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:0,Juryo:0	
+13	11	1	2	10	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	kinboshi
+14	12	1	10	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	3	2	4	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+12	5	6	9	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	0	6	6	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+7	1	5	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+7	4	2	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+11	9	1	10	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	race
+15	14	0	3	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+11	2	8	2	8	Juryo	Juryo	Numbered	Numbered	Juryo:8	race
+8	2	5	6	1	Juryo	Juryo	Numbered	Numbered	Juryo:0	
+3	0	2	0	2	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:2,Juryo:1	
+5	2	2	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	
+15	11	3	14	0	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+5	0	4	1	3	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:3,Juryo:2	kinboshi
+14	3	10	13	0	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0,Juryo:0	lead
+11	5	5	9	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	10	3	4	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	lead
+11	4	6	3	7	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:5	sanyaku
+14	4	9	13	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+13	5	7	4	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:7	race
+14	10	3	13	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	lead
+9	3	5	3	5	Juryo	Juryo	Numbered	Numbered	Juryo:4	race
+6	5	0	1	4	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+3	0	2	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+5	3	1	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	10	2	0	12	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	kinboshi
+14	11	2	3	10	Makuuchi	Makuuchi	Maegashira	Yokozuna	Juryo:0	kinboshi
+7	2	4	3	3	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:1,Juryo:2	sanyaku
+7	0	6	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+14	13	0	7	6	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	lead,sanyaku
+6	3	2	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+7	1	5	1	5	Makuuchi	Makuuchi	Ozeki	Ozeki	Makuuchi:4,Juryo:3	sanyaku
+4	3	0	0	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	1	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	6	3	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	race
+13	5	7	0	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:7	lead
+8	7	0	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+14	6	7	7	6	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:4	sanyaku
+3	2	0	1	1	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:0,Juryo:0	
+4	2	1	2	1	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+3	2	0	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+9	6	2	4	4	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:1,Juryo:2	
+3	1	1	2	0	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+13	2	10	7	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+7	5	1	4	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+13	1	11	0	12	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:11	race,sanyaku
+10	6	3	4	5	Makuuchi	Makuuchi	Yokozuna	Ozeki	Juryo:1	sanyaku
+11	6	4	6	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:2	
+3	1	1	0	2	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+15	7	7	5	9	Makuuchi	Makuuchi	Maegashira	Ozeki	Juryo:7	decider
+2	1	0	1	0	Juryo	Makuuchi	Numbered	Sekiwake	Makuuchi:0,Juryo:0	
+12	6	5	7	4	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:2,Juryo:3	
+7	1	5	3	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:2	
+13	10	2	10	2	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0,Juryo:1	sanyaku
+9	4	4	3	5	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:3,Juryo:2	
+12	2	9	5	6	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Juryo:4	sanyaku
+9	8	0	8	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0	race,sanyaku
+5	2	2	4	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:0,Juryo:0	
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:1	
+14	1	12	4	9	Juryo	Makuuchi	Numbered	Komusubi	Makuuchi:9,Juryo:8	lead
+8	2	5	1	6	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:4	
+4	3	0	2	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+6	4	1	1	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+3	0	2	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	0	10	10	0	Makuuchi	Makuuchi	Ozeki	Maegashira	Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+5	1	3	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+11	4	6	8	2	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:2,Juryo:2	lead,sanyaku
+3	0	2	1	1	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:0,Juryo:1	sanyaku
+13	4	8	8	4	Makuuchi	Makuuchi	Sekiwake	Ozeki	Juryo:2	sanyaku
+7	1	5	5	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+1	0	0	0	0	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+15	0	14	6	8	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:6,Juryo:6	sanyaku
+14	6	7	3	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:6	
+11	1	9	1	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:8	race
+1	0	0	0	0	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+11	1	9	7	3	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:2,Juryo:3	sanyaku
+10	7	2	8	1	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:0,Juryo:1	
+12	3	8	9	2	Makuuchi	Makuuchi	Komusubi	Maegashira	Makuuchi:0	
+3	1	1	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	5	4	8	1	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:0,Juryo:0	
+13	2	10	3	9	Makuuchi	Makuuchi	Ozeki	Maegashira	Makuuchi:7,Juryo:9	
+14	1	12	10	3	Makuuchi	Makuuchi	Komusubi	Yokozuna	Makuuchi:3,Juryo:3	lead,sanyaku
+8	2	5	1	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+3	1	1	2	0	Makuuchi	Makuuchi	Sekiwake	Ozeki	Juryo:0	sanyaku
+5	0	4	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:3	
+13	11	1	3	9	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:1,Juryo:0	lead
+10	4	5	8	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	
+4	2	1	3	0	Juryo	Makuuchi	Numbered	Yokozuna	Makuuchi:0,Juryo:0	
+5	3	1	0	4	Juryo	Juryo	Numbered	Numbered	Juryo:1	
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Ozeki	Makuuchi:0,Juryo:0	
+2	0	1	1	0	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:0,Juryo:0	sanyaku
+8	6	1	0	7	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0	sanyaku
+11	8	2	5	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+15	8	6	9	5	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:3,Juryo:3	
+8	5	2	5	2	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+3	1	1	2	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	10	0	5	5	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:0,Juryo:0	lead,sanyaku
+2	1	0	0	1	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+7	5	1	3	3	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:1,Juryo:0	sanyaku
+11	2	8	3	7	Juryo	Juryo	Numbered	Numbered	Juryo:6	
+10	6	3	4	5	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:1,Juryo:3	sanyaku
+9	0	8	2	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:6	lead
+6	1	4	5	0	Makuuchi	Makuuchi	Sekiwake	Sekiwake	Makuuchi:0,Juryo:0	sanyaku
+4	1	2	0	3	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:1,Juryo:2	kinboshi
+11	4	6	8	2	Makuuchi	Makuuchi	Ozeki	Yokozuna	Makuuchi:1,Juryo:2	sanyaku
+9	1	7	6	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:0	
+3	2	0	0	2	Makuuchi	Makuuchi	Sekiwake	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+13	12	0	1	11	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:0,Juryo:0	lead,kinboshi
+6	0	5	2	3	Makuuchi	Makuuchi	Maegashira	Yokozuna	Makuuchi:2,Juryo:1	kinboshi
+9	1	7	1	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:7	race
+8	1	6	7	0	Makuuchi	Makuuchi	Komusubi	Sekiwake		sanyaku
+14	8	5	0	13	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	
+12	8	3	8	3	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:2,Juryo:1	race,sanyaku
+15	7	7	4	10	Juryo	Juryo	Numbered	Numbered	Makuuchi:6,Juryo:7	lead,decider
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+2	0	1	0	1	Juryo	Makuuchi	Numbered	Yokozuna	Makuuchi:0,Juryo:1	
+11	0	10	2	8	Juryo	Makuuchi	Numbered	Yokozuna	Makuuchi:7	
+3	1	1	1	1	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:0,Juryo:0	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	8	3	0	11	Makuuchi	Juryo	Komusubi	Numbered	Makuuchi:1,Juryo:1	
+5	4	0	3	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	6	1	0	7	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+11	1	9	1	9	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:7,Juryo:9	sanyaku
+12	5	6	4	7	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:4,Juryo:4	sanyaku
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+15	7	7	9	5	Juryo	Juryo	Numbered	Numbered	Juryo:5	lead,decider
+14	3	10	8	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+9	1	7	0	8	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:7,Juryo:7	race
+9	0	8	8	0	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:0	
+14	1	12	5	8	Makuuchi	Juryo	Sekiwake	Numbered	Juryo:7	
+14	8	5	12	1	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:0,Juryo:0	
+7	0	6	2	4	Makuuchi	Makuuchi	Ozeki	Komusubi	Juryo:2	sanyaku
+4	1	2	1	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+6	0	5	1	4	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:3,Juryo:3	
+5	0	4	2	2	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:1,Juryo:2	
+14	10	3	2	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:2	
+8	1	6	2	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:3	
+14	12	1	4	9	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+7	0	6	0	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:5	
+4	1	2	1	2	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:1,Juryo:1	sanyaku
+8	6	1	2	5	Makuuchi	Makuuchi	Sekiwake	Yokozuna	Makuuchi:1,Juryo:0	lead,sanyaku
+9	3	5	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+7	3	3	4	2	Makuuchi	Makuuchi	Sekiwake	Maegashira	Makuuchi:1,Juryo:2	
+14	10	3	5	8	Juryo	Juryo	Numbered	Numbered	Makuuchi:2,Juryo:3	lead
+5	2	2	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+9	2	6	5	3	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:1	
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+4	0	3	3	0	Makuuchi	Makuuchi	Yokozuna	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+3	2	0	0	2	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:0	sanyaku
+4	1	2	0	3	Makuuchi	Makuuchi	Maegashira	Komusubi	Juryo:0	
+3	2	0	1	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+14	6	7	2	11	Makuuchi	Makuuchi	Yokozuna	Sekiwake	Juryo:5	sanyaku
+12	1	10	5	6	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:4	
+10	3	6	2	7	Juryo	Juryo	Numbered	Numbered	Makuuchi:5,Juryo:4	
+8	3	4	1	6	Makuuchi	Makuuchi	Komusubi	Yokozuna	Juryo:2	sanyaku
+3	1	1	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:1	
+9	8	0	8	0	Makuuchi	Makuuchi	Yokozuna	Maegashira	Makuuchi:0,Juryo:0	race,kinboshi
+6	3	2	4	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+6	1	4	0	5	Makuuchi	Juryo	Sekiwake	Numbered	Makuuchi:3,Juryo:2	
+12	3	8	4	7	Makuuchi	Juryo	Yokozuna	Numbered	Makuuchi:6,Juryo:6	
+12	6	5	0	11	Juryo	Juryo	Numbered	Numbered	Makuuchi:4,Juryo:3	
+13	5	7	8	4	Makuuchi	Makuuchi	Maegashira	Maegashira	Makuuchi:3,Juryo:4	
+2	0	1	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:1	
+3	1	1	0	2	Makuuchi	Makuuchi	Ozeki	Komusubi	Makuuchi:0,Juryo:0	sanyaku
+15	7	7	4	10	Makuuchi	Makuuchi	Ozeki	Sekiwake	Makuuchi:5,Juryo:5	decider,sanyaku
+2	0	1	1	0	Makuuchi	Juryo	Sekiwake	Numbered	Juryo:0	
+11	4	6	1	9	Makuuchi	Makuuchi	Yokozuna	Yokozuna	Makuuchi:4,Juryo:6	sanyaku
+2	1	0	0	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	4	9	12	1	Makuuchi	Makuuchi	Komusubi	Sekiwake	Makuuchi:1,Juryo:0	lead,sanyaku
+3	0	2	2	0	Makuuchi	Makuuchi	Komusubi	Ozeki	Makuuchi:0	sanyaku
+14	2	11	12	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	8	1	5	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0	
+5	4	0	3	1	Makuuchi	Makuuchi	Komusubi	Maegashira	Juryo:0	
+15	3	11	0	14	Juryo	Juryo	Numbered	Numbered	Makuuchi:9,Juryo:11	lead
+2	0	1	0	1	Makuuchi	Makuuchi	Yokozuna	Ozeki	Makuuchi:1,Juryo:1	sanyaku
+5	1	3	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3	
+12	2	9	2	9	Juryo	Juryo	Numbered	Numbered	Makuuchi:8,Juryo:9	race
+3	2	0	0	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+12	1	10	11	0	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:0,Juryo:0	lead
+8	2	5	3	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	race
+1	0	0	0	0	Makuuchi	Makuuchi	Maegashira	Komusubi	Makuuchi:0,Juryo:0	
+5	1	3	2	2	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:2	
+2	1	0	0	1	Juryo	Makuuchi	Numbered	Ozeki	Juryo:0	
+10	9	0	7	2	Makuuchi	Makuuchi	Sekiwake	Ozeki	Makuuchi:0,Juryo:0	lead,sanyaku
+6	3	2	0	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:2	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+8	0	7	1	6	Makuuchi	Makuuchi	Maegashira	Sekiwake	Makuuchi:5,Juryo:4	
+9	8	0	3	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	lead
+13	5	7	1	11	Juryo	Juryo	Numbered	Numbered	Juryo:6	
+4	1	2	3	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+10	0	9	4	5	Juryo	Juryo	Numbered	Numbered	Makuuchi:3,Juryo:4	
+1	0	0	0	0	Juryo	Juryo	Numbered	Numbered		
+7	5	1	2	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+14	12	1	1	12	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	2	8	0	10	Makuuchi	Makuuchi	Komusubi	Komusubi	Makuuchi:7	sanyaku
+2	1	0	1	0	Juryo	Makuuchi	Numbered	Maegashira	Makuuchi:0,Juryo:0	
+5	2	2	0	4	Juryo	Juryo	Numbered	Numbered	Makuuchi:0,Juryo:0	
+11	3	7	9	1	Juryo	Juryo	Numbered	Numbered	Makuuchi:1,Juryo:0	

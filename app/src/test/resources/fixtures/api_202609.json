@@ -1,0 +1,10004 @@
+{
+ "basho/202609": {
+  "date": "202609",
+  "name": "秋場所",
+  "startDate": "2026-09-12T15:00:00Z",
+  "endDate": "2026-09-27T00:00:00Z",
+  "yusho": [
+   {
+    "rikishiId": 9001,
+    "shikonaEn": "Onosato",
+    "type": "Makuuchi"
+   },
+   {
+    "rikishiId": 9050,
+    "shikonaEn": "?",
+    "type": "Juryo"
+   },
+   {
+    "rikishiId": 98860,
+    "shikonaEn": "Inami",
+    "type": "Makushita"
+   },
+   {
+    "rikishiId": 0,
+    "type": "Sandanme"
+   },
+   {
+    "type": "Jonidan"
+   }
+  ],
+  "specialPrizes": [
+   {
+    "rikishiId": 9010,
+    "shikonaEn": "Fujinokawa",
+    "type": "Kanto-sho"
+   },
+   {
+    "rikishiId": 9011,
+    "shikonaEn": "Churanoumi",
+    "type": "Shukun-sho"
+   },
+   {
+    "rikishiId": 9012,
+    "type": "Gino-sho"
+   },
+   {
+    "rikishiId": 9013,
+    "type": "Other-sho"
+   }
+  ]
+ },
+ "basho/202609/banzuke/Makuuchi": {
+  "bashoId": "202609",
+  "division": "Makuuchi",
+  "east": [
+   {
+    "side": "East",
+    "rikishiID": 9001,
+    "shikonaEn": "Onosato",
+    "shikonaJp": "大の里　泰輝",
+    "rank": "Yokozuna 1 East",
+    "wins": 0,
+    "losses": 14,
+    "absences": 1
+   },
+   {
+    "side": "East",
+    "rikishiID": 9002,
+    "shikonaEn": "Kirishima",
+    "shikonaJp": "霧島　鐵力",
+    "rank": "Ozeki 1 East",
+    "wins": 7,
+    "losses": 8,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9003,
+    "shikonaEn": "Aonishiki",
+    "shikonaJp": "安青錦　新大",
+    "rank": "Ozeki 2 East",
+    "wins": 14,
+    "losses": 1,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9004,
+    "shikonaEn": "Atamifuji",
+    "shikonaJp": "熱海富士　朔太郎",
+    "rank": "Sekiwake 1 East",
+    "wins": 5,
+    "losses": 10,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9005,
+    "shikonaEn": "Hakunofuji",
+    "shikonaJp": "伯乃富士　哲也",
+    "rank": "Komusubi 1 East",
+    "wins": 12,
+    "losses": 3,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9006,
+    "shikonaEn": "Kotoshoho",
+    "shikonaJp": "琴勝峰　吉成",
+    "rank": "Maegashira 1 East",
+    "wins": 3,
+    "losses": 12,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9007,
+    "shikonaEn": "Takayasu",
+    "shikonaJp": "高安　晃",
+    "rank": "Maegashira 2 East",
+    "wins": 10,
+    "losses": 5,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9008,
+    "shikonaEn": "Gonoyama",
+    "shikonaJp": "豪ノ山　登輝",
+    "rank": "Maegashira 3 East",
+    "wins": 1,
+    "losses": 14,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9009,
+    "shikonaEn": "Takanosho",
+    "shikonaJp": "隆の勝　伸明",
+    "rank": "Maegashira 4 East",
+    "wins": 8,
+    "losses": 7,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9010,
+    "shikonaEn": "Roga",
+    "shikonaJp": "狼雅　外喜義",
+    "rank": "Maegashira 5 East",
+    "wins": 15,
+    "losses": 0,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9011,
+    "shikonaEn": "Asanoyama",
+    "shikonaJp": "朝乃山　広暉",
+    "rank": "Maegashira 6 East",
+    "wins": 6,
+    "losses": 9,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9012,
+    "shikonaEn": "Fujiseiun",
+    "shikonaJp": "藤青雲　龍輝",
+    "rank": "Maegashira 7 East",
+    "wins": 13,
+    "losses": 2,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9013,
+    "shikonaEn": "Takerufuji",
+    "shikonaJp": "尊富士　弥輝也",
+    "rank": "Maegashira 8 East",
+    "wins": 4,
+    "losses": 11,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9014,
+    "shikonaEn": "Ura",
+    "shikonaJp": "宇良　和輝",
+    "rank": "Maegashira 9 East",
+    "wins": 11,
+    "losses": 4,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9015,
+    "shikonaEn": "Oho",
+    "shikonaJp": "王鵬　幸之介",
+    "rank": "Maegashira 10 East",
+    "wins": 2,
+    "losses": 13,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9016,
+    "shikonaEn": "Wakamotoharu",
+    "shikonaJp": "若元春　港",
+    "rank": "Maegashira 11 East",
+    "wins": 9,
+    "losses": 6,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9017,
+    "shikonaEn": "Wakatakakage",
+    "shikonaJp": "若隆景　渥",
+    "rank": "Maegashira 12 East",
+    "wins": 0,
+    "losses": 15,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9018,
+    "shikonaEn": "Asakoryu",
+    "shikonaJp": "朝紅龍　琢馬",
+    "rank": "Maegashira 13 East",
+    "wins": 7,
+    "losses": 8,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9019,
+    "shikonaEn": "Tobizaru",
+    "shikonaJp": "翔猿　正也",
+    "rank": "Maegashira 14 East",
+    "wins": 14,
+    "losses": 0,
+    "absences": 1
+   },
+   {
+    "side": "East",
+    "rikishiID": 9020,
+    "shikonaEn": "Asasuiryu",
+    "shikonaJp": "朝翠龍　涼馬",
+    "rank": "Maegashira 15 East",
+    "wins": 5,
+    "losses": 10,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9021,
+    "shikonaEn": "Wakanosho",
+    "shikonaJp": "若ノ勝　栄道",
+    "rank": "Maegashira 16 East",
+    "wins": 12,
+    "losses": 3,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9022,
+    "shikonaEn": "Shonannoumi",
+    "shikonaJp": "湘南乃海　桃太郎",
+    "rank": "Maegashira 17 East",
+    "wins": 3,
+    "losses": 12,
+    "absences": 0
+   },
+   {
+    "rikishiID": 9901,
+    "rank": "Maegashira 3",
+    "wins": 1,
+    "losses": 2
+   },
+   {
+    "rikishiID": 9902,
+    "rank": "Yokozuna 1 East",
+    "shikonaEn": "Dup",
+    "wins": 0,
+    "losses": 0
+   },
+   {
+    "rank": "Maegashira 18 East",
+    "shikonaEn": "NoId"
+   },
+   {
+    "rikishiID": 9903,
+    "rank": "Maegashira 18 West",
+    "shikonaEn": "WestInEast",
+    "shikonaJp": "西山(にしやま)",
+    "record": "8-7"
+   }
+  ],
+  "west": [
+   {
+    "side": "West",
+    "rikishiID": 9023,
+    "shikonaEn": "Hoshoryu",
+    "shikonaJp": "豊昇龍　智勝",
+    "rank": "Yokozuna 1 West",
+    "wins": 10,
+    "losses": 5,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9024,
+    "shikonaEn": "Kotozakura",
+    "shikonaJp": "琴櫻　将傑",
+    "rank": "Ozeki 1 West",
+    "wins": 1,
+    "losses": 14,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9025,
+    "shikonaEn": "Fujinokawa",
+    "shikonaJp": "藤ノ川　成剛",
+    "rank": "Sekiwake 1 West",
+    "wins": 8,
+    "losses": 7,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9026,
+    "shikonaEn": "Daieisho",
+    "shikonaJp": "大栄翔　勇人",
+    "rank": "Komusubi 1 West",
+    "wins": 15,
+    "losses": 0,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9027,
+    "shikonaEn": "Kotoeiho",
+    "shikonaJp": "琴栄峰　央起",
+    "rank": "Maegashira 1 West",
+    "wins": 6,
+    "losses": 9,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9028,
+    "shikonaEn": "Yoshinofuji",
+    "shikonaJp": "義ノ富士　直哉",
+    "rank": "Maegashira 2 West",
+    "wins": 13,
+    "losses": 1,
+    "absences": 1
+   },
+   {
+    "side": "West",
+    "rikishiID": 9029,
+    "shikonaEn": "Churanoumi",
+    "shikonaJp": "美ノ海　義久",
+    "rank": "Maegashira 3 West",
+    "wins": 4,
+    "losses": 11,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9030,
+    "shikonaEn": "Fujiryoga",
+    "shikonaJp": "藤凌駕　雅治",
+    "rank": "Maegashira 4 West",
+    "wins": 11,
+    "losses": 4,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9031,
+    "shikonaEn": "Oshoma",
+    "shikonaJp": "欧勝馬　出気",
+    "rank": "Maegashira 5 West",
+    "wins": 2,
+    "losses": 13,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9032,
+    "shikonaEn": "Ichiyamamoto",
+    "shikonaJp": "一山本　大生",
+    "rank": "Maegashira 6 West",
+    "wins": 9,
+    "losses": 6,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9033,
+    "shikonaEn": "Nishikifuji",
+    "shikonaJp": "錦富士　隆聖",
+    "rank": "Maegashira 7 West",
+    "wins": 0,
+    "losses": 15,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9034,
+    "shikonaEn": "Hiradoumi",
+    "shikonaJp": "平戸海　雄貴",
+    "rank": "Maegashira 8 West",
+    "wins": 7,
+    "losses": 8,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9035,
+    "shikonaEn": "Shishi",
+    "shikonaJp": "獅司　大",
+    "rank": "Maegashira 9 West",
+    "wins": 14,
+    "losses": 1,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9036,
+    "shikonaEn": "Kinbozan",
+    "shikonaJp": "金峰山　晴樹",
+    "rank": "Maegashira 10 West",
+    "wins": 5,
+    "losses": 10,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9037,
+    "shikonaEn": "Shodai",
+    "shikonaJp": "正代　直也",
+    "rank": "Maegashira 11 West",
+    "wins": 12,
+    "losses": 2,
+    "absences": 1
+   },
+   {
+    "side": "West",
+    "rikishiID": 9038,
+    "shikonaEn": "Asahakuryu",
+    "shikonaJp": "朝白龍　太郎",
+    "rank": "Maegashira 12 West",
+    "wins": 3,
+    "losses": 12,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9039,
+    "shikonaEn": "Abi",
+    "shikonaJp": "阿炎　政虎",
+    "rank": "Maegashira 13 West",
+    "wins": 10,
+    "losses": 5,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9040,
+    "shikonaEn": "Chiyoshoma",
+    "shikonaJp": "千代翔馬　富士雄",
+    "rank": "Maegashira 14 West",
+    "wins": 1,
+    "losses": 14,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9041,
+    "shikonaEn": "Tokihayate",
+    "shikonaJp": "時疾風　秀喜",
+    "rank": "Maegashira 15 West",
+    "wins": 8,
+    "losses": 7,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9042,
+    "shikonaEn": "Toshinofuji",
+    "shikonaJp": "寿之富士　大聖",
+    "rank": "Maegashira 16 West",
+    "wins": 15,
+    "losses": 0,
+    "absences": 0
+   },
+   {
+    "rikishiID": 9904,
+    "rank": "Maegashira 19 West",
+    "shikonaEn": "",
+    "record": {
+     "wins": 9,
+     "losses": 5,
+     "absences": 1
+    }
+   },
+   {
+    "id": 77,
+    "rikishiID": 9905,
+    "rank": "Maegashira 19 East",
+    "shikonaEn": "IdAndRikishiID",
+    "wins": "3",
+    "losses": 4.0
+   }
+  ]
+ },
+ "basho/202609/banzuke/Juryo": {
+  "bashoId": "202609",
+  "division": "Juryo",
+  "east": [
+   {
+    "side": "East",
+    "rikishiID": 9043,
+    "shikonaEn": "Dewanoryu",
+    "shikonaJp": "出羽ノ龍　和希",
+    "rank": "Juryo 1 East",
+    "wins": 6,
+    "losses": 9,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9044,
+    "shikonaEn": "Daiseizan",
+    "shikonaJp": "大青山　大介",
+    "rank": "Juryo 2 East",
+    "wins": 13,
+    "losses": 2,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9045,
+    "shikonaEn": "Tamawashi",
+    "shikonaJp": "玉鷲　一朗",
+    "rank": "Juryo 3 East",
+    "wins": 4,
+    "losses": 11,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9046,
+    "shikonaEn": "Kazekeno",
+    "shikonaJp": "風賢央　厳太",
+    "rank": "Juryo 4 East",
+    "wins": 11,
+    "losses": 3,
+    "absences": 1
+   },
+   {
+    "side": "East",
+    "rikishiID": 9047,
+    "shikonaEn": "Sadanoumi",
+    "shikonaJp": "佐田の海　貴士",
+    "rank": "Juryo 5 East",
+    "wins": 2,
+    "losses": 13,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9048,
+    "shikonaEn": "Kitanowaka",
+    "shikonaJp": "北の若　大輔",
+    "rank": "Juryo 6 East",
+    "wins": 9,
+    "losses": 6,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9049,
+    "shikonaEn": "Midorifuji",
+    "shikonaJp": "翠富士　一成",
+    "rank": "Juryo 7 East",
+    "wins": 0,
+    "losses": 15,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9050,
+    "shikonaEn": "Ryuden",
+    "shikonaJp": "竜電　剛至",
+    "rank": "Juryo 8 East",
+    "wins": 7,
+    "losses": 8,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9051,
+    "shikonaEn": "Enho",
+    "shikonaJp": "炎鵬　友哉",
+    "rank": "Juryo 9 East",
+    "wins": 14,
+    "losses": 1,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9052,
+    "shikonaEn": "Nabatame",
+    "shikonaJp": "生田目　竜也",
+    "rank": "Juryo 10 East",
+    "wins": 5,
+    "losses": 10,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9053,
+    "shikonaEn": "Kagayaki",
+    "shikonaJp": "輝　大士",
+    "rank": "Juryo 11 East",
+    "wins": 12,
+    "losses": 3,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9054,
+    "shikonaEn": "Tamashoho",
+    "shikonaJp": "玉正鳳　萬平",
+    "rank": "Juryo 12 East",
+    "wins": 3,
+    "losses": 12,
+    "absences": 0
+   },
+   {
+    "side": "East",
+    "rikishiID": 9055,
+    "shikonaEn": "Meisei",
+    "shikonaJp": "明生　力",
+    "rank": "Juryo 13 East",
+    "wins": 10,
+    "losses": 4,
+    "absences": 1
+   },
+   {
+    "side": "East",
+    "rikishiID": 9056,
+    "shikonaEn": "Tochitaikai",
+    "shikonaJp": "栃大海　雄",
+    "rank": "Juryo 14 East",
+    "wins": 1,
+    "losses": 14,
+    "absences": 0
+   }
+  ],
+  "west": [
+   {
+    "side": "West",
+    "rikishiID": 9057,
+    "shikonaEn": "Kyokukaiyu",
+    "shikonaJp": "旭海雄　蓮",
+    "rank": "Juryo 1 West",
+    "wins": 8,
+    "losses": 7,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9058,
+    "shikonaEn": "Kazuma",
+    "shikonaJp": "一意　虎風",
+    "rank": "Juryo 2 West",
+    "wins": 15,
+    "losses": 0,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9059,
+    "shikonaEn": "Onokatsu",
+    "shikonaJp": "阿武剋　一弘",
+    "rank": "Juryo 3 West",
+    "wins": 6,
+    "losses": 9,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9060,
+    "shikonaEn": "Mitakeumi",
+    "shikonaJp": "御嶽海　久司",
+    "rank": "Juryo 4 West",
+    "wins": 13,
+    "losses": 2,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9061,
+    "shikonaEn": "Arashifuji",
+    "shikonaJp": "嵐富士　奏凪人",
+    "rank": "Juryo 5 West",
+    "wins": 4,
+    "losses": 11,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9062,
+    "shikonaEn": "Shirokuma",
+    "shikonaJp": "白熊　優太",
+    "rank": "Juryo 6 West",
+    "wins": 11,
+    "losses": 4,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9063,
+    "shikonaEn": "Tomokaze",
+    "shikonaJp": "友風　想大",
+    "rank": "Juryo 7 West",
+    "wins": 2,
+    "losses": 13,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9064,
+    "shikonaEn": "Hatsuyama",
+    "shikonaJp": "羽出山　将",
+    "rank": "Juryo 8 West",
+    "wins": 9,
+    "losses": 5,
+    "absences": 1
+   },
+   {
+    "side": "West",
+    "rikishiID": 9065,
+    "shikonaEn": "Tohakuryu",
+    "shikonaJp": "東白龍　雅士",
+    "rank": "Juryo 9 West",
+    "wins": 0,
+    "losses": 15,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9066,
+    "shikonaEn": "Tanji",
+    "shikonaJp": "丹治　純",
+    "rank": "Juryo 10 West",
+    "wins": 7,
+    "losses": 8,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9067,
+    "shikonaEn": "Hitoshi",
+    "shikonaJp": "日翔志　英忠",
+    "rank": "Juryo 11 West",
+    "wins": 14,
+    "losses": 1,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9068,
+    "shikonaEn": "Kayo",
+    "shikonaJp": "嘉陽　快宗",
+    "rank": "Juryo 12 West",
+    "wins": 5,
+    "losses": 10,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9069,
+    "shikonaEn": "Tokifudo",
+    "shikonaJp": "時不動　虹",
+    "rank": "Juryo 13 West",
+    "wins": 12,
+    "losses": 3,
+    "absences": 0
+   },
+   {
+    "side": "West",
+    "rikishiID": 9070,
+    "shikonaEn": "Nishikigi",
+    "shikonaJp": "錦木　徹也",
+    "rank": "Juryo 14 West",
+    "wins": 3,
+    "losses": 12,
+    "absences": 0
+   }
+  ]
+ },
+ "basho/202609/banzuke/Makushita": {
+  "east": [
+   {
+    "rikishiID": 8860,
+    "rank": "Makushita 1 East",
+    "shikonaEn": "Inami",
+    "shikonaJp": "伊波(いなみ)",
+    "wins": 7,
+    "losses": 0,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 8861,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 8862,
+    "rank": "Makushita 2 East",
+    "shikonaEn": "Kuku",
+    "shikonaJp": "空々",
+    "record": [
+     "win",
+     "loss",
+     "absent",
+     "w",
+     "○"
+    ]
+   }
+  ],
+  "west": [
+   {
+    "rikishiID": 8861,
+    "rank": "Makushita 1 West",
+    "shikonaEn": "Momo",
+    "shikonaJp": "桃(もも)",
+    "wins": 3,
+    "losses": 4
+   }
+  ]
+ },
+ "basho/202609/banzuke/Jonidan": {
+  "east": [
+   {
+    "rikishiID": 273,
+    "rank": "Jonidan 1 East",
+    "shikonaEn": "Akatora",
+    "shikonaJp": "赤虎(あかとら)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 8883,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 405,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9118,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8914,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9052,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 248,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 375,
+      "kimarite": "yoritaoshi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 405,
+    "rank": "Jonidan 2 East",
+    "shikonaEn": "Matsugi",
+    "shikonaJp": "松木(まつぎ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 333,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 273,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8883,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 406,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8880,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 301,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 203,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8907,
+    "rank": "Jonidan 3 East",
+    "shikonaEn": "Hakuryu",
+    "shikonaJp": "白竜(はくりゅう)",
+    "wins": 2,
+    "losses": 3,
+    "absences": 2,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 366,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8880,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 597,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 333,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8912,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8880,
+    "rank": "Jonidan 4 East",
+    "shikonaEn": "Ayanofuji",
+    "shikonaJp": "絢ノ富士(あやのふじ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9118,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8907,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 333,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9137,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 405,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 469,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8883,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 597,
+    "rank": "Jonidan 5 East",
+    "shikonaEn": "Kanryu",
+    "shikonaJp": "寛龍(かんりゅう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 8912,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 438,
+      "kimarite": "tsuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8907,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 257,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 366,
+      "kimarite": "kekaeshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8948,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 248,
+      "kimarite": "utchari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9137,
+    "rank": "Jonidan 6 East",
+    "shikonaEn": "Kakizoe",
+    "shikonaJp": "垣添(かきぞえ)",
+    "wins": 6,
+    "losses": 1,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 438,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8912,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 469,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8880,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "win",
+      "opponentID": 326,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 240,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9108,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 361,
+    "rank": "Jonidan 7 East",
+    "shikonaEn": "Yokomaru",
+    "shikonaJp": "陽孔丸(ようこうまる)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 438,
+    "rank": "Jonidan 8 East",
+    "shikonaEn": "Oatari",
+    "shikonaJp": "大当利(おおあたり)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9137,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 597,
+      "kimarite": "tsuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8948,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8912,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 257,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 375,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9118,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 8948,
+    "rank": "Jonidan 9 East",
+    "shikonaEn": "Goseimaru",
+    "shikonaJp": "豪清丸(ごうせいまる)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 469,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9108,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 438,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9118,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9089,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 597,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8914,
+      "kimarite": "tsukiotoshi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9089,
+    "rank": "Jonidan 10 East",
+    "shikonaEn": "Iinoryu",
+    "shikonaJp": "飯の竜(いいのりゅう)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 421,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 369,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 398,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8948,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 233,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "fusen win",
+      "opponentID": 510,
+      "kimarite": "fusen"
+     }
+    ]
+   },
+   {
+    "rikishiID": 434,
+    "rank": "Jonidan 11 East",
+    "shikonaEn": "Asahabataki",
+    "shikonaJp": "朝翔(あさはばたき)",
+    "wins": 6,
+    "losses": 1,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 508,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9089,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 394,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 426,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 469,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 202,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9041,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 426,
+    "rank": "Jonidan 12 East",
+    "shikonaEn": "Ryuseiyama",
+    "shikonaJp": "龍成山(りゅうせいやま)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 398,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 203,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 508,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 421,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 257,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "win",
+      "opponentID": 369,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 369,
+    "rank": "Jonidan 13 East",
+    "shikonaEn": "Buomaru",
+    "shikonaJp": "武旺丸(ぶおうまる)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 203,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 398,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9089,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 233,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9118,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 394,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 426,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 264,
+    "rank": "Jonidan 14 East",
+    "shikonaEn": "Taranami",
+    "shikonaJp": "多良浪(たらなみ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 8891,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 202,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9067,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 332,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 490,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8930,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 333,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 394,
+    "rank": "Jonidan 15 East",
+    "shikonaEn": "Daikinryu",
+    "shikonaJp": "大錦龍(だいきんりゅう)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 202,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8891,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 490,
+      "kimarite": "tottari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8887,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 369,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 399,
+      "kimarite": "uchimuso"
+     }
+    ]
+   },
+   {
+    "rikishiID": 510,
+    "rank": "Jonidan 16 East",
+    "shikonaEn": "Naniwamusashi",
+    "shikonaJp": "浪速武蔵(なにわむさし)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 490,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 332,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8891,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 390,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 527,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 277,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "fusen loss",
+      "opponentID": 9089,
+      "kimarite": "fusen"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9067,
+    "rank": "Jonidan 17 East",
+    "shikonaEn": "Ikazuchishu",
+    "shikonaJp": "雷修(いかづちしゅう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 332,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 490,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 264,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 508,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 202,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 299,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 473,
+    "rank": "Jonidan 18 East",
+    "shikonaEn": "Harimao",
+    "shikonaJp": "播磨皇(はりまおう)",
+    "wins": 0,
+    "losses": 2,
+    "absences": 5,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 331,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "fusen loss",
+      "opponentID": 8890,
+      "kimarite": "fusen"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 331,
+    "rank": "Jonidan 19 East",
+    "shikonaEn": "Amane",
+    "shikonaJp": "天(あまね)",
+    "wins": 7,
+    "losses": 0,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 473,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9058,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 8930,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9041,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 508,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8903,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 531,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9058,
+    "rank": "Jonidan 20 East",
+    "shikonaEn": "Asarikimaru",
+    "shikonaJp": "朝力丸(あさりきまる)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8890,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 331,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 346,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 299,
+      "kimarite": "uchigake"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8887,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 233,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 233,
+    "rank": "Jonidan 21 East",
+    "shikonaEn": "Shuji",
+    "shikonaJp": "周志(しゅうじ)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 8930,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 346,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 369,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8891,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9089,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9058,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8898,
+    "rank": "Jonidan 22 East",
+    "shikonaEn": "Datenoumi",
+    "shikonaJp": "達ノ海(だてのうみ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 299,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 233,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9058,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 337,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 332,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 348,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9067,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 346,
+    "rank": "Jonidan 23 East",
+    "shikonaEn": "Hamadayama",
+    "shikonaJp": "浜田山(はまだやま)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 8887,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 348,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 233,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9058,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "win",
+      "opponentID": 390,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 337,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 477,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 337,
+    "rank": "Jonidan 24 East",
+    "shikonaEn": "Asanojo",
+    "shikonaJp": "朝乃丈(あさのじょう)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 348,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 8887,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9041,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9057,
+      "kimarite": "kimetaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 346,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 390,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9041,
+    "rank": "Jonidan 25 East",
+    "shikonaEn": "Hikarumusashi",
+    "shikonaJp": "光武蔵(ひかるむさし)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 390,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 624,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 337,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 331,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 348,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9123,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9057,
+    "rank": "Jonidan 26 East",
+    "shikonaEn": "Kakusho",
+    "shikonaJp": "鶴翔(かくしょう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 624,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 390,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9123,
+      "kimarite": "utchari"
+     },
+     {
+      "result": "win",
+      "opponentID": 277,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 337,
+      "kimarite": "kimetaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 223,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 304,
+      "kimarite": "yorikiri"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9123,
+    "rank": "Jonidan 27 East",
+    "shikonaEn": "Soedayama",
+    "shikonaJp": "添田山(そえだやま)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 277,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9066,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9057,
+      "kimarite": "utchari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 477,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 223,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9041,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 397,
+      "kimarite": "uwatenage"
+     }
+    ]
+   },
+   {
+    "rikishiID": 477,
+    "rank": "Jonidan 28 East",
+    "shikonaEn": "Aoifuji",
+    "shikonaJp": "蒼富士(あおいふじ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9066,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 277,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 624,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9123,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 304,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 563,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 346,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 223,
+    "rank": "Jonidan 29 East",
+    "shikonaEn": "Daishoki",
+    "shikonaJp": "大翔樹(だいしょうき)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 527,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 316,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 304,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9066,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9123,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9057,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9055,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 316,
+    "rank": "Jonidan 30 East",
+    "shikonaEn": "Kiboho",
+    "shikonaJp": "喜望鵬(きぼうほう)",
+    "wins": 6,
+    "losses": 1,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 304,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 223,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9066,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 419,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8903,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 397,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 508,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   }
+  ],
+  "west": [
+   {
+    "rikishiID": 8883,
+    "rank": "Jonidan 1 West",
+    "shikonaEn": "Anryukai",
+    "shikonaJp": "安琉海(あんりゅうかい)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 273,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 333,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 405,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 375,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8914,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "win",
+      "opponentID": 366,
+      "kimarite": "kubinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8880,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 333,
+    "rank": "Jonidan 2 West",
+    "shikonaEn": "Tenryuyama",
+    "shikonaJp": "天竜山(てんりゅうやま)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 405,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8883,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8880,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8907,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9108,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8912,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 264,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 366,
+    "rank": "Jonidan 3 West",
+    "shikonaEn": "Suio",
+    "shikonaJp": "翠桜(すいおう)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 8907,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9118,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "win",
+      "opponentID": 8912,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9108,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 597,
+      "kimarite": "kekaeshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8883,
+      "kimarite": "kubinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 601,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9118,
+    "rank": "Jonidan 4 West",
+    "shikonaEn": "Goto",
+    "shikonaJp": "後藤(ごとう)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8880,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 366,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 273,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8948,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 369,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 527,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 438,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 8912,
+    "rank": "Jonidan 5 West",
+    "shikonaEn": "Amidaishin",
+    "shikonaJp": "阿見大心(あみだいしん)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 597,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9137,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 366,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 438,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8907,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 333,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 406,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 257,
+    "rank": "Jonidan 6 West",
+    "shikonaEn": "Ryutsukasa",
+    "shikonaJp": "龍司(りゅうつかさ)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9108,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 469,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 421,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 597,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 438,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 426,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8891,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 126,
+    "rank": "Jonidan 7 West",
+    "shikonaEn": "Chiyooga",
+    "shikonaJp": "千代大牙(ちよおおが)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9108,
+    "rank": "Jonidan 8 West",
+    "shikonaEn": "Asasubaru",
+    "shikonaJp": "朝昴(あさすばる)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 257,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8948,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 203,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 366,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 333,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 326,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9137,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 469,
+    "rank": "Jonidan 9 West",
+    "shikonaEn": "Fujiyuho",
+    "shikonaJp": "藤雄峰(ふじゆうほう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8948,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 257,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9137,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 421,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8880,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8890,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 421,
+    "rank": "Jonidan 10 West",
+    "shikonaEn": "Ishiazuma",
+    "shikonaJp": "石東(いしあずま)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9089,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 508,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 257,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 469,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 426,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 203,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8930,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 508,
+    "rank": "Jonidan 11 West",
+    "shikonaEn": "Najima",
+    "shikonaJp": "名島(なじま)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 434,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 421,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 426,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9067,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 331,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 332,
+      "kimarite": "katasukashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 316,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 398,
+    "rank": "Jonidan 12 West",
+    "shikonaEn": "Asaazuma",
+    "shikonaJp": "朝東(あさあずま)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 426,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 369,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 202,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9089,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 203,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8891,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 490,
+      "kimarite": "yorikiri"
+     }
+    ]
+   },
+   {
+    "rikishiID": 203,
+    "rank": "Jonidan 13 West",
+    "shikonaEn": "Katsunofuji",
+    "shikonaJp": "克乃富士(かつのふじ)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 369,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 426,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9108,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8891,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 398,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 421,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 405,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8891,
+    "rank": "Jonidan 14 West",
+    "shikonaEn": "Tsurugifuji",
+    "shikonaJp": "都留樹富士(つるぎふじ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 264,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 394,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 510,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 203,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 233,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 398,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 257,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 202,
+    "rank": "Jonidan 15 West",
+    "shikonaEn": "Tosashimizu",
+    "shikonaJp": "土佐清水(とさしみず)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 394,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 264,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 398,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8930,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9067,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 434,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 332,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 490,
+    "rank": "Jonidan 16 West",
+    "shikonaEn": "Akinishiki",
+    "shikonaJp": "安芸錦(あきにしき)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 510,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9067,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 332,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 394,
+      "kimarite": "tottari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 264,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8890,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 398,
+      "kimarite": "yorikiri"
+     }
+    ]
+   },
+   {
+    "rikishiID": 332,
+    "rank": "Jonidan 17 West",
+    "shikonaEn": "Asahanshin",
+    "shikonaJp": "朝阪神(あさはんしん)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9067,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 510,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 490,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 264,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 508,
+      "kimarite": "katasukashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 202,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 236,
+    "rank": "Jonidan 18 West",
+    "shikonaEn": "Daishoryu",
+    "shikonaJp": "大昇龍(だいしょうりゅう)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8890,
+    "rank": "Jonidan 19 West",
+    "shikonaEn": "Masarufuji",
+    "shikonaJp": "優富士(まさるふじ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9058,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "fusen win",
+      "opponentID": 473,
+      "kimarite": "fusen"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 299,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8887,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8930,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 490,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 469,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8930,
+    "rank": "Jonidan 20 West",
+    "shikonaEn": "Chiyonoteru",
+    "shikonaJp": "千代の輝(ちよのてる)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 233,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 299,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 331,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 202,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 8890,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 264,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 421,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 299,
+    "rank": "Jonidan 21 West",
+    "shikonaEn": "Kayatoiwa",
+    "shikonaJp": "夏野登岩(かやといわ)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8898,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8930,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8890,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 348,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9058,
+      "kimarite": "uchigake"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9067,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8887,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8887,
+    "rank": "Jonidan 22 West",
+    "shikonaEn": "Kikushoki",
+    "shikonaJp": "菊昇基(きくしょうき)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 346,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 337,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 348,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8890,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 394,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9058,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 299,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 348,
+    "rank": "Jonidan 23 West",
+    "shikonaEn": "Sekizuka",
+    "shikonaJp": "関塚(せきづか)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 337,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 346,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8887,
+      "kimarite": "uwatedashinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 299,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9041,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8898,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9066,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 390,
+    "rank": "Jonidan 24 West",
+    "shikonaEn": "Chiyotaisei",
+    "shikonaJp": "千代大聖(ちよたいせい)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9041,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9057,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 277,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 510,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 346,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 399,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 337,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 404,
+    "rank": "Jonidan 25 West",
+    "shikonaEn": "Boshuyama",
+    "shikonaJp": "房州山(ぼうしゅうやま)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 624,
+    "rank": "Jonidan 26 West",
+    "shikonaEn": "Reonmaru",
+    "shikonaJp": "黎大丸(れおんまる)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9057,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9041,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 477,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 304,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8906,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9066,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 563,
+      "kimarite": "tsukitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 277,
+    "rank": "Jonidan 27 West",
+    "shikonaEn": "Furanshisu",
+    "shikonaJp": "冨蘭志壽(ふらんしす)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9123,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 477,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 390,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9057,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 563,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 510,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8906,
+      "kimarite": "yorikiri"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9066,
+    "rank": "Jonidan 28 West",
+    "shikonaEn": "Kazeoka",
+    "shikonaJp": "風凰花(かぜおうか)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 477,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9123,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 316,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 223,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9055,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 624,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 348,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 527,
+    "rank": "Jonidan 29 West",
+    "shikonaEn": "Tochikasuga",
+    "shikonaJp": "栃春日(とちかすが)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 223,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 304,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 399,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 563,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 510,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9118,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 321,
+      "kimarite": "katasukashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 304,
+    "rank": "Jonidan 30 West",
+    "shikonaEn": "Hitachigo",
+    "shikonaJp": "常陸號(ひたちごう)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 316,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 527,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 223,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 624,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 477,
+      "kimarite": "kimedashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9055,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9057,
+      "kimarite": "yorikiri"
+     }
+    ]
+   }
+  ]
+ },
+ "basho/202609/banzuke/Jonokuchi": {
+  "east": [
+   {
+    "rikishiID": 9120,
+    "rank": "Jonokuchi 1 East",
+    "shikonaEn": "Setonoryu",
+    "shikonaJp": "瀬戸ノ竜(せとのりゅう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9045,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9053,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 462,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9113,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 581,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 543,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 525,
+    "rank": "Jonokuchi 2 East",
+    "shikonaEn": "Okuni",
+    "shikonaJp": "大國(おおくに)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 582,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 462,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 581,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9045,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9077,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9113,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 501,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 462,
+    "rank": "Jonokuchi 3 East",
+    "shikonaEn": "Shishimaru",
+    "shikonaJp": "獅子丸(ししまる)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 501,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 525,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9120,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9127,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9048,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8935,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9083,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 581,
+    "rank": "Jonokuchi 4 East",
+    "shikonaEn": "Azumayama",
+    "shikonaJp": "東山(あずまやま)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 494,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9113,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 525,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 543,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9120,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9083,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9138,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9113,
+    "rank": "Jonokuchi 5 East",
+    "shikonaEn": "Kyokutaiyo",
+    "shikonaJp": "旭大陽(きょくたいよう)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9125,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 581,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9048,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9120,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 501,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 525,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9140,
+      "kimarite": "utchari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9072,
+    "rank": "Jonokuchi 6 East",
+    "shikonaEn": "Tensei",
+    "shikonaJp": "天清(てんせい)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9083,
+    "rank": "Jonokuchi 7 East",
+    "shikonaEn": "Usagifuji",
+    "shikonaJp": "兎富士(うさぎふじ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9129,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9127,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9125,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8941,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9146,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 581,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 462,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9114,
+    "rank": "Jonokuchi 8 East",
+    "shikonaEn": "Chiyoshinzan",
+    "shikonaJp": "千代真山(ちよしんざん)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9048,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8941,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9130,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 492,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 542,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 582,
+      "kimarite": "okuridashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9081,
+    "rank": "Jonokuchi 9 East",
+    "shikonaEn": "Kazenohana",
+    "shikonaJp": "風ノ華(かぜのはな)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8941,
+      "kimarite": "kakenage"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9129,
+      "kimarite": "kirikaeshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9138,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9048,
+      "kimarite": "kubinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9130,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9125,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9132,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9138,
+    "rank": "Jonokuchi 10 East",
+    "shikonaEn": "Uza",
+    "shikonaJp": "宇座(うざ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9140,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9130,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9081,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9132,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 509,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 581,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 509,
+    "rank": "Jonokuchi 11 East",
+    "shikonaEn": "Okuniyama",
+    "shikonaJp": "大國山(おおくにやま)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9130,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9140,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8941,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 529,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 558,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9138,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9148,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9132,
+    "rank": "Jonokuchi 12 East",
+    "shikonaEn": "Shimano",
+    "shikonaJp": "島野(しまの)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 558,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 595,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 529,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9138,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8941,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9140,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9081,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 529,
+    "rank": "Jonokuchi 13 East",
+    "shikonaEn": "Higonoryu",
+    "shikonaJp": "肥後ノ龍(ひごのりゅう)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 595,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 558,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9132,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 509,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8941,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 492,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 594,
+    "rank": "Jonokuchi 14 East",
+    "shikonaEn": "Moriurara",
+    "shikonaJp": "森麗(もりうらら)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "fusen win",
+      "opponentID": 9128,
+      "kimarite": "fusen"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8934,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9145,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9148,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 529,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9114,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 542,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9133,
+    "rank": "Jonokuchi 15 East",
+    "shikonaEn": "Honda",
+    "shikonaJp": "本多(ほんだ)",
+    "wins": 0,
+    "losses": 7,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8934,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9145,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 595,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 494,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9150,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 542,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 591,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8899,
+    "rank": "Jonokuchi 16 East",
+    "shikonaEn": "Togyokuko",
+    "shikonaJp": "東玉康(とうぎょくこう)",
+    "wins": 3,
+    "losses": 1,
+    "absences": 3,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 542,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9150,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9148,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 595,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 591,
+    "rank": "Jonokuchi 17 East",
+    "shikonaEn": "Anzakura",
+    "shikonaJp": "安櫻(あんざくら)",
+    "wins": 1,
+    "losses": 0,
+    "absences": 6,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9145,
+    "rank": "Jonokuchi 18 East",
+    "shikonaEn": "Eisei",
+    "shikonaJp": "栄誠(えいせい)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8934,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9129,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9146,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8872,
+    "rank": "Jonokuchi 19 East",
+    "shikonaEn": "Kuwae",
+    "shikonaJp": "桑江(くわえ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9146,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9148,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9150,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 492,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 595,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8934,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9148,
+    "rank": "Jonokuchi 20 East",
+    "shikonaEn": "Tengakufuji",
+    "shikonaJp": "天岳富士(てんがくふじ)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8872,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 542,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9149,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8899,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 509,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8942,
+    "rank": "Jonokuchi 21 East",
+    "shikonaEn": "Daiko",
+    "shikonaJp": "大光(だいこう)",
+    "wins": 0,
+    "losses": 0,
+    "absences": 7,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9150,
+    "rank": "Jonokuchi 22 East",
+    "shikonaEn": "Tadokoro",
+    "shikonaJp": "田所(たどころ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 542,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9149,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8872,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 8899,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 492,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 558,
+      "kimarite": "oshidashi"
+     }
+    ]
+   }
+  ],
+  "west": [
+   {
+    "rikishiID": 582,
+    "rank": "Jonokuchi 1 West",
+    "shikonaEn": "Sadanojo",
+    "shikonaJp": "佐田の城(さだのじょう)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 525,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 501,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9053,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8937,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9073,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8940,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "okuridashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 501,
+    "rank": "Jonokuchi 2 West",
+    "shikonaEn": "Bakukoshin",
+    "shikonaJp": "爆虎神(ばくこしん)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 462,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 582,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9045,
+      "kimarite": "okuridashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9125,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9113,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8936,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 525,
+      "kimarite": "kotenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 494,
+    "rank": "Jonokuchi 3 West",
+    "shikonaEn": "Chiyooume",
+    "shikonaJp": "千代青梅(ちよおうめ)",
+    "wins": 1,
+    "losses": 6,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 581,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9125,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9127,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8936,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 453,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9130,
+      "kimarite": "isamiashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 9125,
+    "rank": "Jonokuchi 4 West",
+    "shikonaEn": "Kotohiranuma",
+    "shikonaJp": "琴平沼(ことひらぬま)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 9113,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 494,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9083,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 501,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9127,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9081,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8936,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 543,
+    "rank": "Jonokuchi 5 West",
+    "shikonaEn": "Kotofuno",
+    "shikonaJp": "琴布野(ことふの)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9127,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9048,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9140,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 581,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 458,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9045,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9120,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9127,
+    "rank": "Jonokuchi 6 West",
+    "shikonaEn": "Kokubo",
+    "shikonaJp": "小久保(こくぼ)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 543,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9083,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 494,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 462,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9125,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9048,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9129,
+      "kimarite": "isamiashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9129,
+    "rank": "Jonokuchi 7 West",
+    "shikonaEn": "Kotokawabuchi",
+    "shikonaJp": "琴川渕(ことかわぶち)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9083,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9081,
+      "kimarite": "kirikaeshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 558,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9145,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9127,
+      "kimarite": "isamiashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9048,
+    "rank": "Jonokuchi 8 West",
+    "shikonaEn": "Akenoyama",
+    "shikonaJp": "安氣乃山(あけのやま)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 543,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9113,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9081,
+      "kimarite": "kubinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 462,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9127,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9077,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8941,
+    "rank": "Jonokuchi 9 West",
+    "shikonaEn": "Wakasasaki",
+    "shikonaJp": "若佐々木(わかささき)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9081,
+      "kimarite": "kakenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 509,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9083,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9132,
+      "kimarite": "tsukiotoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 529,
+      "kimarite": "okuritaoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9149,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9140,
+    "rank": "Jonokuchi 10 West",
+    "shikonaEn": "Chiyonotaka",
+    "shikonaJp": "千代の貴(ちよのたか)",
+    "wins": 5,
+    "losses": 2,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9138,
+      "kimarite": "yoritaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 509,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 543,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 558,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9132,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9113,
+      "kimarite": "utchari"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9130,
+    "rank": "Jonokuchi 11 West",
+    "shikonaEn": "Kotoishida",
+    "shikonaJp": "琴石田(こといしだ)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 509,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9138,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 595,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9081,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9149,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 494,
+      "kimarite": "isamiashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 558,
+    "rank": "Jonokuchi 12 West",
+    "shikonaEn": "Kyonosato",
+    "shikonaJp": "京の里(きょうのさと)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9132,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 529,
+      "kimarite": "hikiotoshi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9129,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9140,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 509,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8934,
+      "kimarite": "tsukitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9150,
+      "kimarite": "oshidashi"
+     }
+    ]
+   },
+   {
+    "rikishiID": 595,
+    "rank": "Jonokuchi 13 West",
+    "shikonaEn": "Itakozakura",
+    "shikonaJp": "潮来桜(いたこざくら)",
+    "wins": 2,
+    "losses": 5,
+    "absences": 0,
+    "record": [
+     {
+      "result": "loss",
+      "opponentID": 529,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9132,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9130,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8934,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8872,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8899,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9128,
+    "rank": "Jonokuchi 14 West",
+    "shikonaEn": "Somanoshin",
+    "shikonaJp": "杣乃心(そまのしん)",
+    "wins": 1,
+    "losses": 1,
+    "absences": 5,
+    "record": [
+     {
+      "result": "fusen loss",
+      "opponentID": 594,
+      "kimarite": "fusen"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8937,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 492,
+    "rank": "Jonokuchi 15 West",
+    "shikonaEn": "Wakaonehara",
+    "shikonaJp": "若大根原(わかおおねはら)",
+    "wins": 3,
+    "losses": 1,
+    "absences": 3,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8872,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9150,
+      "kimarite": "shitatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 529,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 8934,
+    "rank": "Jonokuchi 16 West",
+    "shikonaEn": "Fukufukumaru",
+    "shikonaJp": "福福丸(ふくふくまる)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "hatakikomi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9145,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 595,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 558,
+      "kimarite": "tsukitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8872,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9144,
+    "rank": "Jonokuchi 17 West",
+    "shikonaEn": "Joshoyu",
+    "shikonaJp": "城勝雄(じょうしょうゆう)",
+    "wins": 7,
+    "losses": 0,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9145,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9146,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8934,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "win",
+      "opponentID": 9129,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9140,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9120,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8909,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9146,
+    "rank": "Jonokuchi 18 West",
+    "shikonaEn": "Hokuto",
+    "shikonaJp": "北勝(ほくと)",
+    "wins": 6,
+    "losses": 1,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8872,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9144,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9147,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9149,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9083,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9145,
+      "kimarite": "oshitaoshi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9045,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9147,
+    "rank": "Jonokuchi 19 West",
+    "shikonaEn": "Inoue",
+    "shikonaJp": "井上(いのうえ)",
+    "wins": 6,
+    "losses": 1,
+    "absences": 0,
+    "record": [
+     {
+      "result": "win",
+      "opponentID": 9148,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9149,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9146,
+      "kimarite": "sukuinage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 8872,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9138,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9129,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9145,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 9149,
+    "rank": "Jonokuchi 20 West",
+    "shikonaEn": "Yamaguchi",
+    "shikonaJp": "山口(やまぐち)",
+    "wins": 4,
+    "losses": 3,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 542,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "loss",
+      "opponentID": 9147,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9150,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9146,
+      "kimarite": "tsukidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9148,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9130,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 8941,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   },
+   {
+    "rikishiID": 542,
+    "rank": "Jonokuchi 21 West",
+    "shikonaEn": "Terunosato",
+    "shikonaJp": "輝の里(てるのさと)",
+    "wins": 3,
+    "losses": 4,
+    "absences": 0,
+    "record": [
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9149,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9150,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 9148,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "loss",
+      "opponentID": 8899,
+      "kimarite": "oshidashi"
+     },
+     {
+      "result": "win",
+      "opponentID": 9114,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 9133,
+      "kimarite": "yorikiri"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     },
+     {
+      "result": "win",
+      "opponentID": 594,
+      "kimarite": "uwatenage"
+     },
+     {
+      "result": "absent",
+      "opponentID": 7402,
+      "kimarite": ""
+     }
+    ]
+   }
+  ]
+ },
+ "basho/202609/torikumi/Makuuchi/5": {
+  "date": "202609",
+  "startDate": "2026-09-13T00:00:00Z",
+  "endDate": "2026-09-27T00:00:00Z",
+  "torikumi": [
+   {
+    "id": "202609-5-1-49-8866",
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "day": 5,
+    "matchNo": 1,
+    "eastId": 49,
+    "eastShikona": "Shonannoumi",
+    "eastRank": "Maegashira 17 East",
+    "westId": 8866,
+    "westShikona": "Toshinofuji",
+    "westRank": "Maegashira 16 West",
+    "kimarite": "yorikiri",
+    "winnerId": 8866,
+    "winnerEn": "Toshinofuji"
+   },
+   {
+    "id": "202609-5-2-14-39",
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "day": 5,
+    "matchNo": 2,
+    "eastId": 14,
+    "eastShikona": "Tamawashi",
+    "eastRank": "Juryo 3 East",
+    "westId": 39,
+    "westShikona": "Chiyoshoma",
+    "westRank": "Maegashira 14 West",
+    "kimarite": "yorikiri",
+    "winnerId": 39,
+    "winnerEn": "Chiyoshoma"
+   },
+   {
+    "id": "202609-5-9-24-11",
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "day": 5,
+    "matchNo": 9,
+    "eastId": 24,
+    "eastShikona": "Hiradoumi",
+    "eastRank": "Maegashira 8 West",
+    "westId": 11,
+    "westShikona": "Ichiyamamoto",
+    "westRank": "Maegashira 6 West",
+    "kimarite": "",
+    "winnerId": 0,
+    "winnerEn": "",
+    "winnerJp": ""
+   },
+   {
+    "id": "202609-5-14-8-44",
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "day": 5,
+    "matchNo": 14,
+    "eastId": 8,
+    "eastShikona": "Kotoshoho",
+    "eastRank": "Maegashira 1 East",
+    "westId": 44,
+    "westShikona": "Takayasu",
+    "westRank": "Maegashira 2 East",
+    "kimarite": "",
+    "winnerId": 0,
+    "winnerEn": "",
+    "winnerJp": ""
+   },
+   {
+    "id": "202609-5-20-8850-8857",
+    "bashoId": "202609",
+    "division": "Makuuchi",
+    "day": 5,
+    "matchNo": 20,
+    "eastId": 8850,
+    "eastShikona": "Onosato",
+    "eastRank": "Yokozuna 1 East",
+    "westId": 8857,
+    "westShikona": "Yoshinofuji",
+    "westRank": "Maegashira 2 West",
+    "kimarite": "",
+    "winnerId": 0,
+    "winnerEn": "",
+    "winnerJp": ""
+   },
+   {
+    "id": "x1",
+    "day": 5,
+    "matchNo": 6,
+    "eastId": 9001,
+    "eastShikona": "Onosato",
+    "westId": 9002,
+    "westShikona": "Hoshoryu",
+    "kimarite": "",
+    "winnerId": 0
+   },
+   {
+    "id": "x2",
+    "day": 5,
+    "matchNo": 7,
+    "eastId": 9003,
+    "westId": 9004,
+    "kimarite": "fusen",
+    "winnerId": 9004
+   },
+   {
+    "id": "x3",
+    "day": 5,
+    "matchNo": 8,
+    "eastId": 9005,
+    "westId": 9006,
+    "kimarite": " Yori-Kiri ",
+    "winnerId": 12345
+   },
+   {
+    "id": "x4",
+    "day": 5,
+    "eastShikona": "NoIds",
+    "westShikona": "NoIds2"
+   },
+   {
+    "id": "x5",
+    "day": 5,
+    "eastId": 9007,
+    "westId": 9008,
+    "kimarite": "fusensho",
+    "winnerId": 9007
+   },
+   {
+    "id": "x6",
+    "day": 5,
+    "matchNo": 0,
+    "eastId": 9009,
+    "westId": 9010,
+    "kimarite": "okuri-hikiotoshi",
+    "winnerId": 9010
+   }
+  ]
+ },
+ "basho/202609/torikumi/Makuuchi/6": {
+  "date": "202609",
+  "startDate": "2026-09-12T15:00:00Z",
+  "endDate": "2026-09-27T00:00:00Z"
+ },
+ "basho/202609/torikumi/Makushita/5": {
+  "torikumi": [
+   {
+    "matchNo": 1,
+    "eastId": 8860,
+    "eastShikona": "Inami",
+    "westId": 8861,
+    "westShikona": "Momo",
+    "kimarite": "oshidashi",
+    "winnerId": 8860
+   }
+  ]
+ },
+ "basho/202609/torikumi/Juryo/6": "ERROR",
+ "rikishis": {
+  "limit": 1000,
+  "skip": 0,
+  "total": 6,
+  "records": [
+   {
+    "id": 1001,
+    "sumoApiId": 1001,
+    "shikonaEn": "Hoshoryu",
+    "shikonaJp": "豊昇龍　智勝",
+    "heya": "Tatsunami",
+    "birthDate": "1999-05-22T00:00:00Z",
+    "shusshin": "Mongolia",
+    "height": 187,
+    "weight": 151.5,
+    "debut": "201801"
+   },
+   {
+    "id": 1002,
+    "shikonaEn": "Onosato",
+    "shikonaJp": "大の里",
+    "heya": "Nishonoseki",
+    "birthDate": "2000-06-07",
+    "shusshin": "Ishikawa",
+    "height": "192",
+    "weight": 0,
+    "debut": "2023.05"
+   },
+   {
+    "id": 1003,
+    "shikonaEn": "Asahifuji",
+    "shikonaJp": "旭富士(あさひふじ)",
+    "heya": "Isegahama",
+    "intai": "2026-01-16T00:00:00Z",
+    "height": "",
+    "debut": "202301"
+   },
+   {
+    "id": 1004,
+    "shikonaEn": "",
+    "shikonaJp": "",
+    "heya": "",
+    "birthDate": "2001-01-01T10:00:00"
+   },
+   {
+    "id": 1005,
+    "shikonaKana": "かな",
+    "shikonaEn": "Kana",
+    "heya": "Ōshima Beya"
+   },
+   {
+    "id": "abc",
+    "shikonaEn": "BadId"
+   }
+  ]
+ },
+ "kimarite": {
+  "records": [
+   {
+    "kimarite": "abisetaoshi",
+    "count": 10
+   },
+   {
+    "kimarite": "amiuchi",
+    "count": 9
+   },
+   {
+    "kimarite": "ashitori",
+    "count": 8
+   },
+   {
+    "kimarite": "chongake",
+    "count": 7
+   },
+   {
+    "kimarite": "dashinage",
+    "count": 6
+   },
+   {
+    "kimarite": "fumidashi",
+    "count": 5
+   },
+   {
+    "kimarite": "fusen",
+    "count": 4
+   },
+   {
+    "kimarite": "gasshohineri",
+    "count": 3
+   },
+   {
+    "kimarite": "hansoku",
+    "count": 2
+   },
+   {
+    "kimarite": "harimanage",
+    "count": 1
+   },
+   {
+    "kimarite": "hatakikomi",
+    "count": 0
+   },
+   {
+    "kimarite": "hikiotoshi",
+    "count": -1
+   },
+   {
+    "kimarite": " Yorikiri ",
+    "nameJp": "寄り切り",
+    "category": "基本技"
+   },
+   {
+    "code": "",
+    "name": "fallback-name"
+   },
+   {
+    "nameJp": "no code"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1871 @@
+{
+ "LANGS": [
+  "ko",
+  "ja",
+  "en"
+ ],
+ "LANG_LABEL": {
+  "ko": "한국어",
+  "ja": "日本語",
+  "en": "English"
+ },
+ "HTML_LANG": {
+  "ko": "ko",
+  "ja": "ja",
+  "en": "en"
+ },
+ "FONT_CSS": {
+  "ko": "family=IBM+Plex+Sans+KR:wght@300;400;500;600;700",
+  "ja": "family=IBM+Plex+Sans+JP:wght@300;400;500;600;700",
+  "en": "family=IBM+Plex+Sans:wght@300;400;500;600;700"
+ },
+ "RANK_NAMES": {
+  "Yokozuna": {
+   "ko": "요코즈나",
+   "ja": "横綱",
+   "en": "Yokozuna"
+  },
+  "Ozeki": {
+   "ko": "오제키",
+   "ja": "大関",
+   "en": "Ozeki"
+  },
+  "Sekiwake": {
+   "ko": "세키와케",
+   "ja": "関脇",
+   "en": "Sekiwake"
+  },
+  "Komusubi": {
+   "ko": "코무스비",
+   "ja": "小結",
+   "en": "Komusubi"
+  },
+  "Maegashira": {
+   "ko": "마에가시라",
+   "ja": "前頭",
+   "en": "Maegashira"
+  },
+  "Numbered": {
+   "ko": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ "DIV_NAMES": {
+  "Makuuchi": {
+   "ko": "마쿠우치",
+   "ja": "幕内",
+   "en": "Makuuchi"
+  },
+  "Juryo": {
+   "ko": "쥬료",
+   "ja": "十両",
+   "en": "Juryo"
+  },
+  "Makushita": {
+   "ko": "마쿠시타",
+   "ja": "幕下",
+   "en": "Makushita"
+  },
+  "Sandanme": {
+   "ko": "산단메",
+   "ja": "三段目",
+   "en": "Sandanme"
+  },
+  "Jonidan": {
+   "ko": "조니단",
+   "ja": "序二段",
+   "en": "Jonidan"
+  },
+  "Jonokuchi": {
+   "ko": "조노쿠치",
+   "ja": "序ノ口",
+   "en": "Jonokuchi"
+  }
+ },
+ "SIDE_NAMES": {
+  "E": {
+   "ko": "동",
+   "ja": "東",
+   "en": "East"
+  },
+  "W": {
+   "ko": "서",
+   "ja": "西",
+   "en": "West"
+  }
+ },
+ "STATUS_NAMES": {
+  "upcoming": {
+   "ko": "개막 전",
+   "ja": "初日前",
+   "en": "Not started"
+  },
+  "ongoing": {
+   "ko": "개최 중",
+   "ja": "開催中",
+   "en": "In progress"
+  },
+  "finished": {
+   "ko": "종료",
+   "ja": "終了",
+   "en": "Finished"
+  },
+  "unknown": {
+   "ko": "미정",
+   "ja": "未定",
+   "en": "Unknown"
+  }
+ },
+ "BASIS_NAMES": {
+  "history_table": {
+   "ko": "지난 10년 같은 자리·같은 성적의 실제 움직임",
+   "ja": "過去10年の同じ地位・同じ成績の実際の動き",
+   "en": "How the same rank and record actually moved over 10 years"
+  },
+  "juryo_demotion": {
+   "ko": "쥬료 → 마쿠시타 강등",
+   "ja": "十両から幕下へ陥落",
+   "en": "Demoted from Juryo to Makushita"
+  },
+  "yokozuna_lock": {
+   "ko": "요코즈나 — 강등 없음 (확정 규칙)",
+   "ja": "横綱 — 降格なし（明文規則）",
+   "en": "Yokozuna — never demoted (codified rule)"
+  },
+  "ozeki_art8_hold": {
+   "ko": "오제키 유지 — 편성요령 8조",
+   "ja": "大関据え置き — 番付編成要領8条",
+   "en": "Ozeki holds rank — Banzuke Rules art. 8"
+  },
+  "ozeki_art8_demotion": {
+   "ko": "오제키 강등 — 편성요령 8조",
+   "ja": "大関陥落 — 番付編成要領8条",
+   "en": "Ozeki demoted — Banzuke Rules art. 8"
+  },
+  "ozeki_art8_return": {
+   "ko": "오제키 특례 복귀 — 10승",
+   "ja": "大関特例復帰 — 10勝",
+   "en": "Ozeki special return — 10 wins"
+  },
+  "ozeki_promotion_signal": {
+   "ko": "오제키 승격 신호 — 3바쇼 33승 (경험칙)",
+   "ja": "大関昇進の目安 — 三場所33勝（慣例）",
+   "en": "Ozeki promotion signal — 33 wins over 3 basho (custom)"
+  },
+  "komusubi_11win_promotion": {
+   "ko": "코무스비 11승 승격 (경험칙)",
+   "ja": "小結11勝での昇進（慣例）",
+   "en": "Komusubi promoted on 11 wins (custom)"
+  },
+  "makekoshi_no_rise": {
+   "ko": "마케코시 — 올라가지 않음 (관례)",
+   "ja": "負け越し — 番付は上がらない（慣例）",
+   "en": "Make-koshi — does not move up (custom)"
+  },
+  "kachikoshi_hold": {
+   "ko": "카치코시 — 내려가지 않음 (관례)",
+   "ja": "勝ち越し — 番付は下がらない（慣例）",
+   "en": "Kachi-koshi — does not move down (custom)"
+  },
+  "makushita_promotion": {
+   "ko": "마쿠시타 → 쥬료 승격 (쥬료부터 시작)",
+   "ja": "幕下から十両へ昇進（十両から）",
+   "en": "Promoted from Makushita (starts in Juryo)"
+  },
+  "east_m1_kachikoshi": {
+   "ko": "東前頭筆頭 카치코시 (경험칙)",
+   "ja": "東前頭筆頭の勝ち越し（慣例）",
+   "en": "East Maegashira 1 kachikoshi (custom)"
+  },
+  "makushita15_zensho": {
+   "ko": "마쿠시타 15매목 전승 (내규)",
+   "ja": "幕下15枚目全勝（内規）",
+   "en": "Makushita 15 zensho (internal rule)"
+  },
+  "sekiwake_7win_komusubi": {
+   "ko": "세키와케 7승 — 코무스비로 한 칸 (관례)",
+   "ja": "関脇7勝 — 小結へ半枚（慣例）",
+   "en": "Sekiwake with 7 wins drops to Komusubi (custom)"
+  },
+  "sanyaku_fill": {
+   "ko": "산야쿠 정원 충원",
+   "ja": "三役の定員充足",
+   "en": "Filling the san'yaku slots"
+  },
+  "linear": {
+   "ko": "성적 기반 계산",
+   "ja": "成績に基づく計算",
+   "en": "Calculated from the record"
+  }
+ },
+ "VENUE_EN": {
+  "両国国技館": "Ryogoku Kokugikan",
+  "エディオンアリーナ大阪": "EDION Arena Osaka",
+  "大阪府立体育会館": "Osaka Prefectural Gymnasium",
+  "ドルフィンズアリーナ": "Dolphins Arena",
+  "愛知県体育館": "Aichi Prefectural Gymnasium",
+  "IGアリーナ": "IG Arena",
+  "福岡国際センター": "Fukuoka Kokusai Center"
+ },
+ "STRINGS": {
+  "한국어": {
+   "ko": "한국어",
+   "ja": "韓国語",
+   "en": "Korean"
+  },
+  "언어 고르기": {
+   "ko": "언어 고르기",
+   "ja": "言語の切り替え",
+   "en": "Choose a language"
+  },
+  "스모의 나침반": {
+   "ko": "스모의 나침반",
+   "ja": "相撲の羅針盤",
+   "en": "A compass for sumo"
+  },
+  "{site} — 일본 스모 반즈케와 예측": {
+   "ko": "{site} — 일본 스모 반즈케와 예측",
+   "ja": "{site} — 大相撲の番付と予想",
+   "en": "{site} — sumo banzuke and predictions"
+  },
+  "생성 {when}": {
+   "ko": "생성 {when}",
+   "ja": "生成 {when}",
+   "en": "Generated {when}"
+  },
+  "현재 반즈케": {
+   "ko": "현재 반즈케",
+   "ja": "現在の番付",
+   "en": "Current banzuke"
+  },
+  "진행 중 바쇼": {
+   "ko": "진행 중 바쇼",
+   "ja": "開催中の場所",
+   "en": "Current basho"
+  },
+  "예측": {
+   "ko": "예측",
+   "ja": "予想",
+   "en": "Prediction"
+  },
+  "선수 검색": {
+   "ko": "선수 검색",
+   "ja": "力士検索",
+   "en": "Rikishi search"
+  },
+  "헤야": {
+   "ko": "헤야",
+   "ja": "部屋",
+   "en": "Stables"
+  },
+  "지난 대회": {
+   "ko": "지난 대회",
+   "ja": "過去の場所",
+   "en": "Past basho"
+  },
+  "스모 기초 지식": {
+   "ko": "스모 기초 지식",
+   "ja": "相撲の基礎知識",
+   "en": "Sumo basics"
+  },
+  "{y}년 {m}월": {
+   "ko": "{y}년 {m}월",
+   "ja": "{y}年{m}月",
+   "en": "{m} {y}"
+  },
+  "{when} 바쇼": {
+   "ko": "{when} 바쇼",
+   "ja": "{when}場所",
+   "en": "{when} Basho"
+  },
+  "{w}승 {l}패": {
+   "ko": "{w}승 {l}패",
+   "ja": "{w}勝{l}敗",
+   "en": "{w}-{l}"
+  },
+  " {a}휴": {
+   "ko": " {a}휴",
+   "ja": " {a}休",
+   "en": "-{a}"
+  },
+  "-{a}휴": {
+   "ko": "-{a}휴",
+   "ja": "-{a}休",
+   "en": "-{a}"
+  },
+  "{a}휴": {
+   "ko": "{a}휴",
+   "ja": "{a}休",
+   "en": "{a} absent"
+  },
+  "전휴": {
+   "ko": "전휴",
+   "ja": "全休",
+   "en": "Fully absent"
+  },
+  "{a}일 휴장": {
+   "ko": "{a}일 휴장",
+   "ja": "{a}日休場",
+   "en": "Absent {a} days"
+  },
+  "적중": {
+   "ko": "적중",
+   "ja": "的中",
+   "en": "Exact"
+  },
+  "▲ {n}매": {
+   "ko": "▲ {n}매",
+   "ja": "▲ {n}枚",
+   "en": "▲ {n}"
+  },
+  "▼ {n}매": {
+   "ko": "▼ {n}매",
+   "ja": "▼ {n}枚",
+   "en": "▼ {n}"
+  },
+  "▲ {n}매 (예측보다 상승)": {
+   "ko": "▲ {n}매 (예측보다 상승)",
+   "ja": "▲ {n}枚（予想より上）",
+   "en": "▲ {n} (above forecast)"
+  },
+  "▼ {n}매 (예측보다 하락)": {
+   "ko": "▼ {n}매 (예측보다 하락)",
+   "ja": "▼ {n}枚（予想より下）",
+   "en": "▼ {n} (below forecast)"
+  },
+  "{v}매": {
+   "ko": "{v}매",
+   "ja": "{v}枚",
+   "en": "{v} ranks"
+  },
+  "전체": {
+   "ko": "전체",
+   "ja": "全体",
+   "en": "All"
+  },
+  "단 고르기": {
+   "ko": "단 고르기",
+   "ja": "段の絞り込み",
+   "en": "Filter by division"
+  },
+  "지위": {
+   "ko": "지위",
+   "ja": "地位",
+   "en": "Rank"
+  },
+  "승": {
+   "ko": "승",
+   "ja": "勝",
+   "en": "W"
+  },
+  "패": {
+   "ko": "패",
+   "ja": "敗",
+   "en": "L"
+  },
+  "예정": {
+   "ko": "예정",
+   "ja": "予定",
+   "en": "Scheduled"
+  },
+  "첫 대전": {
+   "ko": "첫 대전",
+   "ja": "初対戦",
+   "en": "First meeting"
+  },
+  "역대 {w}승 {l}패": {
+   "ko": "역대 {w}승 {l}패",
+   "ja": "通算 {w}勝{l}敗",
+   "en": "Head to head {w}-{l}"
+  },
+  "부전": {
+   "ko": "부전",
+   "ja": "不戦",
+   "en": "Default"
+  },
+  "휴장": {
+   "ko": "휴장",
+   "ja": "休場",
+   "en": "Absent"
+  },
+  "부전승": {
+   "ko": "부전승",
+   "ja": "不戦勝",
+   "en": "Win by default"
+  },
+  "부전패": {
+   "ko": "부전패",
+   "ja": "不戦敗",
+   "en": "Loss by default"
+  },
+  "{basho} 반즈케": {
+   "ko": "{basho} 반즈케",
+   "ja": "{basho}の番付",
+   "en": "{basho} banzuke"
+  },
+  "총 {n}명": {
+   "ko": "총 {n}명",
+   "ja": "全{n}人",
+   "en": "{n} rikishi"
+  },
+  "대회 시작 약 2주 전에 발표되어 15일 동안 바뀌지 않습니다.": {
+   "ko": "대회 시작 약 2주 전에 발표되어 15일 동안 바뀌지 않습니다.",
+   "ja": "初日の約2週間前に発表され、15日間変わりません。",
+   "en": "Published about two weeks before the tournament and unchanged for its 15 days."
+  },
+  "이 표는": {
+   "ko": "이 표는",
+   "ja": "この表は",
+   "en": "This table is"
+  },
+  "발표된 반즈케 그대로": {
+   "ko": "발표된 반즈케 그대로",
+   "ja": "発表された番付そのまま",
+   "en": "the banzuke exactly as published"
+  },
+  "입니다 — 지위·선수·헤야만 있습니다.": {
+   "ko": "입니다 — 지위·선수·헤야만 있습니다.",
+   "ja": "です — 地位・力士・部屋だけを載せています。",
+   "en": " — rank, rikishi and stable only."
+  },
+  "성적·휴장·오늘 대전은 다음 쪽에서 보세요:": {
+   "ko": "성적·휴장·오늘 대전은 다음 쪽에서 보세요:",
+   "ja": "成績・休場・本日の取組はこちら:",
+   "en": "For results, absences and today's bouts, see:"
+  },
+  "수록 현황": {
+   "ko": "수록 현황",
+   "ja": "収録状況",
+   "en": "What is on record"
+  },
+  "리키시": {
+   "ko": "리키시",
+   "ja": "力士",
+   "en": "Rikishi"
+  },
+  "은퇴 선수 포함": {
+   "ko": "은퇴 선수 포함",
+   "ja": "引退力士を含む",
+   "en": "retired rikishi included"
+  },
+  "반즈케 기록": {
+   "ko": "반즈케 기록",
+   "ja": "番付記録",
+   "en": "Banzuke entries"
+  },
+  "{n}개 대회": {
+   "ko": "{n}개 대회",
+   "ja": "{n}場所",
+   "en": "{n} basho"
+  },
+  "대전 기록": {
+   "ko": "대전 기록",
+   "ja": "取組記録",
+   "en": "Bout records"
+  },
+  "{basho} 반즈케 — 마쿠우치·쥬료 전원의 지위": {
+   "ko": "{basho} 반즈케 — 마쿠우치·쥬료 전원의 지위",
+   "ja": "{basho}の番付 — 幕内・十両全員の地位",
+   "en": "{basho} banzuke — every makuuchi and juryo rank"
+  },
+  "오늘": {
+   "ko": "오늘",
+   "ja": "本日",
+   "en": "today"
+  },
+  "내일": {
+   "ko": "내일",
+   "ja": "明日",
+   "en": "tomorrow"
+  },
+  "{d}일째": {
+   "ko": "{d}일째",
+   "ja": "{d}日目",
+   "en": "Day {d}"
+  },
+  "{n}경기 중 {done}경기 종료": {
+   "ko": "{n}경기 중 {done}경기 종료",
+   "ja": "{n}番中{done}番終了",
+   "en": "{done} of {n} bouts finished"
+  },
+  "{n}경기 · 아직 결과 없음": {
+   "ko": "{n}경기 · 아직 결과 없음",
+   "ja": "{n}番 · 結果はまだありません",
+   "en": "{n} bouts · no results yet"
+  },
+  "{day} 대전표도 나왔습니다.": {
+   "ko": "{day} 대전표도 나왔습니다.",
+   "ja": "{day}の取組も発表されました。",
+   "en": "Bouts for {day} have also been announced."
+  },
+  "{day} 대전": {
+   "ko": "{day} 대전",
+   "ja": "{day}の取組",
+   "en": "Bouts for {day}"
+  },
+  "이 선수 이름 아래에 붙어 있습니다 — 상대, 승패, 그리고 두 선수의 역대 전적입니다.": {
+   "ko": "이 선수 이름 아래에 붙어 있습니다 — 상대, 승패, 그리고 두 선수의 역대 전적입니다.",
+   "ja": "は力士名の下に付いています — 相手、勝敗、そして両者の通算対戦成績です。",
+   "en": " appear under each rikishi's name: the opponent, the result, and the two rikishi's head-to-head record."
+  },
+  "쉬고 있는 선수에게는 성적 옆에 휴장 표시가 붙습니다.": {
+   "ko": "쉬고 있는 선수에게는 성적 옆에 휴장 표시가 붙습니다.",
+   "ja": "休んでいる力士には成績の横に休場の表示が付きます。",
+   "en": "A rikishi sitting out is marked absent next to the record."
+  },
+  "아직 대전 기록이 없습니다": {
+   "ko": "아직 대전 기록이 없습니다",
+   "ja": "取組記録はまだありません",
+   "en": "No bouts recorded yet"
+  },
+  "대전 기록이 아직 없습니다. 본대회가 시작되면 이 자리에 그날의 상대와 역대 전적이 나옵니다.": {
+   "ko": "대전 기록이 아직 없습니다. 본대회가 시작되면 이 자리에 그날의 상대와 역대 전적이 나옵니다.",
+   "ja": "取組記録はまだありません。本場所が始まると、ここにその日の相手と通算対戦成績が並びます。",
+   "en": "No bouts have been recorded yet. Once the tournament starts, each day's opponent and the head-to-head record appear here."
+  },
+  "{when} 자료 · 대회 중에는 10분마다 갱신됩니다 — 새 결과는 새로고침(F5)하면 보입니다": {
+   "ko": "{when} 자료 · 대회 중에는 10분마다 갱신됩니다 — 새 결과는 새로고침(F5)하면 보입니다",
+   "ja": "{when}時点のデータ · 本場所中は10分ごとに更新されます — 新しい結果は再読み込み(F5)で表示されます",
+   "en": "Data as of {when} · refreshed every 10 minutes during a tournament — reload (F5) to see new results"
+  },
+  "'역대'는 이 사이트가 받아 둔 대전 기록에서 센 두 선수의 통산 전적으로, 앞 숫자가 그 선수의 승수입니다.": {
+   "ko": "'역대'는 이 사이트가 받아 둔 대전 기록에서 센 두 선수의 통산 전적으로, 앞 숫자가 그 선수의 승수입니다.",
+   "ja": "「通算」は本サイトが取り込んだ取組記録から数えた両者の対戦成績で、前の数字がその力士の勝ち数です。",
+   "en": "\"Head to head\" counts the two rikishi's bouts from the records this site holds; the first number is that rikishi's wins."
+  },
+  "발표된 서열표만 보려면 다음 쪽을 보세요:": {
+   "ko": "발표된 서열표만 보려면 다음 쪽을 보세요:",
+   "ja": "発表された番付だけを見るにはこちら:",
+   "en": "For the published banzuke alone, see:"
+  },
+  "{basho} 진행 상황": {
+   "ko": "{basho} 진행 상황",
+   "ja": "{basho}の経過",
+   "en": "{basho} in progress"
+  },
+  "{basho} — 성적·휴장·오늘 대전과 역대 전적": {
+   "ko": "{basho} — 성적·휴장·오늘 대전과 역대 전적",
+   "ja": "{basho} — 成績・休場・本日の取組と通算対戦成績",
+   "en": "{basho} — results, absences, today's bouts and head-to-head records"
+  },
+  "아카이브": {
+   "ko": "아카이브",
+   "ja": "アーカイブ",
+   "en": "Archive"
+  },
+  "수록된 {n}개 대회의 반즈케입니다. 대회를 눌러 서열표를 보세요.": {
+   "ko": "수록된 {n}개 대회의 반즈케입니다. 대회를 눌러 서열표를 보세요.",
+   "ja": "収録している{n}場所の番付です。場所を選ぶと番付が開きます。",
+   "en": "Banzuke for the {n} tournaments on record. Choose one to open it."
+  },
+  "{basho} 반즈케 전체": {
+   "ko": "{basho} 반즈케 전체",
+   "ja": "{basho}の番付全体",
+   "en": "The full {basho} banzuke"
+  },
+  "반즈케 예측": {
+   "ko": "반즈케 예측",
+   "ja": "番付予想",
+   "en": "Banzuke prediction"
+  },
+  "아직 예측이 없습니다": {
+   "ko": "아직 예측이 없습니다",
+   "ja": "予想はまだありません",
+   "en": "No prediction yet"
+  },
+  "대회가 끝난 다음 날 예측을 만들 수 있습니다.": {
+   "ko": "대회가 끝난 다음 날 예측을 만들 수 있습니다.",
+   "ja": "場所が終わった翌日から予想を作れます。",
+   "en": "A prediction can be made from the day after a tournament ends."
+  },
+  "예측은 언제 만드나요?": {
+   "ko": "예측은 언제 만드나요?",
+   "ja": "予想はいつ作るのか",
+   "en": "When is a prediction made?"
+  },
+  "대회 마지막 날(千秋楽) 다음 날부터 다음 반즈케 발표일까지 약 4주간이 예측을 게시할 수 있는 기간입니다.": {
+   "ko": "대회 마지막 날(千秋楽) 다음 날부터 다음 반즈케 발표일까지 약 4주간이 예측을 게시할 수 있는 기간입니다.",
+   "ja": "千秋楽の翌日から次の番付発表日までのおよそ4週間が、予想を出せる期間です。",
+   "en": "The window runs from the day after senshuraku to the next banzuke announcement, about four weeks."
+  },
+  "명단 없음": {
+   "ko": "명단 없음",
+   "ja": "番付外",
+   "en": "Not listed"
+  },
+  "실제 반즈케가 발표되었습니다.": {
+   "ko": "실제 반즈케가 발표되었습니다.",
+   "ja": "実際の番付が発表されました。",
+   "en": "The actual banzuke has been published."
+  },
+  "'실제 지위'는 발표된 반즈케입니다. '차이'는": {
+   "ko": "'실제 지위'는 발표된 반즈케입니다. '차이'는",
+   "ja": "「実際の地位」は発表された番付です。「差」は",
+   "en": "\"Actual rank\" is the published banzuke. \"Difference\" is"
+  },
+  "▲ 실제가 예측보다 위": {
+   "ko": "▲ 실제가 예측보다 위",
+   "ja": "▲ 実際が予想より上",
+   "en": "▲ actual above predicted"
+  },
+  "(=예측이 낮게 봤다)": {
+   "ko": "(=예측이 낮게 봤다)",
+   "ja": "（＝予想が低かった）",
+   "en": " (the prediction was too low)"
+  },
+  "▼ 실제가 예측보다 아래": {
+   "ko": "▼ 실제가 예측보다 아래",
+   "ja": "▼ 実際が予想より下",
+   "en": "▼ actual below predicted"
+  },
+  "(=예측이 높게 봤다) 입니다.": {
+   "ko": "(=예측이 높게 봤다) 입니다.",
+   "ja": "（＝予想が高かった）です。",
+   "en": " (the prediction was too high)."
+  },
+  "대상 {n}명 중": {
+   "ko": "대상 {n}명 중",
+   "ja": "対象{n}人のうち",
+   "en": "Of {n} rikishi:"
+  },
+  "적중 {n}명": {
+   "ko": "적중 {n}명",
+   "ja": "的中{n}人",
+   "en": "{n} exact"
+  },
+  "±1매 이내 {n}명": {
+   "ko": "±1매 이내 {n}명",
+   "ja": "±1枚以内{n}人",
+   "en": "{n} within one rank"
+  },
+  "평균 오차 {v}매": {
+   "ko": "평균 오차 {v}매",
+   "ja": "平均誤差{v}枚",
+   "en": "mean error {v} ranks"
+  },
+  "실제 반즈케는 발표되었지만 예측한 선수와 맞춰볼 수 있는 항목이 없습니다.": {
+   "ko": "실제 반즈케는 발표되었지만 예측한 선수와 맞춰볼 수 있는 항목이 없습니다.",
+   "ja": "実際の番付は発表されましたが、予想した力士と照合できる項目がありません。",
+   "en": "The actual banzuke is out, but none of the predicted rikishi can be matched against it."
+  },
+  "실제 반즈케 발표 전입니다.": {
+   "ko": "실제 반즈케 발표 전입니다.",
+   "ja": "実際の番付はまだ発表されていません。",
+   "en": "The actual banzuke is not out yet."
+  },
+  "{basho} 반즈케가 발표되면 이 자리에 실제 지위와 예측과의 차이가 함께 표시됩니다. 반즈케는 보통 대회 개막 약 2주 전 월요일에 발표됩니다.": {
+   "ko": "{basho} 반즈케가 발표되면 이 자리에 실제 지위와 예측과의 차이가 함께 표시됩니다. 반즈케는 보통 대회 개막 약 2주 전 월요일에 발표됩니다.",
+   "ja": "{basho}の番付が発表されると、ここに実際の地位と予想との差が並びます。番付は通常、初日の約2週間前の月曜日に発表されます。",
+   "en": "When the {basho} banzuke is published, the actual ranks and the gap from the prediction appear here. The banzuke is usually announced on a Monday about two weeks before the tournament."
+  },
+  "적중률": {
+   "ko": "적중률",
+   "ja": "的中率",
+   "en": "Accuracy"
+  },
+  "발표된 반즈케와 맞춰본 결과입니다.": {
+   "ko": "발표된 반즈케와 맞춰본 결과입니다.",
+   "ja": "発表された番付と照合した結果です。",
+   "en": "Measured against the published banzuke."
+  },
+  "±1매 이내": {
+   "ko": "±1매 이내",
+   "ja": "±1枚以内",
+   "en": "Within one rank"
+  },
+  "가 실제로 체감하는 정확도이고, 완전 일치는 동·서까지 맞아야 하는 가장 엄격한 기준입니다.": {
+   "ko": "가 실제로 체감하는 정확도이고, 완전 일치는 동·서까지 맞아야 하는 가장 엄격한 기준입니다.",
+   "ja": "が実感に近い精度で、完全一致は東西まで合う最も厳しい基準です。",
+   "en": " is the figure that matches what a reader notices; an exact match also requires the east or west side to be right, the strictest test."
+  },
+  "대회": {
+   "ko": "대회",
+   "ja": "場所",
+   "en": "Basho"
+  },
+  "완전 일치": {
+   "ko": "완전 일치",
+   "ja": "完全一致",
+   "en": "Exact match"
+  },
+  "평균 오차": {
+   "ko": "평균 오차",
+   "ja": "平均誤差",
+   "en": "Mean error"
+  },
+  "대상": {
+   "ko": "대상",
+   "ja": "対象",
+   "en": "Rikishi"
+  },
+  "모델": {
+   "ko": "모델",
+   "ja": "モデル",
+   "en": "Model"
+  },
+  "아직 채점된 예측이 없습니다. 예측한 대회의 반즈케가 실제로 발표되면 자동으로 채점됩니다.": {
+   "ko": "아직 채점된 예측이 없습니다. 예측한 대회의 반즈케가 실제로 발표되면 자동으로 채점됩니다.",
+   "ja": "採点済みの予想はまだありません。予想した場所の番付が発表されると自動で採点されます。",
+   "en": "No prediction has been scored yet. Scoring happens automatically once the banzuke for the predicted tournament is published."
+  },
+  "{basho} 예상 반즈케": {
+   "ko": "{basho} 예상 반즈케",
+   "ja": "{basho}の予想番付",
+   "en": "Predicted {basho} banzuke"
+  },
+  "{basho} 성적을 근거로 계산했습니다.": {
+   "ko": "{basho} 성적을 근거로 계산했습니다.",
+   "ja": "{basho}の成績をもとに計算しました。",
+   "en": "Calculated from the {basho} results."
+  },
+  "{when} 생성 · 공식 발표가 아닙니다.": {
+   "ko": "{when} 생성 · 공식 발표가 아닙니다.",
+   "ja": "{when}作成 · 公式発表ではありません。",
+   "en": "Generated {when} · not an official announcement."
+  },
+  "반즈케에는 정확한 규칙이 거의 없습니다.": {
+   "ko": "반즈케에는 정확한 규칙이 거의 없습니다.",
+   "ja": "番付編成に明確な規則はほとんどありません。",
+   "en": "There are almost no exact rules for the banzuke."
+  },
+  "성문 규정은 오제키 강등·복귀(편성요령 8조), 각 단 정원, 산야쿠 최소 정원 정도이고 매수 변동은 대부분 관례입니다. 그래서 이 예측은 정답이 아니라": {
+   "ko": "성문 규정은 오제키 강등·복귀(편성요령 8조), 각 단 정원, 산야쿠 최소 정원 정도이고 매수 변동은 대부분 관례입니다. 그래서 이 예측은 정답이 아니라",
+   "ja": "明文の規定は大関の陥落・復帰（番付編成要領8条）、各段の定員、三役の最低定員くらいで、枚数の増減は大半が慣例です。ですからこの予想が目指すのは正解ではなく、",
+   "en": "The written rules cover ozeki demotion and return (Banzuke Rules art. 8), the capacity of each division and the minimum san'yaku slots; the rest of the movement is custom. So this prediction does not aim to be right, but to be"
+  },
+  "재현 가능한 계산과 정직한 적중률": {
+   "ko": "재현 가능한 계산과 정직한 적중률",
+   "ja": "再現できる計算と正直な的中率",
+   "en": "a reproducible calculation with an honestly reported hit rate"
+  },
+  "을 목표로 합니다.": {
+   "ko": "을 목표로 합니다.",
+   "ja": "です。",
+   "en": "."
+  },
+  "예상 지위": {
+   "ko": "예상 지위",
+   "ja": "予想地位",
+   "en": "Predicted rank"
+  },
+  "선수": {
+   "ko": "선수",
+   "ja": "力士",
+   "en": "Rikishi"
+  },
+  "직전 지위": {
+   "ko": "직전 지위",
+   "ja": "前場所の地位",
+   "en": "Previous rank"
+  },
+  "직전 성적": {
+   "ko": "직전 성적",
+   "ja": "前場所の成績",
+   "en": "Previous record"
+  },
+  "확신도": {
+   "ko": "확신도",
+   "ja": "確信度",
+   "en": "Confidence"
+  },
+  "{basho} 반즈케 예측과 과거 적중률": {
+   "ko": "{basho} 반즈케 예측과 과거 적중률",
+   "ja": "{basho}の番付予想と過去の的中率",
+   "en": "{basho} banzuke prediction and past accuracy"
+  },
+  "수록된 대전이 없습니다": {
+   "ko": "수록된 대전이 없습니다",
+   "ja": "収録された取組がありません",
+   "en": "No bouts on record"
+  },
+  "{heya} 소속": {
+   "ko": "{heya} 소속",
+   "ja": "{heya}所属",
+   "en": "{heya} stable"
+  },
+  "{basho} 은퇴": {
+   "ko": "{basho} 은퇴",
+   "ja": "{basho}引退",
+   "en": "Retired {basho}"
+  },
+  "은퇴": {
+   "ko": "은퇴",
+   "ja": "引退",
+   "en": "Retired"
+  },
+  "최고 지위": {
+   "ko": "최고 지위",
+   "ja": "最高位",
+   "en": "Highest rank"
+  },
+  "세키토리 재적": {
+   "ko": "세키토리 재적",
+   "ja": "関取在位",
+   "en": "Basho as sekitori"
+  },
+  "개 대회": {
+   "ko": "개 대회",
+   "ja": "場所",
+   "en": "basho"
+  },
+  "통산 (수록분)": {
+   "ko": "통산 (수록분)",
+   "ja": "通算（収録分）",
+   "en": "Career (recorded)"
+  },
+  "대회별 성적": {
+   "ko": "대회별 성적",
+   "ja": "場所別成績",
+   "en": "Results by basho"
+  },
+  "성적": {
+   "ko": "성적",
+   "ja": "成績",
+   "en": "Record"
+  },
+  "상대 전적": {
+   "ko": "상대 전적",
+   "ja": "対戦成績",
+   "en": "Head to head"
+  },
+  "2번 이상 맞붙은 상대입니다. 수록된 대전 기록 범위 안에서만 집계됩니다.": {
+   "ko": "2번 이상 맞붙은 상대입니다. 수록된 대전 기록 범위 안에서만 집계됩니다.",
+   "ja": "2回以上対戦した相手です。収録された取組記録の範囲だけで数えています。",
+   "en": "Opponents met at least twice, counted only within the bouts this site holds."
+  },
+  "상대": {
+   "ko": "상대",
+   "ja": "相手",
+   "en": "Opponent"
+  },
+  "대전": {
+   "ko": "대전",
+   "ja": "対戦",
+   "en": "Bouts"
+  },
+  "승 — 패": {
+   "ko": "승 — 패",
+   "ja": "勝 — 敗",
+   "en": "W — L"
+  },
+  "{name} 프로필 · 성적 이력 · 상대 전적": {
+   "ko": "{name} 프로필 · 성적 이력 · 상대 전적",
+   "ja": "{name} プロフィール・成績履歴・対戦成績",
+   "en": "{name} — profile, results and head-to-head records"
+  },
+  "리키시 찾기": {
+   "ko": "리키시 찾기",
+   "ja": "力士を探す",
+   "en": "Find a rikishi"
+  },
+  "반즈케에 오른 적이 있는 {n}명을 수록했습니다.": {
+   "ko": "반즈케에 오른 적이 있는 {n}명을 수록했습니다.",
+   "ja": "番付に名を載せたことのある{n}人を収録しています。",
+   "en": "{n} rikishi who have appeared on a banzuke."
+  },
+  "선수 이름으로 찾기": {
+   "ko": "선수 이름으로 찾기",
+   "ja": "力士名で探す",
+   "en": "Search by name"
+  },
+  "이름을 입력하세요 — 大の里 / Onosato / 오노사토": {
+   "ko": "이름을 입력하세요 — 大の里 / Onosato / 오노사토",
+   "ja": "名前を入力 — 大の里 / Onosato",
+   "en": "Type a name — 大の里 / Onosato"
+  },
+  "한국어·일본어·영어·가나 어느 쪽으로 쳐도 찾습니다. 헤야 이름도 됩니다.": {
+   "ko": "한국어·일본어·영어·가나 어느 쪽으로 쳐도 찾습니다. 헤야 이름도 됩니다.",
+   "ja": "漢字・かな・ローマ字のどれでも探せます。部屋名でも探せます。",
+   "en": "Kanji, kana and romaji all work, and so do stable names."
+  },
+  "시코나를 한국어·일본어·영어로 검색": {
+   "ko": "시코나를 한국어·일본어·영어로 검색",
+   "ja": "四股名を漢字・かな・ローマ字で検索",
+   "en": "Search shikona in kanji, kana or romaji"
+  },
+  "검색 자료를 불러오지 못했습니다.": {
+   "ko": "검색 자료를 불러오지 못했습니다.",
+   "ja": "検索データを読み込めませんでした。",
+   "en": "Could not load the search data."
+  },
+  "찾는 선수가 없습니다.": {
+   "ko": "찾는 선수가 없습니다.",
+   "ja": "該当する力士がいません。",
+   "en": "No rikishi found."
+  },
+  "{n}명 중 120명만 표시했습니다. 더 구체적으로 입력해 보세요.": {
+   "ko": "{n}명 중 120명만 표시했습니다. 더 구체적으로 입력해 보세요.",
+   "ja": "{n}人のうち120人だけ表示しています。もう少し絞って入力してください。",
+   "en": "Showing 120 of {n}. Try a more specific search."
+  },
+  "공식": {
+   "ko": "공식",
+   "ja": "公式",
+   "en": "Official"
+  },
+  "외 {n}명": {
+   "ko": "외 {n}명",
+   "ja": "ほか{n}人",
+   "en": "and {n} more"
+  },
+  "{mon} 일문": {
+   "ko": "{mon} 일문",
+   "ja": "{mon}一門",
+   "en": "{mon} ichimon"
+  },
+  "일문 미상": {
+   "ko": "일문 미상",
+   "ja": "一門不明",
+   "en": "Ichimon unknown"
+  },
+  "세키토리 {n}명": {
+   "ko": "세키토리 {n}명",
+   "ja": "関取{n}人",
+   "en": "{n} sekitori"
+  },
+  "헤야 디렉토리": {
+   "ko": "헤야 디렉토리",
+   "ja": "部屋一覧",
+   "en": "Stable directory"
+  },
+  "스모 헤야": {
+   "ko": "스모 헤야",
+   "ja": "相撲部屋",
+   "en": "Sumo stables"
+  },
+  "{n}개 헤야. 일문(一門)으로 걸러 볼 수 있습니다.": {
+   "ko": "{n}개 헤야. 일문(一門)으로 걸러 볼 수 있습니다.",
+   "ja": "{n}部屋。一門で絞り込めます。",
+   "en": "{n} stables. You can filter them by ichimon."
+  },
+  "일문 고르기": {
+   "ko": "일문 고르기",
+   "ja": "一門の絞り込み",
+   "en": "Filter by ichimon"
+  },
+  "일문은 헤야들의 계보 그룹입니다. 같은 일문끼리는 원칙적으로 본대회에서 맞붙지 않습니다.": {
+   "ko": "일문은 헤야들의 계보 그룹입니다. 같은 일문끼리는 원칙적으로 본대회에서 맞붙지 않습니다.",
+   "ja": "一門は部屋の系譜のまとまりです。同じ一門どうしは原則として本場所で対戦しません。",
+   "en": "An ichimon is a lineage group of stables. Stables in the same ichimon do not normally meet in tournament bouts."
+  },
+  "자세한 설명은 다음 쪽에 있습니다:": {
+   "ko": "자세한 설명은 다음 쪽에 있습니다:",
+   "ja": "詳しくはこちら:",
+   "en": "More on this page:"
+  },
+  "협회가 2025년 4월 통달로 헤야 SNS 를 규제하면서,": {
+   "ko": "협회가 2025년 4월 통달로 헤야 SNS 를 규제하면서,",
+   "ja": "協会が2025年4月の通達で部屋のSNSを規制したため、",
+   "en": "Since the association's April 2025 directive on stable social media,"
+  },
+  "본대회 기간 중에는 새 영상이 올라오지 않습니다.": {
+   "ko": "본대회 기간 중에는 새 영상이 올라오지 않습니다.",
+   "ja": "本場所中は新しい動画が出ません。",
+   "en": "no new videos are posted during a tournament."
+  },
+  "홀수 달에 채널이 조용한 것은 정상입니다.": {
+   "ko": "홀수 달에 채널이 조용한 것은 정상입니다.",
+   "ja": "奇数月にチャンネルが静かなのは正常です。",
+   "en": "A quiet channel in odd-numbered months is normal."
+  },
+  "이 일문에 해당하는 헤야가 없습니다.": {
+   "ko": "이 일문에 해당하는 헤야가 없습니다.",
+   "ja": "この一門に該当する部屋はありません。",
+   "en": "No stables in this ichimon."
+  },
+  "헤야별 소속 세키토리와 공식 YouTube·SNS 링크": {
+   "ko": "헤야별 소속 세키토리와 공식 YouTube·SNS 링크",
+   "ja": "部屋ごとの関取と公式YouTube・SNSのリンク",
+   "en": "Sekitori by stable, with official YouTube and social links"
+  },
+  "데와노우미": {
+   "ko": "데와노우미",
+   "ja": "出羽海",
+   "en": "Dewanoumi"
+  },
+  "니쇼노세키": {
+   "ko": "니쇼노세키",
+   "ja": "二所ノ関",
+   "en": "Nishonoseki"
+  },
+  "토키츠카제": {
+   "ko": "토키츠카제",
+   "ja": "時津風",
+   "en": "Tokitsukaze"
+  },
+  "타카사고": {
+   "ko": "타카사고",
+   "ja": "高砂",
+   "en": "Takasago"
+  },
+  "이세가하마": {
+   "ko": "이세가하마",
+   "ja": "伊勢ヶ濱",
+   "en": "Isegahama"
+  },
+  "처음 보는 사람을 위한 안내": {
+   "ko": "처음 보는 사람을 위한 안내",
+   "ja": "はじめての方へ",
+   "en": "For newcomers"
+  },
+  "마쿠우치·마에가시라·쥬료가 무엇인지, 이 사이트의 표를 읽는 데 필요한 만큼만 정리했습니다.": {
+   "ko": "마쿠우치·마에가시라·쥬료가 무엇인지, 이 사이트의 표를 읽는 데 필요한 만큼만 정리했습니다.",
+   "ja": "幕内・前頭・十両とは何か、このサイトの表を読むのに必要な範囲でまとめました。",
+   "en": "What makuuchi, maegashira and juryo mean — only as much as you need to read the tables here."
+  },
+  "목차": {
+   "ko": "목차",
+   "ja": "目次",
+   "en": "Contents"
+  },
+  "출처": {
+   "ko": "출처",
+   "ja": "出典",
+   "en": "Sources"
+  },
+  "정원과 내규는 아래 자료를 확인하고 적었습니다. 정원은 바뀌는 일이 있으므로 본문에 '언제부터'를 함께 적어 두었습니다.": {
+   "ko": "정원과 내규는 아래 자료를 확인하고 적었습니다. 정원은 바뀌는 일이 있으므로 본문에 '언제부터'를 함께 적어 두었습니다.",
+   "ja": "定員と内規は下の資料を確認して書きました。定員は変わることがあるので、本文に「いつから」も添えてあります。",
+   "en": "Capacities and internal rules were taken from the sources below. Capacities change, so the text says since when."
+  },
+  "마쿠우치·쥬료·마에가시라 등 스모 반즈케를 읽는 데 필요한 기본 용어 정리": {
+   "ko": "마쿠우치·쥬료·마에가시라 등 스모 반즈케를 읽는 데 필요한 기본 용어 정리",
+   "ja": "幕内・十両・前頭など、番付を読むための基本用語",
+   "en": "Basic terms for reading a sumo banzuke: makuuchi, juryo, maegashira and the rest"
+  },
+  "성적·반즈케 데이터 출처:": {
+   "ko": "성적·반즈케 데이터 출처:",
+   "ja": "成績・番付データの出典:",
+   "en": "Results and banzuke data:"
+  },
+  "대전 결과와 서열은 사실 정보이며, 이 사이트는 그것을 구조화해 제공합니다.": {
+   "ko": "대전 결과와 서열은 사실 정보이며, 이 사이트는 그것을 구조화해 제공합니다.",
+   "ja": "取組結果と番付は事実そのものです。本サイトはそれを整理して示しています。",
+   "en": "Bout results and rankings are matters of fact; this site organizes and presents them."
+  },
+  "예측은 공식 발표가 아닙니다. 반즈케는 일본스모협회(日本相撲協会) 심판부가 편성하며, 매수 변동의 대부분은 성문 규정이 아닌 관례입니다.": {
+   "ko": "예측은 공식 발표가 아닙니다. 반즈케는 일본스모협회(日本相撲協会) 심판부가 편성하며, 매수 변동의 대부분은 성문 규정이 아닌 관례입니다.",
+   "ja": "予想は公式発表ではありません。番付は日本相撲協会審判部が編成し、枚数の増減はその大半が明文規定ではなく慣例によります。",
+   "en": "The predictions are not official. The banzuke is compiled by the Japan Sumo Association judging department, and most rank movement follows custom rather than a written rule."
+  },
+  "실제 지위": {
+   "ko": "실제 지위",
+   "ja": "実際の地位",
+   "en": "Actual rank"
+  },
+  "차이": {
+   "ko": "차이",
+   "ja": "差",
+   "en": "Difference"
+  },
+  "소속 헤야": {
+   "ko": "소속 헤야",
+   "ja": "部屋",
+   "en": "Stable"
+  },
+  "이 대회 대전 {n}경기": {
+   "ko": "이 대회 대전 {n}경기",
+   "ja": "この場所の取組 {n}番",
+   "en": "{n} bouts in this basho"
+  },
+  "이 대회 반즈케 전체 보기": {
+   "ko": "이 대회 반즈케 전체 보기",
+   "ja": "この場所の番付を見る",
+   "en": "See the full banzuke for this basho"
+  },
+  "{m}월 {d}일": {
+   "ko": "{m}월 {d}일",
+   "ja": "{m}月{d}日",
+   "en": "{m}/{d}"
+  },
+  "선수 이름 아래에 최근 두 날의 대전이 붙어 있습니다 — 상대, 승패, 그리고 두 선수의 역대 전적입니다.": {
+   "ko": "선수 이름 아래에 최근 두 날의 대전이 붙어 있습니다 — 상대, 승패, 그리고 두 선수의 역대 전적입니다.",
+   "ja": "力士名の下に直近2日分の取組が並びます — 対戦相手、勝敗、そして両者の通算対戦成績です。",
+   "en": "Under each rikishi are the last two days of bouts — opponent, result, and the head-to-head record."
+  },
+  "역대 상대전적 검색": {
+   "ko": "역대 상대전적 검색",
+   "ja": "対戦成績検索",
+   "en": "Head-to-Head Search"
+  },
+  "{basho} 반즈케 기준": {
+   "ko": "{basho} 반즈케 기준",
+   "ja": "{basho}番付基準",
+   "en": "Based on the {basho} banzuke"
+  },
+  "지금 반즈케에 오른 두 선수를 골라 역대 대전을 봅니다. 어느 대회에서 무엇으로 이기고 졌는지까지 나옵니다.": {
+   "ko": "지금 반즈케에 오른 두 선수를 골라 역대 대전을 봅니다. 어느 대회에서 무엇으로 이기고 졌는지까지 나옵니다.",
+   "ja": "現在の番付に載る力士を2人選ぶと、これまでの対戦がわかります。どの場所で、どの決まり手で勝ち負けしたかまで表示します。",
+   "en": "Pick two rikishi on the current banzuke to see every bout between them — which basho, and what technique decided it."
+  },
+  "선수 1": {
+   "ko": "선수 1",
+   "ja": "力士 1",
+   "en": "Rikishi 1"
+  },
+  "선수 2": {
+   "ko": "선수 2",
+   "ja": "力士 2",
+   "en": "Rikishi 2"
+  },
+  "검색": {
+   "ko": "검색",
+   "ja": "検索",
+   "en": "Search"
+  },
+  "이름 일부를 치거나 목록에서 고르세요": {
+   "ko": "이름 일부를 치거나 목록에서 고르세요",
+   "ja": "名前の一部を入力するか一覧から選択",
+   "en": "Type part of a name or pick from the list"
+  },
+  "기록 범위: {a} ~ {b}": {
+   "ko": "기록 범위: {a} ~ {b}",
+   "ja": "収録範囲: {a}〜{b}",
+   "en": "Records cover {a} – {b}"
+  },
+  "이 기능은 자바스크립트가 켜져 있어야 동작합니다.": {
+   "ko": "이 기능은 자바스크립트가 켜져 있어야 동작합니다.",
+   "ja": "この機能は JavaScript を有効にするとご利用いただけます。",
+   "en": "This feature needs JavaScript to be enabled."
+  },
+  "지금 반즈케 선수 두 명의 역대 대전 기록": {
+   "ko": "지금 반즈케 선수 두 명의 역대 대전 기록",
+   "ja": "現番付の力士2人の通算対戦成績",
+   "en": "Head-to-head record of any two rikishi on the current banzuke"
+  },
+  "맞는 선수가 없습니다.": {
+   "ko": "맞는 선수가 없습니다.",
+   "ja": "該当する力士がいません。",
+   "en": "No matching rikishi."
+  },
+  "두 칸 모두 목록에서 선수를 골라 주세요.": {
+   "ko": "두 칸 모두 목록에서 선수를 골라 주세요.",
+   "ja": "2つの欄の両方で力士を選んでください。",
+   "en": "Please pick a rikishi in both boxes."
+  },
+  "서로 다른 두 선수를 골라 주세요.": {
+   "ko": "서로 다른 두 선수를 골라 주세요.",
+   "ja": "異なる2人の力士を選んでください。",
+   "en": "Please pick two different rikishi."
+  },
+  "불러오는 중…": {
+   "ko": "불러오는 중…",
+   "ja": "読み込み中…",
+   "en": "Loading…"
+  },
+  "기록을 불러오지 못했습니다. 잠시 뒤 다시 눌러 주세요.": {
+   "ko": "기록을 불러오지 못했습니다. 잠시 뒤 다시 눌러 주세요.",
+   "ja": "記録を読み込めませんでした。しばらくしてからもう一度お試しください。",
+   "en": "Couldn't load the record. Please try again in a moment."
+  },
+  "아직 맞붙은 기록이 없습니다.": {
+   "ko": "아직 맞붙은 기록이 없습니다.",
+   "ja": "まだ対戦記録がありません。",
+   "en": "They have not met yet."
+  },
+  "총 {n}번 맞붙음": {
+   "ko": "총 {n}번 맞붙음",
+   "ja": "通算{n}回対戦",
+   "en": "{n} bouts in total"
+  },
+  "{a} ~ {b}": {
+   "ko": "{a} ~ {b}",
+   "ja": "{a}〜{b}",
+   "en": "{a} – {b}"
+  },
+  "부전 {n}번 포함": {
+   "ko": "부전 {n}번 포함",
+   "ja": "不戦{n}回を含む",
+   "en": "incl. {n} by default"
+  },
+  "{d} 대전 예정": {
+   "ko": "{d} 대전 예정",
+   "ja": "{d}に対戦予定",
+   "en": "Scheduled for {d}"
+  },
+  "일차": {
+   "ko": "일차",
+   "ja": "日目",
+   "en": "Day"
+  },
+  "결정수": {
+   "ko": "결정수",
+   "ja": "決まり手",
+   "en": "Kimarite"
+  },
+  "결과 없음": {
+   "ko": "결과 없음",
+   "ja": "結果なし",
+   "en": "No result"
+  },
+  "두 리키시의 맞대결": {
+   "ko": "두 리키시의 맞대결",
+   "ja": "2力士の対戦成績",
+   "en": "Two rikishi, head to head"
+  },
+  "선수 1 — 이름을 치거나 목록에서 고르세요": {
+   "ko": "선수 1 — 이름을 치거나 목록에서 고르세요",
+   "ja": "力士1 — 名前を入力するか一覧から選択",
+   "en": "Rikishi 1 — type a name or pick from the list"
+  },
+  "선수 2 — 이름을 치거나 목록에서 고르세요": {
+   "ko": "선수 2 — 이름을 치거나 목록에서 고르세요",
+   "ja": "力士2 — 名前を入力するか一覧から選択",
+   "en": "Rikishi 2 — type a name or pick from the list"
+  },
+  "지금 반즈케에 오른 {n}명 중 두 명을 골라 역대 대전을 봅니다. 기록은 {since}부터입니다.": {
+   "ko": "지금 반즈케에 오른 {n}명 중 두 명을 골라 역대 대전을 봅니다. 기록은 {since}부터입니다.",
+   "ja": "現番付の{n}人から2人を選ぶと、これまでの対戦がわかります。記録は{since}からです。",
+   "en": "Pick two of the {n} rikishi on the current banzuke to see every bout between them. Records start from {since}."
+  },
+  "지금 반즈케에 오른 {n}명 중 두 명을 골라 역대 대전을 봅니다.": {
+   "ko": "지금 반즈케에 오른 {n}명 중 두 명을 골라 역대 대전을 봅니다.",
+   "ja": "現番付の{n}人から2人を選ぶと、これまでの対戦がわかります。",
+   "en": "Pick two of the {n} rikishi on the current banzuke to see every bout between them."
+  },
+  "오늘의 대전": {
+   "ko": "오늘의 대전",
+   "ja": "本日の取組",
+   "en": "Today's Bouts"
+  },
+  "{d} 결과": {
+   "ko": "{d} 결과",
+   "ja": "{d} 結果",
+   "en": "{d} results"
+  },
+  "{d} 대진표": {
+   "ko": "{d} 대진표",
+   "ja": "{d} 取組",
+   "en": "{d} card"
+  },
+  "{n}경기 모두 끝났습니다": {
+   "ko": "{n}경기 모두 끝났습니다",
+   "ja": "全{n}番終了",
+   "en": "All {n} bouts finished"
+  },
+  "{n}경기 중 {done}경기 끝남": {
+   "ko": "{n}경기 중 {done}경기 끝남",
+   "ja": "{n}番中{done}番終了",
+   "en": "{done} of {n} bouts finished"
+  },
+  "{n}경기": {
+   "ko": "{n}경기",
+   "ja": "{n}番",
+   "en": "{n} bouts"
+  },
+  "역대 {a}–{b}": {
+   "ko": "역대 {a}–{b}",
+   "ja": "対戦 {a}–{b}",
+   "en": "H2H {a}–{b}"
+  },
+  "아직 대진표가 들어오지 않았습니다.": {
+   "ko": "아직 대진표가 들어오지 않았습니다.",
+   "ja": "まだ取組が届いていません。",
+   "en": "The card hasn't arrived yet."
+  },
+  "내일 대진표는 아직 발표되지 않았습니다. 보통 전날 오후에 나옵니다.": {
+   "ko": "내일 대진표는 아직 발표되지 않았습니다. 보통 전날 오후에 나옵니다.",
+   "ja": "明日の取組はまだ発表されていません。通常は前日の午後に発表されます。",
+   "en": "Tomorrow's card hasn't been announced yet. It usually comes out the afternoon before."
+  },
+  "아직 대진표가 발표되지 않았습니다. 첫날 대진표는 보통 이틀 전에 나옵니다.": {
+   "ko": "아직 대진표가 발표되지 않았습니다. 첫날 대진표는 보통 이틀 전에 나옵니다.",
+   "ja": "まだ取組が発表されていません。初日の取組は通常2日前に発表されます。",
+   "en": "No card has been announced yet. The opening-day card usually comes out two days before."
+  },
+  "오늘 결과와 내일 대진표입니다. 대회 중에는 10분마다 갱신됩니다 — 새로고침(F5)하면 새 결과가 보입니다.": {
+   "ko": "오늘 결과와 내일 대진표입니다. 대회 중에는 10분마다 갱신됩니다 — 새로고침(F5)하면 새 결과가 보입니다.",
+   "ja": "本日の結果と明日の取組です。場所中は10分ごとに更新されます — 再読み込み(F5)で新しい結果が表示されます。",
+   "en": "Today's results and tomorrow's card. Updated every 10 minutes during the basho — reload (F5) to see new results."
+  },
+  "대회가 끝났습니다. 마지막 날의 결과입니다.": {
+   "ko": "대회가 끝났습니다. 마지막 날의 결과입니다.",
+   "ja": "場所は終わりました。千秋楽の結果です。",
+   "en": "The basho is over. These are the final day's results."
+  },
+  "가운데의 '역대 3–1' 은 왼쪽(동) 선수 기준입니다. 누르면 두 선수의 역대 상대전적이 전부 나옵니다.": {
+   "ko": "가운데의 '역대 3–1' 은 왼쪽(동) 선수 기준입니다. 누르면 두 선수의 역대 상대전적이 전부 나옵니다.",
+   "ja": "中央の「対戦 3–1」は左側(東)の力士から見た成績です。押すと2人の全対戦成績が表示されます。",
+   "en": "The 'H2H 3–1' in the middle is from the left (East) rikishi's side. Click it for every bout between the two."
+  },
+  "오늘 결과와 내일 대진표, 역대 상대전적": {
+   "ko": "오늘 결과와 내일 대진표, 역대 상대전적",
+   "ja": "本日の結果と明日の取組、対戦成績",
+   "en": "Today's results, tomorrow's card and head-to-head records"
+  },
+  "오늘·내일": {
+   "ko": "오늘·내일",
+   "ja": "今日・明日",
+   "en": "Today & tomorrow"
+  },
+  "날짜 고르기": {
+   "ko": "날짜 고르기",
+   "ja": "日付を選ぶ",
+   "en": "Pick a day"
+  },
+  "{d} 대전 결과와 역대 상대전적": {
+   "ko": "{d} 대전 결과와 역대 상대전적",
+   "ja": "{d}の取組結果と対戦成績",
+   "en": "{d} bouts, results and head-to-head"
+  },
+  "반즈케 예측 ({basho})": {
+   "ko": "반즈케 예측 ({basho})",
+   "ja": "番付予想（{basho}）",
+   "en": "Banzuke prediction ({basho})"
+  },
+  "실제": {
+   "ko": "실제",
+   "ja": "実際",
+   "en": "Actual"
+  },
+  "직전": {
+   "ko": "직전",
+   "ja": "前場所",
+   "en": "Prev."
+  },
+  "칸마다 이름 아래에 {a}, 그리고 그 자리를 예상한 {b}가 붙어 있습니다.": {
+   "ko": "칸마다 이름 아래에 {a}, 그리고 그 자리를 예상한 {b}가 붙어 있습니다.",
+   "ja": "各欄の名前の下に{a}と、その地位を予想した{b}を載せています。",
+   "en": "Under each name: {a}, and the {b} behind the forecast."
+  },
+  "직전 대회의 지위와 성적": {
+   "ko": "직전 대회의 지위와 성적",
+   "ja": "前場所の地位と成績",
+   "en": "previous rank and record"
+  },
+  "근거와 확신도": {
+   "ko": "근거와 확신도",
+   "ja": "根拠と確信度",
+   "en": "basis and confidence"
+  },
+  "{a}~{b}의 실제 반즈케 변화 {n}회(연인원 {m}명)를 학습해 계산했습니다.": {
+   "ko": "{a}~{b}의 실제 반즈케 변화 {n}회(연인원 {m}명)를 학습해 계산했습니다.",
+   "ja": "{a}〜{b}の実際の番付{n}回分の変化（のべ{m}人）から学んで計算しました。",
+   "en": "Learned from {n} real banzuke changes ({m} rikishi moves), {a} – {b}."
+  },
+  "마쿠시타 아래는 {a}~{b}의 실제 반즈케 변화 {n}회(연인원 {m}명)를 따로 학습했습니다.": {
+   "ko": "마쿠시타 아래는 {a}~{b}의 실제 반즈케 변화 {n}회(연인원 {m}명)를 따로 학습했습니다.",
+   "ja": "幕下以下は{a}〜{b}の実際の番付{n}回分の変化（のべ{m}人）から別に学びました。",
+   "en": "Makushita and below learned separately from {n} real banzuke changes ({m} rikishi moves), {a} – {b}."
+  },
+  "신입은 예측하지 않습니다.": {
+   "ko": "신입은 예측하지 않습니다.",
+   "ja": "新弟子は予想しません。",
+   "en": "New recruits are not predicted."
+  },
+  "마에즈모를 거쳐 처음 이름을 올리는 신입과 반즈케 밖에서 돌아오는 선수는 직전 대회 성적이 없어 자리를 계산할 수 없습니다. 실제 반즈케에서는 이들이 조노쿠치 아래쪽에 붙으므로, 조노쿠치의 매수와 인원은 실제와 몇 매 어긋날 수 있습니다.": {
+   "ko": "마에즈모를 거쳐 처음 이름을 올리는 신입과 반즈케 밖에서 돌아오는 선수는 직전 대회 성적이 없어 자리를 계산할 수 없습니다. 실제 반즈케에서는 이들이 조노쿠치 아래쪽에 붙으므로, 조노쿠치의 매수와 인원은 실제와 몇 매 어긋날 수 있습니다.",
+   "ja": "前相撲を経て初めて番付に載る新弟子と、番付外から戻る力士は前場所の成績がないため地位を計算できません。実際の番付ではこの力士たちが序ノ口の下の方に入るため、序ノ口の枚数と人数は実際と数枚ずれることがあります。",
+   "en": "Newcomers coming up from maezumo and rikishi returning from off the banzuke have no previous record, so their ranks cannot be calculated. On the real banzuke they join the lower part of Jonokuchi, so Jonokuchi numbers and size may differ by a few slots."
+  },
+  "단별 적중": {
+   "ko": "단별 적중",
+   "ja": "段別の的中",
+   "en": "Accuracy by division"
+  },
+  "단": {
+   "ko": "단",
+   "ja": "段",
+   "en": "Division"
+  },
+  "세키토리 (마쿠우치·쥬료)": {
+   "ko": "세키토리 (마쿠우치·쥬료)",
+   "ja": "関取（幕内・十両）",
+   "en": "Sekitori (Makuuchi & Juryo)"
+  },
+  "반즈케": {
+   "ko": "반즈케",
+   "ja": "番付",
+   "en": "Banzuke"
+  },
+  "헤야별": {
+   "ko": "헤야별",
+   "ja": "部屋別",
+   "en": "By stable"
+  },
+  "보기 고르기": {
+   "ko": "보기 고르기",
+   "ja": "表示の切り替え",
+   "en": "Choose a view"
+  },
+  "헤야 고르기": {
+   "ko": "헤야 고르기",
+   "ja": "部屋を選ぶ",
+   "en": "Choose a stable"
+  },
+  "— 헤야를 고르세요 —": {
+   "ko": "— 헤야를 고르세요 —",
+   "ja": "— 部屋を選んでください —",
+   "en": "— choose a stable —"
+  },
+  "헤야를 고르면 그 헤야 선수들의 예상 지위가 위에서부터 나옵니다.": {
+   "ko": "헤야를 고르면 그 헤야 선수들의 예상 지위가 위에서부터 나옵니다.",
+   "ja": "部屋を選ぶと、その部屋の力士の予想地位が上から表示されます。",
+   "en": "Pick a stable to see its rikishi's predicted ranks from the top down."
+  },
+  "{n}명": {
+   "ko": "{n}명",
+   "ja": "{n}人",
+   "en": "{n}"
+  },
+  "이름": {
+   "ko": "이름",
+   "ja": "四股名",
+   "en": "Name"
+  },
+  "변동": {
+   "ko": "변동",
+   "ja": "変動",
+   "en": "Move"
+  },
+  "근거": {
+   "ko": "근거",
+   "ja": "根拠",
+   "en": "Basis"
+  },
+  "헤야 미상": {
+   "ko": "헤야 미상",
+   "ja": "部屋不明",
+   "en": "Stable unknown"
+  },
+  "예상 반즈케": {
+   "ko": "예상 반즈케",
+   "ja": "番付予想",
+   "en": "Predicted banzuke"
+  },
+  "세키토리(마쿠우치·쥬료) 기준입니다.": {
+   "ko": "세키토리(마쿠우치·쥬료) 기준입니다.",
+   "ja": "関取（幕内・十両）が対象です。",
+   "en": "Sekitori (Makuuchi & Juryo) only."
+  },
+  "쥬료 승진": {
+   "ko": "쥬료 승진",
+   "ja": "十両昇進",
+   "en": "To Juryo"
+  },
+  "{w}승이면 유력 {p}": {
+   "ko": "{w}승이면 유력 {p}",
+   "ja": "{w}勝で有力 {p}",
+   "en": "{w} wins: likely {p}"
+  },
+  "{w}승이면 확실 {p}": {
+   "ko": "{w}승이면 확실 {p}",
+   "ja": "{w}勝で確実 {p}",
+   "en": "{w} wins: near-certain {p}"
+  },
+  "전승이면 유력 {p}": {
+   "ko": "전승이면 유력 {p}",
+   "ja": "全勝で有力 {p}",
+   "en": "7–0: likely {p}"
+  },
+  "전승이면 확실 {p}": {
+   "ko": "전승이면 확실 {p}",
+   "ja": "全勝で確実 {p}",
+   "en": "7–0: near-certain {p}"
+  },
+  "다음 바쇼 쥬료 승진 조건": {
+   "ko": "다음 바쇼 쥬료 승진 조건",
+   "ja": "来場所の十両昇進の目安",
+   "en": "What it takes to reach Juryo next basho"
+  },
+  "{n}매목": {
+   "ko": "{n}매목",
+   "ja": "{n}枚目",
+   "en": "No. {n}"
+  },
+  "매수": {
+   "ko": "매수",
+   "ja": "枚数",
+   "en": "Rank"
+  },
+  "조건": {
+   "ko": "조건",
+   "ja": "目安",
+   "en": "Needs"
+  },
+  "실제 발표된 지위 기준입니다.": {
+   "ko": "실제 발표된 지위 기준입니다.",
+   "ja": "発表された実際の地位で見ています。",
+   "en": "Based on the actual published ranks."
+  },
+  "예상 지위 기준입니다 (반즈케가 발표되면 실제 지위로 바뀝니다).": {
+   "ko": "예상 지위 기준입니다 (반즈케가 발표되면 실제 지위로 바뀝니다).",
+   "ja": "予想地位で見ています（番付が発表されると実際の地位に切り替わります）。",
+   "en": "Based on predicted ranks (switches to the actual ranks once the banzuke is published)."
+  },
+  "{a}~{b} 실제 반즈케에서, 같은 매수에서 같은 승수(휴장 없이)를 올린 선수가 다음 대회에 실제로 쥬료에 오른 비율입니다. 50% 이상을 '유력', 90% 이상을 '확실'로 적었습니다. 쥬료에서 몇 자리가 비느냐에 따라 달라지므로 보장은 아닙니다.": {
+   "ko": "{a}~{b} 실제 반즈케에서, 같은 매수에서 같은 승수(휴장 없이)를 올린 선수가 다음 대회에 실제로 쥬료에 오른 비율입니다. 50% 이상을 '유력', 90% 이상을 '확실'로 적었습니다. 쥬료에서 몇 자리가 비느냐에 따라 달라지므로 보장은 아닙니다.",
+   "ja": "{a}〜{b}の実際の番付で、同じ枚数で同じ勝ち数（休場なし）を挙げた力士が翌場所に実際に十両へ上がった割合です。50%以上を「有力」、90%以上を「確実」としました。十両の空き枠の数によって変わるため、保証ではありません。",
+   "en": "Share of rikishi at the same Makushita rank with the same record (no absences) who were actually in Juryo the next basho, {a} – {b}. 50%+ is 'likely', 90%+ 'near-certain'. It depends on how many Juryo slots open up, so it is not a guarantee."
+  },
+  "자세히 보기": {
+   "ko": "자세히 보기",
+   "ja": "詳しく見る",
+   "en": "Show details"
+  },
+  "접기": {
+   "ko": "접기",
+   "ja": "閉じる",
+   "en": "Hide"
+  },
+  "날짜별 승패": {
+   "ko": "날짜별 승패",
+   "ja": "日別の勝敗",
+   "en": "Day-by-day results"
+  },
+  "우승": {
+   "ko": "우승",
+   "ja": "優勝",
+   "en": "Yusho"
+  },
+  "준우승": {
+   "ko": "준우승",
+   "ja": "準優勝",
+   "en": "Runner-up"
+  },
+  "수훈상": {
+   "ko": "수훈상",
+   "ja": "殊勲賞",
+   "en": "Outstanding Performance"
+  },
+  "감투상": {
+   "ko": "감투상",
+   "ja": "敢闘賞",
+   "en": "Fighting Spirit"
+  },
+  "기능상": {
+   "ko": "기능상",
+   "ja": "技能賞",
+   "en": "Technique"
+  },
+  "우승 경쟁": {
+   "ko": "우승 경쟁",
+   "ja": "優勝争い",
+   "en": "Yusho race"
+  },
+  "우승 · 삼상": {
+   "ko": "우승 · 삼상",
+   "ja": "優勝・三賞",
+   "en": "Yusho & special prizes"
+  },
+  "최종 성적 상위": {
+   "ko": "최종 성적 상위",
+   "ja": "最終成績上位",
+   "en": "Final leaders"
+  },
+  "선두": {
+   "ko": "선두",
+   "ja": "トップ",
+   "en": "Leader"
+  },
+  "{n}패 차": {
+   "ko": "{n}패 차",
+   "ja": "{n}差",
+   "en": "{n} back"
+  },
+  "{l}패": {
+   "ko": "{l}패",
+   "ja": "{l}敗",
+   "en": "{l} losses"
+  },
+  "{d}일째 현재 · 남은 {r}일": {
+   "ko": "{d}일째 현재 · 남은 {r}일",
+   "ja": "{d}日目終了時点・残り{r}日",
+   "en": "After day {d} · {r} days left"
+  },
+  "{d}일째 현재": {
+   "ko": "{d}일째 현재",
+   "ja": "{d}日目終了時点",
+   "en": "After day {d}"
+  },
+  "금성": {
+   "ko": "금성",
+   "ja": "金星",
+   "en": "Kinboshi"
+  },
+  "카치코시": {
+   "ko": "카치코시",
+   "ja": "勝ち越し",
+   "en": "Kachi-koshi"
+  },
+  "마케코시": {
+   "ko": "마케코시",
+   "ja": "負け越し",
+   "en": "Make-koshi"
+  },
+  "7승 7패 등 동수": {
+   "ko": "7승 7패 등 동수",
+   "ja": "勝ち負け同数",
+   "en": "Even record"
+  },
+  "대회별 지위 변화": {
+   "ko": "대회별 지위 변화",
+   "ja": "場所ごとの地位の推移",
+   "en": "Rank by basho"
+  },
+  "마쿠우치 {n}": {
+   "ko": "마쿠우치 {n}",
+   "ja": "幕内{n}",
+   "en": "Makuuchi {n}"
+  },
+  "하위 단": {
+   "ko": "하위 단",
+   "ja": "幕下以下",
+   "en": "Lower divisions"
+  },
+  "하위 단 {n}": {
+   "ko": "하위 단 {n}",
+   "ja": "幕下以下{n}",
+   "en": "Lower {n}"
+  },
+  "삼상": {
+   "ko": "삼상",
+   "ja": "三賞",
+   "en": "Special prizes"
+  },
+  "마에가시라로 요코즈나를 이긴 수": {
+   "ko": "마에가시라로 요코즈나를 이긴 수",
+   "ja": "平幕で横綱に勝った数",
+   "en": "Wins over a yokozuna as a maegashira"
+  },
+  "선두 출전": {
+   "ko": "선두 출전",
+   "ja": "トップが登場",
+   "en": "Leader in action"
+  },
+  "금성 기회": {
+   "ko": "금성 기회",
+   "ja": "金星のチャンス",
+   "en": "Kinboshi chance"
+  },
+  "7승 7패": {
+   "ko": "7승 7패",
+   "ja": "7勝7敗",
+   "en": "7-7 decider"
+  },
+  "산야쿠 대결": {
+   "ko": "산야쿠 대결",
+   "ja": "三役対決",
+   "en": "Sanyaku clash"
+  },
+  "주목할 대전": {
+   "ko": "주목할 대전",
+   "ja": "注目の取組",
+   "en": "Bouts to watch"
+  },
+  "최신 결과 받기": {
+   "ko": "최신 결과 받기",
+   "ja": "最新の結果を取得",
+   "en": "Get latest results"
+  },
+  "누르면 Sumo-API 에서 경기 결과를 바로 받아 이 화면에 채웁니다. 공식 발표보다 늦을 수 있습니다.": {
+   "ko": "누르면 Sumo-API 에서 경기 결과를 바로 받아 이 화면에 채웁니다. 공식 발표보다 늦을 수 있습니다.",
+   "ja": "押すと Sumo-API から取組結果を直接取得し、この画面に反映します。公式発表より遅れることがあります。",
+   "en": "Fetches bout results directly from Sumo-API and fills them in on this page. May lag behind official results."
+  },
+  "받는 중…": {
+   "ko": "받는 중…",
+   "ja": "取得中…",
+   "en": "Loading…"
+  },
+  "결과를 받지 못했습니다. 잠시 뒤 다시 눌러 주세요.": {
+   "ko": "결과를 받지 못했습니다. 잠시 뒤 다시 눌러 주세요.",
+   "ja": "結果を取得できませんでした。少し待ってからもう一度押してください。",
+   "en": "Could not get results. Please try again in a moment."
+  },
+  "{t} 확인 · 새 결과 {n}경기": {
+   "ko": "{t} 확인 · 새 결과 {n}경기",
+   "ja": "{t} 確認 · 新しい結果 {n}番",
+   "en": "Checked {t} · {n} new results"
+  },
+  "{t} 확인 · 아직 새 결과가 없습니다": {
+   "ko": "{t} 확인 · 아직 새 결과가 없습니다",
+   "ja": "{t} 確認 · 新しい結果はまだありません",
+   "en": "Checked {t} · no new results yet"
+  },
+  "{t} 확인 · 이 화면의 경기가 모두 끝났습니다": {
+   "ko": "{t} 확인 · 이 화면의 경기가 모두 끝났습니다",
+   "ja": "{t} 確認 · この画面の取組はすべて終わりました",
+   "en": "Checked {t} · all bouts on this page are finished"
+  },
+  "광고 자리": {
+   "ko": "광고 자리",
+   "ja": "広告枠",
+   "en": "Ad space"
+  },
+  "언어를 고르세요": {
+   "ko": "언어를 고르세요",
+   "ja": "言語を選んでください",
+   "en": "Choose a language"
+  }
+ },
+ "BASHO_BY_MONTH": {
+  "1": [
+   "하츠 바쇼",
+   "初場所",
+   "Hatsu Basho"
+  ],
+  "3": [
+   "하루 바쇼",
+   "春場所",
+   "Haru Basho"
+  ],
+  "5": [
+   "나츠 바쇼",
+   "夏場所",
+   "Natsu Basho"
+  ],
+  "7": [
+   "나고야 바쇼",
+   "名古屋場所",
+   "Nagoya Basho"
+  ],
+  "9": [
+   "아키 바쇼",
+   "秋場所",
+   "Aki Basho"
+  ],
+  "11": [
+   "큐슈 바쇼",
+   "九州場所",
+   "Kyushu Basho"
+  ]
+ },
+ "BASHO_SPECIAL": {
+  "201105": [
+   "기량 심사 바쇼",
+   "技量審査場所",
+   "Technical Examination Basho"
+  ],
+  "202007": [
+   "7월 바쇼",
+   "七月場所",
+   "July Basho"
+  ],
+  "202011": [
+   "11월 바쇼",
+   "十一月場所",
+   "November Basho"
+  ],
+  "202103": [
+   "3월 바쇼",
+   "三月場所",
+   "March Basho"
+  ]
+ },
+ "THEME_WORDS": {
+  "system": [
+   [
+    "◐ 시스템",
+    "◐ 自動",
+    "◐ Auto"
+   ],
+   [
+    "화면 밝기: 기기 설정을 따름 — 눌러서 바꾸기",
+    "画面の明るさ: 端末の設定に従う — 押して切り替え",
+    "Appearance: follow device — click to change"
+   ]
+  ],
+  "light": [
+   [
+    "○ 밝게",
+    "○ ライト",
+    "○ Light"
+   ],
+   [
+    "화면 밝기: 밝게 — 눌러서 바꾸기",
+    "画面の明るさ: ライト — 押して切り替え",
+    "Appearance: light — click to change"
+   ]
+  ],
+  "dark": [
+   [
+    "● 어둡게",
+    "● ダーク",
+    "● Dark"
+   ],
+   [
+    "화면 밝기: 어둡게 — 눌러서 바꾸기",
+    "画面の明るさ: ダーク — 押して切り替え",
+    "Appearance: dark — click to change"
+   ]
+  ]
+ },
+ "NAME_NOTE_TITLE": [
+  "이름에 대하여",
+  "名前について",
+  "About the name"
+ ],
+ "NAME_NOTE": [
+  [
+   "PyxiSUMO 는 스모(相撲)와 나침반자리(Pyxis)를 겹쳐 지은 이름입니다.",
+   "Pyxis 는 라카유가 1751~52년 남쪽 하늘에 새로 그어 넣은 작은 별자리로, 뱃사람이 쓰던 나침반을 본떴습니다. 옛 아르고자리(Argo Navis) 자체는 아니지만, 라카유가 그 배를 카리나·푸피스·벨라 셋으로 나눈 하늘 곁에 놓여 있습니다. 88개 별자리 가운데 넓이 65위로 작고 어두워, 찾는 법을 알아야 비로소 보이는 자리입니다.",
+   "반즈케도 흩어진 성적을 한 장으로 정리해 놓은 것입니다. 그 사이에서 방향을 짚어 주는 나침반이고 싶어 붙인 이름입니다."
+  ],
+  [
+   "PyxiSUMO は「相撲」と「らしんばん座(Pyxis)」を重ねた名前です。",
+   "Pyxis は、ラカーユが1751〜52年に南天へ新しく設けた小さな星座で、船乗りが使った羅針盤をかたどっています。かつてのアルゴ座そのものではありませんが、ラカーユがその船をりゅうこつ座・とも座・ほ座の三つに分けた空のかたわらにあります。88星座のうち広さは65番目、小さく暗いので、探し方を知ってはじめて見えてくる星座です。",
+   "番付もまた、散らばった成績を一枚に整理したものです。その間で方角を示す羅針盤でありたい — そう願って付けた名前です。"
+  ],
+  [
+   "PyxiSUMO joins sumo with Pyxis, the constellation of the mariner's compass.",
+   "Lacaille drew Pyxis into the southern sky in 1751–52, modelled on the magnetic compass sailors steered by. It was never part of the old ship Argo Navis, though it sits beside the sky Lacaille divided into Carina, Puppis and Vela. Ranked 65th of the 88 constellations by area, and faint throughout, it is one you have to know how to find.",
+   "A banzuke, too, gathers scattered results onto a single sheet. The name is a wish — to be the compass that points the way between them."
+  ]
+ ],
+ "AWARD_NAMES": {
+  "yusho": "우승",
+  "jun_yusho": "준우승",
+  "shukun": "수훈상",
+  "kanto": "감투상",
+  "gino": "기능상"
+ },
+ "BADGE_TEXT": {
+  "race": "우승 경쟁",
+  "lead": "선두 출전",
+  "kinboshi": "금성 기회",
+  "decider": "7승 7패",
+  "sanyaku": "산야쿠 대결"
+ },
+ "SEARCH_TEXTS": {
+  "__TXT_LOAD_FAIL__": "검색 자료를 불러오지 못했습니다.",
+  "__TXT_NO_HIT__": "찾는 선수가 없습니다.",
+  "__TXT_RETIRED__": "은퇴",
+  "__TXT_TOO_MANY__": "{n}명 중 120명만 표시했습니다. 더 구체적으로 입력해 보세요."
+ },
+ "H2H_TEXTS": {
+  "__TXT_NO_HIT__": "맞는 선수가 없습니다.",
+  "__TXT_NO_PICK__": "두 칸 모두 목록에서 선수를 골라 주세요.",
+  "__TXT_SAME__": "서로 다른 두 선수를 골라 주세요.",
+  "__TXT_LOADING__": "불러오는 중…",
+  "__TXT_LOAD_FAIL__": "기록을 불러오지 못했습니다. 잠시 뒤 다시 눌러 주세요.",
+  "__TXT_NEVER__": "아직 맞붙은 기록이 없습니다.",
+  "__TXT_TOTAL__": "총 {n}번 맞붙음",
+  "__TXT_SPAN__": "{a} ~ {b}",
+  "__TXT_FUSEN_N__": "부전 {n}번 포함",
+  "__TXT_NEXT__": "{d} 대전 예정",
+  "__TXT_DAY__": "{d}일째",
+  "__TXT_COL_BASHO__": "대회",
+  "__TXT_COL_DAY__": "일차",
+  "__TXT_COL_KIM__": "결정수",
+  "__TXT_WIN__": "승",
+  "__TXT_LOSS__": "패",
+  "__TXT_FUSEN__": "부전",
+  "__TXT_PENDING__": "예정",
+  "__TXT_NO_RESULT__": "결과 없음"
+ },
+ "RESULTS_TEXTS": {
+  "__TXT_WIN__": "승",
+  "__TXT_LOSE__": "패",
+  "__TXT_FUSEN__": "부전",
+  "__TXT_LOADING__": "받는 중…",
+  "__TXT_FAIL__": "결과를 받지 못했습니다. 잠시 뒤 다시 눌러 주세요.",
+  "__TXT_NEW__": "{t} 확인 · 새 결과 {n}경기",
+  "__TXT_NONE__": "{t} 확인 · 아직 새 결과가 없습니다",
+  "__TXT_ALL__": "{t} 확인 · 이 화면의 경기가 모두 끝났습니다",
+  "__TXT_REC__": "역대 {a}–{b}",
+  "__TXT_DONE_SOME__": "{n}경기 중 {done}경기 끝남",
+  "__TXT_DONE_ALL__": "{n}경기 모두 끝났습니다"
+ }
+}

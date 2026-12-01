@@ -1,0 +1,26 @@
+// VS Code 설정 — web 폴더를 열었을 때만 쓰인다 / web フォルダを開いたときだけ使われる
+{
+  // web 에 설치된 TypeScript 를 쓴다 (빌드와 같은 판) / web にインストールした TypeScript を使う（ビルドと同じ版）
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  // 한국어·일본어 주석 / 韓国語・日本語コメント
+  "files.encoding": "utf8",
+
+  // 터미널은 Command Prompt — PowerShell 은 npm 실행을 막는 경우가 있다
+  // ターミナルは Command Prompt — PowerShell は npm の実行を止めることがある
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+
+  // 찾기(Ctrl+Shift+F)에서 만들어진 파일은 뺀다 / 検索で生成物は除く
+  "search.exclude": {
+    "**/node_modules": true,
+    "data": true,
+    "out": true,
+    ".next": true,
+    "check-out": true,
+    "public/h2h": true,
+    "public/assets/ko": true,
+    "public/assets/ja": true,
+    "public/assets/en": true
+  }
+}

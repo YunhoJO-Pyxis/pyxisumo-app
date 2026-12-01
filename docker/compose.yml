@@ -1,0 +1,41 @@
+# 내 PC 의 시험용 PostgreSQL (Docker Desktop) / 自分の PC の試験用 PostgreSQL（Docker Desktop）
+#
+#   켜기 / 起動:  L1_DB켜기.bat        (docker compose -f docker/compose.yml up -d)
+#   끄기 / 停止:  L9_DB끄기.bat        (자료는 남는다 / データは残る)
+#
+# 접속 / 接続:  postgresql://pyxisumo:pyxisumo-local@localhost:5433/pyxisumo
+#   · 이 PC 안에서만 열린다 (127.0.0.1) — 다른 기기에서는 들어올 수 없다.
+#     この PC の中だけで開く（127.0.0.1）— 他の機器からは入れない。
+#   · 5433 번을 쓴다 — 다른 PostgreSQL 이 5432 를 쓰고 있어도 부딪치지 않게.
+#     5433 番を使う — 別の PostgreSQL が 5432 を使っていてもぶつからないように。
+#   · 비밀번호는 이 PC 시험용이다. 미니 PC·인터넷에 올리는 DB 에는 다른 것을 쓴다.
+#     パスワードはこの PC の試験用。ミニ PC・公開 DB では別のものを使う。
+name: pyxisumo
+
+services:
+  db:
+    image: postgres:18
+    container_name: pyxisumo-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pyxisumo
+      # 내 PC 는 기본값, 미니 PC 는 /etc/pyxisumo/pyxisumo.env 의 PYXISUMO_DB_PASSWORD (처음 만들 때만 쓰인다)
+      # 自分の PC は既定値、ミニ PC は PYXISUMO_DB_PASSWORD（初回作成時のみ使われる）
+      POSTGRES_PASSWORD: ${PYXISUMO_DB_PASSWORD:-pyxisumo-local}
+      POSTGRES_DB: pyxisumo
+      TZ: Asia/Tokyo
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      # PostgreSQL 18 이미지는 /var/lib/postgresql 아래에 판 번호 폴더를 만든다
+      # PostgreSQL 18 のイメージは /var/lib/postgresql の下に版番号のフォルダを作る
+      - pgdata:/var/lib/postgresql
+      - ./scripts:/scripts:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pyxisumo -d pyxisumo"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata: {}
