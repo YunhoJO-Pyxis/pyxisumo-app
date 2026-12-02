@@ -3,7 +3,8 @@ chcp 65001 >nul 2>nul
 cd /d "%~dp0"
 title PyxiSUMO - publish to Cloudflare Pages
 rem Publish: DB -> web\data -> build -> Cloudflare Pages (see docs\05 "before the mini PC")
-rem Reads from .env: PYXISUMO_DOMAIN, PYXISUMO_CONTACT, PYXISUMO_ADS, CF_PAGES_PROJECT
+rem Reads from .env: PYXISUMO_DOMAIN, PYXISUMO_CONTACT, PYXISUMO_ADS, PYXISUMO_ADSENSE_PUB,
+rem   PYXISUMO_ADSENSE_SLOT_TOP, PYXISUMO_ADSENSE_SLOT_BOTTOM, CF_PAGES_PROJECT
 where npm >nul 2>nul
 if errorlevel 1 (
   echo.
@@ -38,12 +39,18 @@ if not exist "web\node_modules" (
 set "PYXISUMO_DOMAIN=pyxisumo.win"
 set "PYXISUMO_CONTACT="
 set "PYXISUMO_ADS="
+set "PYXISUMO_ADSENSE_PUB="
+set "PYXISUMO_ADSENSE_SLOT_TOP="
+set "PYXISUMO_ADSENSE_SLOT_BOTTOM="
 set "CF_PAGES_PROJECT=pyxisumo"
 if exist ".env" (
   for /f "usebackq eol=# tokens=1,* delims==" %%a in (".env") do (
     if /i "%%a"=="PYXISUMO_DOMAIN" set "PYXISUMO_DOMAIN=%%b"
     if /i "%%a"=="PYXISUMO_CONTACT" set "PYXISUMO_CONTACT=%%b"
     if /i "%%a"=="PYXISUMO_ADS" set "PYXISUMO_ADS=%%b"
+    if /i "%%a"=="PYXISUMO_ADSENSE_PUB" set "PYXISUMO_ADSENSE_PUB=%%b"
+    if /i "%%a"=="PYXISUMO_ADSENSE_SLOT_TOP" set "PYXISUMO_ADSENSE_SLOT_TOP=%%b"
+    if /i "%%a"=="PYXISUMO_ADSENSE_SLOT_BOTTOM" set "PYXISUMO_ADSENSE_SLOT_BOTTOM=%%b"
     if /i "%%a"=="CF_PAGES_PROJECT" set "CF_PAGES_PROJECT=%%b"
   )
 )
@@ -51,7 +58,7 @@ if exist ".env" (
 echo.
 echo   PUBLISH THE SITE (Cloudflare Pages project: %CF_PAGES_PROJECT%, domain: %PYXISUMO_DOMAIN%)
 echo     1. DB -^> web\data        (the DB must be running: L1_)
-echo     2. build web\out          (ads: "%PYXISUMO_ADS%")
+echo     2. build web\out          (ads: "%PYXISUMO_ADS%", AdSense ID: "%PYXISUMO_ADSENSE_PUB%")
 echo     3. upload to Cloudflare   (first time only: a browser opens to log in to Cloudflare)
 echo.
 echo   Tip: run L2_ first if you want the newest data from the Python version (Supabase).
