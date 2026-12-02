@@ -41,6 +41,7 @@ Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeS
 | `L7_한번에_자료부터_미리보기.bat` | L3 → L5 → L6 |
 | `L8_DB표보기.bat` | 내 PC 의 DB 표 보기 (psql) / 自分の PC の DB テーブルを見る |
 | `L9_DB끄기.bat` | DB 끄기 (자료는 남음) / DB 停止（データは残る） |
+| `L10_공개하기.bat` | DB → 화면 자료 → 빌드 → Cloudflare Pages 에 올리기 (미니 PC 전까지 노트북에서) / 公開（ミニ PC まではノート PC から） |
 
 > `L1` 이 `.env` 를 만든 뒤로 이 폴더의 Java 명령은 모두 **내 PC 의 DB** 를 씁니다 (Supabase 에 쓰지 않음).
 > `L1` が `.env` を作った後、このフォルダの Java コマンドはすべて**自分の PC の DB** を使う（Supabase には書かない）。
