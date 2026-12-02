@@ -7,7 +7,7 @@ Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeS
 - Java 만 설치·세팅 / Java だけの導入: [docs/01_설치와_세팅.md](docs/01_설치와_세팅.md)
 - 전환 계획·진행 상황 / 移行計画・進捗: [docs/02_전환계획.md](docs/02_전환계획.md)
 - Java 구조와 DB 표 / Java の構成と DB テーブル: [docs/04_자바구조와_DB표보기.md](docs/04_자바구조와_DB표보기.md)
-- **★ 미니 PC 24시간 운영 · pyxisumo.com 공개 / ミニ PC で24時間運用・公開:** [docs/05_미니PC_24시간_운영.md](docs/05_미니PC_24시간_운영.md)
+- **★ 미니 PC 24시간 운영 · pyxisumo.win 공개 / ミニ PC で24時間運用・公開:** [docs/05_미니PC_24시간_운영.md](docs/05_미니PC_24시간_운영.md)
 - 보안·저작권·광고 점검표 / セキュリティ・著作権・広告: [docs/06_보안_저작권_광고.md](docs/06_보안_저작권_광고.md)
 - **GitHub 관리 (비공개 저장소 `pyxisumo-app`) / GitHub での管理:** [docs/07_GitHub_관리.md](docs/07_GitHub_관리.md)
 
@@ -29,6 +29,8 @@ Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeS
 | `J2_비교해보기.bat` | **읽기 전용** — Java 수집 결과를 지금 DB 와 비교 / **読み取り専用** — 現在の DB と比較 |
 | `J3_장중수집.bat` | 장중 갱신 (DB 에 씀) / 場所中の更新（DB に書く） |
 | `J4_매일수집.bat` | 매일 갱신 (DB 에 씀) / 毎日の更新（DB に書く） |
+| `J5_예상반즈케.bat` | 예상 반즈케 만들기 (DB 에 씀) / 予想番付を作る（DB に書く） |
+| `J6_자동갱신한번.bat` | 자동 갱신 한 바퀴 — 미니 PC 가 10분마다 하는 일 (DB 에 씀) / 自動更新を一回（DB に書く） |
 | `J9_서버모드.bat` | 서버 모드 (나중의 미니 PC) / サーバーモード（将来のミニ PC） |
 | `L1_DB켜기.bat` | 내 PC 의 PostgreSQL 켜기 (Docker) + `.env` 만들기 / 自分の PC の PostgreSQL を起動＋`.env` 作成 |
 | `L2_Supabase에서복사.bat` | Supabase 를 **읽기만** 해서 내 PC DB 로 복사 / Supabase を**読むだけ**で自分の DB にコピー |

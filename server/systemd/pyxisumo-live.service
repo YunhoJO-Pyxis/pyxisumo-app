@@ -1,6 +1,6 @@
-# 대회 중 결과 받기·공개 (10분마다) / 場所中の結果取得・公開（10分ごと）
+# 자동 갱신 (10분마다): 반즈케 발표 기다림 · 대회 중 · 대회 뒤 3일 · 예상 반즈케 / 自動更新（10分ごと）: 番付発表待ち・場所中・場所後3日・予想番付
 [Unit]
-Description=PyxiSUMO live — live update during basho
+Description=PyxiSUMO auto — banzuke release, live basho, 3 days after, prediction
 Wants=network-online.target
 After=network-online.target docker.service
 Requires=docker.service

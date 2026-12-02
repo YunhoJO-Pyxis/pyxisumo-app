@@ -1,0 +1,699 @@
+#model	v2.1-history10y
+#history	{"blend": 0.75, "groups": {"J1": 13, "J12": 14, "J4": 13, "J8": 13, "K": 10, "M1": 12, "M10": 13, "M13": 11, "M4": 13, "M7": 13, "S": 12, "s1": 10, "s11": 8, "s6": 9}, "n_moves": 5472, "n_pairs": 59, "span": ["200807", "201807"]}
+#table	J1	-15:-26.0 -11:-20.5 -9:-17.0 -7:-13.0 -5:-9.0 -3:-6.0 -1:-2.0 1:4.0 3:7.0 5:8.5 7:11.0 9:14.0 11:17.0
+#table	J12	-15:-29.0 -13:-26.0 -11:-20.0 -9:-16.0 -7:-13.0 -5:-8.0 -3:-5.0 -1:-2.0 1:5.0 3:9.0 5:13.5 7:15.0 9:20.0 11:25.0
+#table	J4	-13:-23.0 -9:-19.0 -7:-13.0 -5:-9.0 -3:-6.0 -1:-2.0 1:4.0 3:8.0 5:11.0 7:13.0 9:18.333333333333332 11:18.333333333333332 13:18.333333333333332
+#table	J8	-15:-27.0 -13:-24.0 -11:-19.0 -9:-16.0 -7:-13.0 -5:-9.0 -3:-5.0 -1:-2.0 1:4.0 3:9.0 5:12.0 7:15.0 9:16.5
+#table	K	-11:-17.0 -9:-13.0 -7:-9.5 -5:-8.0 -3:-4.0 -1:-2.0 1:1.0 3:1.0 5:1.0 7:2.0
+#table	M1	-15:-25.0 -13:-20.0 -11:-18.0 -9:-14.0 -7:-12.0 -5:-8.0 -3:-5.0 -1:-2.0 1:3.0 3:3.0 5:4.0 7:5.0
+#table	M10	-15:-25.0 -13:-21.0 -11:-19.0 -9:-14.0 -7:-12.5 -5:-8.0 -3:-6.0 -1:-2.0 1:5.0 3:9.0 5:13.0 7:16.0 9:16.5
+#table	M13	-15:-23.0 -11:-16.5 -9:-15.0 -7:-10.0 -5:-8.0 -3:-5.0 -1:-1.0 1:5.0 3:10.0 5:13.0 7:18.0
+#table	M4	-15:-25.5 -13:-23.0 -11:-20.0 -9:-15.0 -7:-12.0 -5:-8.0 -3:-5.0 -1:-2.0 1:5.0 3:8.0 5:9.0 7:9.0 9:9.5
+#table	M7	-15:-27.0 -13:-22.0 -11:-20.0 -9:-15.0 -7:-12.0 -5:-9.0 -3:-6.0 -1:-2.0 1:5.0 3:9.0 5:11.5 7:14.0 9:15.0
+#table	S	-15:-22.0 -9:-13.0 -7:-10.0 -5:-9.0 -3:-4.0 -1:-2.0 1:0.0 3:0.38636363636363635 5:0.38636363636363635 7:0.38636363636363635 9:0.38636363636363635 11:0.38636363636363635
+#table	s1	-7:-80.0 -5:-34.0 -4:-23.5 -3:-17.0 -2:-10.0 -1:-7.0 1:5.0 3:8.0 5:10.0 7:15.0
+#table	s11	-7:-80.0 -5:-43.0 -3:-28.0 -1:-12.0 1:8.0 3:13.0 5:21.0 7:30.0
+#table	s6	-7:-80.0 -5:-39.0 -3:-22.0 -2:-17.0 -1:-10.0 1:5.0 3:10.0 5:13.0 7:20.0
+#lower	{"calibrated_on": ["Jonidan", "Jonokuchi", "Makushita", "Sandanme"], "groups": {"J12": 5, "J8": 3, "d+": 7, "d10": 7, "d15": 6, "d20": 8, "d25": 8, "d30": 7, "d35": 8, "d40": 7, "d45": 7, "d5": 8, "d50": 8, "d55": 6, "d60": 7, "d65": 8, "d70": 7, "d75": 7, "d80": 8, "d85": 7, "d90": 8, "d95": 8, "k+": 8, "k10": 6, "k15": 8, "k20": 8, "k5": 6, "n10": 9, "n100": 8, "n110": 6, "n20": 8, "n30": 8, "n40": 9, "n50": 8, "n60": 8, "n70": 9, "n80": 8, "n90": 8, "s+": 7, "s10": 7, "s15": 6, "s20": 6, "s25": 6, "s30": 7, "s35": 7, "s40": 7, "s45": 8, "s5": 5, "s50": 6, "s55": 7}, "n_moves": 8471, "n_pairs": 15, "span": ["201601", "201807"]}
+#calib	Jonidan	0.0:0.172 0.1:0.233 0.2:0.233 0.3:0.274 0.4:0.274 0.5:0.274 0.6:0.274 0.7:0.274 0.8:0.274 0.9:0.274
+#calib	Jonokuchi	0.1:0.087 0.2:0.162 0.3:0.162 0.5:0.162
+#calib	Makushita	0.3:0.531 0.4:0.531 0.5:0.595 0.6:0.725 0.7:0.725 0.8:0.801 0.9:0.801
+#calib	Sandanme	0.1:0.179 0.2:0.23 0.3:0.24 0.4:0.4 0.5:0.447 0.6:0.451 0.7:0.451 0.8:0.451 0.9:0.559
+3181	Makuuchi	Yokozuna	1	E	0.98	yokozuna_lock	0
+3081	Makuuchi	Yokozuna	1	W	0.98	yokozuna_lock	1
+3285	Makuuchi	Yokozuna	2	E	0.98	yokozuna_lock	2
+3249	Makuuchi	Ozeki	1	E	0.98	ozeki_art8_hold	3
+44	Makuuchi	Ozeki	1	W	0.98	ozeki_art8_hold	4
+43	Makuuchi	Ozeki	2	E	0.98	ozeki_art8_hold	5
+46	Makuuchi	Sekiwake	1	E	0.9	kachikoshi_hold	6
+26	Makuuchi	Sekiwake	1	W	0.9	kachikoshi_hold	7
+14	Makuuchi	Komusubi	1	E	0.9	kachikoshi_hold	8
+674	Makuuchi	Komusubi	1	W	0.67	sanyaku_fill	9
+3120	Makuuchi	Maegashira	1	E	0.83	linear	10
+1	Makuuchi	Maegashira	1	W	0.76	linear	11
+636	Makuuchi	Maegashira	2	E	0.48	linear	12
+637	Makuuchi	Maegashira	2	W	0.64	linear	13
+33	Makuuchi	Maegashira	3	E	0.76	linear	14
+17	Makuuchi	Maegashira	3	W	0.73	linear	15
+36	Makuuchi	Maegashira	4	E	0.59	linear	16
+2	Makuuchi	Maegashira	4	W	0.43	linear	17
+51	Makuuchi	Maegashira	5	E	0.73	linear	18
+10	Makuuchi	Maegashira	5	W	0.55	linear	19
+22	Makuuchi	Maegashira	6	E	0.7	linear	20
+3195	Makuuchi	Maegashira	6	W	0.52	linear	21
+29	Makuuchi	Maegashira	7	E	0.73	linear	22
+27	Makuuchi	Maegashira	7	W	0.44	linear	23
+673	Makuuchi	Maegashira	8	E	0.48	linear	24
+25	Makuuchi	Maegashira	8	W	0.79	linear	25
+23	Makuuchi	Maegashira	9	E	0.76	linear	26
+3142	Makuuchi	Maegashira	9	W	0.46	linear	27
+168	Makuuchi	Maegashira	10	E	0.59	linear	28
+35	Makuuchi	Maegashira	10	W	0.79	linear	29
+3255	Makuuchi	Maegashira	11	E	0.42	linear	30
+37	Makuuchi	Maegashira	11	W	0.42	linear	31
+9	Makuuchi	Maegashira	12	E	0.62	linear	32
+377	Makuuchi	Maegashira	12	W	0.64	linear	33
+47	Makuuchi	Maegashira	13	E	0.79	linear	34
+15	Makuuchi	Maegashira	13	W	0.76	linear	35
+16	Makuuchi	Maegashira	14	E	0.67	linear	36
+39	Makuuchi	Maegashira	14	W	0.52	linear	37
+42	Makuuchi	Maegashira	15	E	0.59	linear	38
+3158	Makuuchi	Maegashira	15	W	0.63	linear	39
+368	Makuuchi	Maegashira	16	E	0.83	linear	40
+3248	Makuuchi	Maegashira	16	W	0.36	linear	41
+3246	Juryo	Numbered	1	E	0.62	linear	42
+3247	Juryo	Numbered	1	W	0.66	linear	43
+106	Juryo	Numbered	2	E	0.49	linear	44
+38	Juryo	Numbered	2	W	0.76	linear	45
+48	Juryo	Numbered	3	E	0.72	linear	46
+109	Juryo	Numbered	3	W	0.72	linear	47
+672	Juryo	Numbered	4	E	0.69	linear	48
+64	Juryo	Numbered	4	W	0.69	linear	49
+3080	Juryo	Numbered	5	E	0.69	linear	50
+30	Juryo	Numbered	5	W	0.48	linear	51
+60	Juryo	Numbered	6	E	0.82	linear	52
+184	Juryo	Numbered	6	W	0.58	linear	53
+3273	Juryo	Numbered	7	E	0.52	linear	54
+59	Juryo	Numbered	7	W	0.45	makushita15_zensho	55
+12	Juryo	Numbered	8	E	0.61	linear	56
+31	Juryo	Numbered	8	W	0.75	linear	57
+67	Juryo	Numbered	9	E	0.75	linear	58
+3221	Juryo	Numbered	9	W	0.63	linear	59
+65	Juryo	Numbered	10	E	0.72	linear	60
+21	Juryo	Numbered	10	W	0.66	linear	61
+32	Juryo	Numbered	11	E	0.82	linear	62
+103	Juryo	Numbered	11	W	0.69	linear	63
+104	Juryo	Numbered	12	E	0.82	linear	64
+3222	Juryo	Numbered	12	W	0.66	linear	65
+18	Juryo	Numbered	13	E	0.54	linear	66
+62	Juryo	Numbered	13	W	0.78	makushita_promotion	67
+3176	Juryo	Numbered	14	E	0.17	linear	68
+671	Juryo	Numbered	14	W	0.15	makushita_promotion	69
+138	Makushita	Numbered	1	E	0.59	history_table	
+73	Makushita	Numbered	1	W	0.8	history_table	
+3204	Makushita	Numbered	2	E	0.72	history_table	
+705	Makushita	Numbered	2	W	0.8	history_table	
+71	Makushita	Numbered	3	E	0.59	juryo_demotion	
+3140	Makushita	Numbered	3	W	0.59	history_table	
+97	Makushita	Numbered	4	E	0.72	history_table	
+689	Makushita	Numbered	4	W	0.8	history_table	
+102	Makushita	Numbered	5	E	0.72	history_table	
+11	Makushita	Numbered	5	W	0.8	history_table	
+7	Makushita	Numbered	6	E	0.8	history_table	
+3252	Makushita	Numbered	6	W	0.72	juryo_demotion	
+114	Makushita	Numbered	7	E	0.8	history_table	
+688	Makushita	Numbered	7	W	0.72	history_table	
+3223	Makushita	Numbered	8	E	0.72	juryo_demotion	
+57	Makushita	Numbered	8	W	0.8	history_table	
+134	Makushita	Numbered	9	E	0.72	history_table	
+246	Makushita	Numbered	9	W	0.8	history_table	
+3193	Makushita	Numbered	10	E	0.72	history_table	
+3076	Makushita	Numbered	10	W	0.8	history_table	
+105	Makushita	Numbered	11	E	0.72	history_table	
+3282	Makushita	Numbered	11	W	0.72	history_table	
+13	Makushita	Numbered	12	E	0.59	history_table	
+3194	Makushita	Numbered	12	W	0.72	history_table	
+20	Makushita	Numbered	13	E	0.72	history_table	
+3283	Makushita	Numbered	13	W	0.8	history_table	
+70	Makushita	Numbered	14	E	0.72	history_table	
+3308	Makushita	Numbered	14	W	0.8	history_table	
+3089	Makushita	Numbered	15	E	0.72	history_table	
+96	Makushita	Numbered	15	W	0.53	history_table	
+3141	Makushita	Numbered	16	E	0.72	history_table	
+3129	Makushita	Numbered	16	W	0.8	history_table	
+3284	Makushita	Numbered	17	E	0.59	history_table	
+129	Makushita	Numbered	17	W	0.8	history_table	
+347	Makushita	Numbered	18	E	0.8	history_table	
+3281	Makushita	Numbered	18	W	0.59	history_table	
+3114	Makushita	Numbered	19	E	0.53	history_table	
+121	Makushita	Numbered	19	W	0.53	history_table	
+143	Makushita	Numbered	20	E	0.53	history_table	
+124	Makushita	Numbered	20	W	0.53	history_table	
+3272	Makushita	Numbered	21	E	0.59	history_table	
+198	Makushita	Numbered	21	W	0.8	history_table	
+3245	Makushita	Numbered	22	E	0.8	history_table	
+125	Makushita	Numbered	22	W	0.72	history_table	
+115	Makushita	Numbered	23	E	0.72	history_table	
+34	Makushita	Numbered	23	W	0.53	history_table	
+647	Makushita	Numbered	24	E	0.72	history_table	
+3173	Makushita	Numbered	24	W	0.8	history_table	
+667	Makushita	Numbered	25	E	0.72	history_table	
+670	Makushita	Numbered	25	W	0.53	history_table	
+148	Makushita	Numbered	26	E	0.72	history_table	
+63	Makushita	Numbered	26	W	0.72	history_table	
+3077	Makushita	Numbered	27	E	0.72	history_table	
+153	Makushita	Numbered	27	W	0.59	history_table	
+3309	Makushita	Numbered	28	E	0.59	history_table	
+3084	Makushita	Numbered	28	W	0.53	history_table	
+3157	Makushita	Numbered	29	E	0.59	history_table	
+52	Makushita	Numbered	29	W	0.53	history_table	
+3091	Makushita	Numbered	30	E	0.59	history_table	
+3144	Makushita	Numbered	30	W	0.59	history_table	
+116	Makushita	Numbered	31	E	0.59	history_table	
+3136	Makushita	Numbered	31	W	0.59	history_table	
+703	Makushita	Numbered	32	E	0.53	history_table	
+160	Makushita	Numbered	32	W	0.59	history_table	
+668	Makushita	Numbered	33	E	0.59	history_table	
+69	Makushita	Numbered	33	W	0.72	history_table	
+190	Makushita	Numbered	34	E	0.53	history_table	
+3079	Makushita	Numbered	34	W	0.72	history_table	
+627	Makushita	Numbered	35	E	0.8	history_table	
+137	Makushita	Numbered	35	W	0.53	history_table	
+298	Makushita	Numbered	36	E	0.59	history_table	
+363	Makushita	Numbered	36	W	0.8	history_table	
+49	Makushita	Numbered	37	E	0.59	history_table	
+657	Makushita	Numbered	37	W	0.53	history_table	
+3117	Makushita	Numbered	38	E	0.72	history_table	
+3115	Makushita	Numbered	38	W	0.53	history_table	
+3169	Makushita	Numbered	39	E	0.8	history_table	
+40	Makushita	Numbered	39	W	0.53	history_table	
+207	Makushita	Numbered	40	E	0.72	history_table	
+174	Makushita	Numbered	40	W	0.59	history_table	
+3244	Makushita	Numbered	41	E	0.53	history_table	
+3298	Makushita	Numbered	41	W	0.53	history_table	
+68	Makushita	Numbered	42	E	0.72	history_table	
+146	Makushita	Numbered	42	W	0.53	history_table	
+3220	Makushita	Numbered	43	E	0.53	history_table	
+3250	Makushita	Numbered	43	W	0.59	history_table	
+697	Makushita	Numbered	44	E	0.59	history_table	
+3296	Makushita	Numbered	44	W	0.53	history_table	
+58	Makushita	Numbered	45	E	0.72	history_table	
+3118	Makushita	Numbered	45	W	0.53	history_table	
+664	Makushita	Numbered	46	E	0.72	history_table	
+3113	Makushita	Numbered	46	W	0.53	history_table	
+45	Makushita	Numbered	47	E	0.8	history_table	
+193	Makushita	Numbered	47	W	0.72	history_table	
+101	Makushita	Numbered	48	E	0.53	history_table	
+3307	Makushita	Numbered	48	W	0.53	history_table	
+632	Makushita	Numbered	49	E	0.53	history_table	
+3083	Makushita	Numbered	49	W	0.53	history_table	
+136	Makushita	Numbered	50	E	0.53	history_table	
+149	Makushita	Numbered	50	W	0.53	history_table	
+169	Makushita	Numbered	51	E	0.53	history_table	
+189	Makushita	Numbered	51	W	0.53	history_table	
+226	Makushita	Numbered	52	E	0.53	history_table	
+635	Makushita	Numbered	52	W	0.53	history_table	
+692	Makushita	Numbered	53	E	0.53	history_table	
+3172	Makushita	Numbered	53	W	0.53	history_table	
+358	Makushita	Numbered	54	E	0.53	history_table	
+19	Makushita	Numbered	54	W	0.8	history_table	
+294	Makushita	Numbered	55	E	0.8	history_table	
+8	Makushita	Numbered	55	W	0.59	history_table	
+3203	Makushita	Numbered	56	E	0.53	history_table	
+90	Makushita	Numbered	56	W	0.8	history_table	
+187	Makushita	Numbered	57	E	0.59	history_table	
+3270	Makushita	Numbered	57	W	0.8	history_table	
+327	Makushita	Numbered	58	E	0.53	history_table	
+669	Makushita	Numbered	58	W	0.53	history_table	
+172	Makushita	Numbered	59	E	0.53	history_table	
+41	Makushita	Numbered	59	W	0.59	history_table	
+196	Makushita	Numbered	60	E	0.8	history_table	
+3170	Makushita	Numbered	60	W	0.8	history_table	
+660	Sandanme	Numbered	1	E	0.45	history_table	
+130	Sandanme	Numbered	1	W	0.45	history_table	
+3092	Sandanme	Numbered	2	E	0.4	history_table	
+128	Sandanme	Numbered	2	W	0.24	history_table	
+304	Sandanme	Numbered	3	E	0.4	history_table	
+662	Sandanme	Numbered	3	W	0.45	history_table	
+3190	Sandanme	Numbered	4	E	0.45	history_table	
+3122	Sandanme	Numbered	4	W	0.45	history_table	
+633	Sandanme	Numbered	5	E	0.24	history_table	
+238	Sandanme	Numbered	5	W	0.45	history_table	
+329	Sandanme	Numbered	6	E	0.56	history_table	
+526	Sandanme	Numbered	6	W	0.45	history_table	
+690	Sandanme	Numbered	7	E	0.45	history_table	
+242	Sandanme	Numbered	7	W	0.45	history_table	
+158	Sandanme	Numbered	8	E	0.24	history_table	
+183	Sandanme	Numbered	8	W	0.45	history_table	
+3156	Sandanme	Numbered	9	E	0.24	history_table	
+3155	Sandanme	Numbered	9	W	0.45	history_table	
+141	Sandanme	Numbered	10	E	0.45	history_table	
+155	Sandanme	Numbered	10	W	0.24	history_table	
+3127	Sandanme	Numbered	11	E	0.24	history_table	
+165	Sandanme	Numbered	11	W	0.45	history_table	
+107	Sandanme	Numbered	12	E	0.56	history_table	
+305	Sandanme	Numbered	12	W	0.23	history_table	
+3152	Sandanme	Numbered	13	E	0.24	history_table	
+266	Sandanme	Numbered	13	W	0.18	history_table	
+147	Sandanme	Numbered	14	E	0.45	history_table	
+336	Sandanme	Numbered	14	W	0.24	history_table	
+3119	Sandanme	Numbered	15	E	0.24	history_table	
+334	Sandanme	Numbered	15	W	0.24	history_table	
+666	Sandanme	Numbered	16	E	0.24	history_table	
+3192	Sandanme	Numbered	16	W	0.4	history_table	
+203	Sandanme	Numbered	17	E	0.24	history_table	
+218	Sandanme	Numbered	17	W	0.4	history_table	
+3111	Sandanme	Numbered	18	E	0.24	history_table	
+701	Sandanme	Numbered	18	W	0.4	history_table	
+3228	Sandanme	Numbered	19	E	0.45	history_table	
+3271	Sandanme	Numbered	19	W	0.23	history_table	
+3214	Sandanme	Numbered	20	E	0.45	history_table	
+3297	Sandanme	Numbered	20	W	0.45	history_table	
+259	Sandanme	Numbered	21	E	0.23	history_table	
+3304	Sandanme	Numbered	21	W	0.45	history_table	
+4	Sandanme	Numbered	22	E	0.45	history_table	
+3093	Sandanme	Numbered	22	W	0.24	history_table	
+3305	Sandanme	Numbered	23	E	0.24	history_table	
+634	Sandanme	Numbered	23	W	0.45	history_table	
+3306	Sandanme	Numbered	24	E	0.4	history_table	
+257	Sandanme	Numbered	24	W	0.45	history_table	
+157	Sandanme	Numbered	25	E	0.4	history_table	
+3070	Sandanme	Numbered	25	W	0.18	history_table	
+3242	Sandanme	Numbered	26	E	0.56	history_table	
+353	Sandanme	Numbered	26	W	0.24	history_table	
+350	Sandanme	Numbered	27	E	0.4	history_table	
+340	Sandanme	Numbered	27	W	0.45	history_table	
+24	Sandanme	Numbered	28	E	0.4	history_table	
+417	Sandanme	Numbered	28	W	0.45	history_table	
+311	Sandanme	Numbered	29	E	0.4	history_table	
+341	Sandanme	Numbered	29	W	0.45	history_table	
+3216	Sandanme	Numbered	30	E	0.18	history_table	
+288	Sandanme	Numbered	30	W	0.45	history_table	
+3269	Sandanme	Numbered	31	E	0.4	history_table	
+3138	Sandanme	Numbered	31	W	0.4	history_table	
+173	Sandanme	Numbered	32	E	0.56	history_table	
+3130	Sandanme	Numbered	32	W	0.45	history_table	
+426	Sandanme	Numbered	33	E	0.56	history_table	
+295	Sandanme	Numbered	33	W	0.18	history_table	
+297	Sandanme	Numbered	34	E	0.24	history_table	
+3180	Sandanme	Numbered	34	W	0.45	history_table	
+3116	Sandanme	Numbered	35	E	0.24	history_table	
+3075	Sandanme	Numbered	35	W	0.4	history_table	
+144	Sandanme	Numbered	36	E	0.4	history_table	
+284	Sandanme	Numbered	36	W	0.18	history_table	
+369	Sandanme	Numbered	37	E	0.4	history_table	
+3295	Sandanme	Numbered	37	W	0.18	history_table	
+3139	Sandanme	Numbered	38	E	0.24	history_table	
+3240	Sandanme	Numbered	38	W	0.4	history_table	
+3237	Sandanme	Numbered	39	E	0.4	history_table	
+313	Sandanme	Numbered	39	W	0.24	history_table	
+338	Sandanme	Numbered	40	E	0.24	history_table	
+346	Sandanme	Numbered	40	W	0.4	history_table	
+3243	Sandanme	Numbered	41	E	0.4	history_table	
+315	Sandanme	Numbered	41	W	0.4	history_table	
+3094	Sandanme	Numbered	42	E	0.24	history_table	
+349	Sandanme	Numbered	42	W	0.4	history_table	
+208	Sandanme	Numbered	43	E	0.4	history_table	
+702	Sandanme	Numbered	43	W	0.24	history_table	
+303	Sandanme	Numbered	44	E	0.4	history_table	
+113	Sandanme	Numbered	44	W	0.23	history_table	
+202	Sandanme	Numbered	45	E	0.45	history_table	
+326	Sandanme	Numbered	45	W	0.24	history_table	
+81	Sandanme	Numbered	46	E	0.23	history_table	
+659	Sandanme	Numbered	46	W	0.45	history_table	
+343	Sandanme	Numbered	47	E	0.24	history_table	
+3213	Sandanme	Numbered	47	W	0.4	history_table	
+210	Sandanme	Numbered	48	E	0.24	history_table	
+337	Sandanme	Numbered	48	W	0.24	history_table	
+3175	Sandanme	Numbered	49	E	0.23	history_table	
+372	Sandanme	Numbered	49	W	0.23	history_table	
+233	Sandanme	Numbered	50	E	0.56	history_table	
+248	Sandanme	Numbered	50	W	0.24	history_table	
+3217	Sandanme	Numbered	51	E	0.18	history_table	
+706	Sandanme	Numbered	51	W	0.4	history_table	
+99	Sandanme	Numbered	52	E	0.18	history_table	
+302	Sandanme	Numbered	52	W	0.45	history_table	
+3241	Sandanme	Numbered	53	E	0.18	history_table	
+3315	Sandanme	Numbered	53	W	0.45	history_table	
+3123	Sandanme	Numbered	54	E	0.45	history_table	
+235	Sandanme	Numbered	54	W	0.4	history_table	
+3135	Sandanme	Numbered	55	E	0.45	history_table	
+3253	Sandanme	Numbered	55	W	0.4	history_table	
+132	Sandanme	Numbered	56	E	0.4	history_table	
+3133	Sandanme	Numbered	56	W	0.45	history_table	
+393	Sandanme	Numbered	57	E	0.45	history_table	
+3110	Sandanme	Numbered	57	W	0.56	history_table	
+356	Sandanme	Numbered	58	E	0.24	history_table	
+3218	Sandanme	Numbered	58	W	0.23	history_table	
+219	Sandanme	Numbered	59	E	0.24	history_table	
+118	Sandanme	Numbered	59	W	0.4	history_table	
+3267	Sandanme	Numbered	60	E	0.45	history_table	
+127	Sandanme	Numbered	60	W	0.45	history_table	
+470	Sandanme	Numbered	61	E	0.45	history_table	
+3239	Sandanme	Numbered	61	W	0.45	history_table	
+519	Sandanme	Numbered	62	E	0.24	history_table	
+3188	Sandanme	Numbered	62	W	0.18	history_table	
+3108	Sandanme	Numbered	63	E	0.45	history_table	
+379	Sandanme	Numbered	63	W	0.18	history_table	
+3165	Sandanme	Numbered	64	E	0.45	history_table	
+3293	Sandanme	Numbered	64	W	0.45	history_table	
+166	Sandanme	Numbered	65	E	0.18	history_table	
+413	Sandanme	Numbered	65	W	0.45	history_table	
+691	Sandanme	Numbered	66	E	0.18	history_table	
+3264	Sandanme	Numbered	66	W	0.45	history_table	
+232	Sandanme	Numbered	67	E	0.45	history_table	
+359	Sandanme	Numbered	67	W	0.18	history_table	
+650	Sandanme	Numbered	68	E	0.24	history_table	
+342	Sandanme	Numbered	68	W	0.45	history_table	
+665	Sandanme	Numbered	69	E	0.23	history_table	
+3154	Sandanme	Numbered	69	W	0.45	history_table	
+3191	Sandanme	Numbered	70	E	0.23	history_table	
+3153	Sandanme	Numbered	70	W	0.45	history_table	
+658	Sandanme	Numbered	71	E	0.45	history_table	
+685	Sandanme	Numbered	71	W	0.23	history_table	
+3280	Sandanme	Numbered	72	E	0.23	history_table	
+388	Sandanme	Numbered	72	W	0.23	history_table	
+156	Sandanme	Numbered	73	E	0.45	history_table	
+79	Sandanme	Numbered	73	W	0.24	history_table	
+597	Sandanme	Numbered	74	E	0.23	history_table	
+3265	Sandanme	Numbered	74	W	0.45	history_table	
+3261	Sandanme	Numbered	75	E	0.45	history_table	
+234	Sandanme	Numbered	75	W	0.45	history_table	
+3134	Sandanme	Numbered	76	E	0.24	history_table	
+3275	Sandanme	Numbered	76	W	0.45	history_table	
+179	Sandanme	Numbered	77	E	0.23	history_table	
+3219	Sandanme	Numbered	77	W	0.45	history_table	
+3303	Sandanme	Numbered	78	E	0.45	history_table	
+631	Sandanme	Numbered	78	W	0.24	history_table	
+3200	Sandanme	Numbered	79	E	0.24	history_table	
+351	Sandanme	Numbered	79	W	0.24	history_table	
+397	Sandanme	Numbered	80	E	0.45	history_table	
+177	Sandanme	Numbered	80	W	0.45	history_table	
+206	Sandanme	Numbered	81	E	0.24	history_table	
+3174	Sandanme	Numbered	81	W	0.23	history_table	
+472	Sandanme	Numbered	82	E	0.24	history_table	
+175	Sandanme	Numbered	82	W	0.24	history_table	
+549	Sandanme	Numbered	83	E	0.45	history_table	
+455	Sandanme	Numbered	83	W	0.45	history_table	
+704	Sandanme	Numbered	84	E	0.56	history_table	
+3171	Sandanme	Numbered	84	W	0.23	history_table	
+419	Sandanme	Numbered	85	E	0.45	history_table	
+524	Sandanme	Numbered	85	W	0.24	history_table	
+3262	Sandanme	Numbered	86	E	0.45	history_table	
+3151	Sandanme	Numbered	86	W	0.45	history_table	
+223	Sandanme	Numbered	87	E	0.45	history_table	
+687	Sandanme	Numbered	87	W	0.23	history_table	
+3263	Sandanme	Numbered	88	E	0.45	history_table	
+521	Sandanme	Numbered	88	W	0.45	history_table	
+154	Sandanme	Numbered	89	E	0.23	history_table	
+693	Sandanme	Numbered	89	W	0.45	history_table	
+3189	Sandanme	Numbered	90	E	0.45	history_table	
+255	Sandanme	Numbered	90	W	0.45	history_table	
+491	Sandanme	Numbered	91	E	0.24	history_table	
+214	Sandanme	Numbered	91	W	0.24	history_table	
+3314	Sandanme	Numbered	92	E	0.45	history_table	
+616	Sandanme	Numbered	92	W	0.24	history_table	
+28	Sandanme	Numbered	93	E	0.56	history_table	
+188	Sandanme	Numbered	93	W	0.24	history_table	
+3294	Sandanme	Numbered	94	E	0.4	history_table	
+299	Sandanme	Numbered	94	W	0.45	history_table	
+3291	Sandanme	Numbered	95	E	0.45	history_table	
+261	Sandanme	Numbered	95	W	0.4	history_table	
+568	Sandanme	Numbered	96	E	0.45	history_table	
+3148	Sandanme	Numbered	96	W	0.45	history_table	
+366	Sandanme	Numbered	97	E	0.45	history_table	
+291	Sandanme	Numbered	97	W	0.4	history_table	
+278	Sandanme	Numbered	98	E	0.45	history_table	
+151	Sandanme	Numbered	98	W	0.56	history_table	
+642	Sandanme	Numbered	99	E	0.56	history_table	
+499	Sandanme	Numbered	99	W	0.24	history_table	
+247	Sandanme	Numbered	100	E	0.24	history_table	
+471	Sandanme	Numbered	100	W	0.23	history_table	
+3278	Jonidan	Numbered	1	E	0.27	history_table	
+3268	Jonidan	Numbered	1	W	0.27	history_table	
+686	Jonidan	Numbered	2	E	0.27	history_table	
+325	Jonidan	Numbered	2	W	0.27	history_table	
+268	Jonidan	Numbered	3	E	0.27	history_table	
+3343	Jonidan	Numbered	3	W	0.27	history_table	
+3167	Jonidan	Numbered	4	E	0.27	history_table	
+191	Jonidan	Numbered	4	W	0.27	history_table	
+181	Jonidan	Numbered	5	E	0.27	history_table	
+679	Jonidan	Numbered	5	W	0.23	history_table	
+3102	Jonidan	Numbered	6	E	0.27	history_table	
+285	Jonidan	Numbered	6	W	0.23	history_table	
+301	Jonidan	Numbered	7	E	0.27	history_table	
+422	Jonidan	Numbered	7	W	0.27	history_table	
+3112	Jonidan	Numbered	8	E	0.23	history_table	
+663	Jonidan	Numbered	8	W	0.27	history_table	
+680	Jonidan	Numbered	9	E	0.27	history_table	
+684	Jonidan	Numbered	9	W	0.23	history_table	
+289	Jonidan	Numbered	10	E	0.27	history_table	
+3202	Jonidan	Numbered	10	W	0.23	history_table	
+265	Jonidan	Numbered	11	E	0.27	history_table	
+3126	Jonidan	Numbered	11	W	0.23	history_table	
+3212	Jonidan	Numbered	12	E	0.27	history_table	
+525	Jonidan	Numbered	12	W	0.27	history_table	
+628	Jonidan	Numbered	13	E	0.23	history_table	
+335	Jonidan	Numbered	13	W	0.23	history_table	
+3300	Jonidan	Numbered	14	E	0.27	history_table	
+211	Jonidan	Numbered	14	W	0.27	history_table	
+3179	Jonidan	Numbered	15	E	0.23	history_table	
+3266	Jonidan	Numbered	15	W	0.23	history_table	
+360	Jonidan	Numbered	16	E	0.27	history_table	
+186	Jonidan	Numbered	16	W	0.27	history_table	
+3215	Jonidan	Numbered	17	E	0.27	history_table	
+348	Jonidan	Numbered	17	W	0.27	history_table	
+3090	Jonidan	Numbered	18	E	0.23	history_table	
+446	Jonidan	Numbered	18	W	0.27	history_table	
+3104	Jonidan	Numbered	19	E	0.27	history_table	
+3197	Jonidan	Numbered	19	W	0.27	history_table	
+319	Jonidan	Numbered	20	E	0.17	history_table	
+655	Jonidan	Numbered	20	W	0.23	history_table	
+653	Jonidan	Numbered	21	E	0.23	history_table	
+3206	Jonidan	Numbered	21	W	0.27	history_table	
+3201	Jonidan	Numbered	22	E	0.27	history_table	
+3277	Jonidan	Numbered	22	W	0.27	history_table	
+656	Jonidan	Numbered	23	E	0.23	history_table	
+354	Jonidan	Numbered	23	W	0.27	history_table	
+453	Jonidan	Numbered	24	E	0.27	history_table	
+3238	Jonidan	Numbered	24	W	0.23	history_table	
+421	Jonidan	Numbered	25	E	0.27	history_table	
+527	Jonidan	Numbered	25	W	0.27	history_table	
+414	Jonidan	Numbered	26	E	0.27	history_table	
+551	Jonidan	Numbered	26	W	0.27	history_table	
+264	Jonidan	Numbered	27	E	0.27	history_table	
+661	Jonidan	Numbered	27	W	0.27	history_table	
+161	Jonidan	Numbered	28	E	0.17	history_table	
+443	Jonidan	Numbered	28	W	0.27	history_table	
+571	Jonidan	Numbered	29	E	0.27	history_table	
+254	Jonidan	Numbered	29	W	0.23	history_table	
+3137	Jonidan	Numbered	30	E	0.27	history_table	
+387	Jonidan	Numbered	30	W	0.27	history_table	
+3098	Jonidan	Numbered	31	E	0.27	history_table	
+652	Jonidan	Numbered	31	W	0.27	history_table	
+321	Jonidan	Numbered	32	E	0.23	history_table	
+651	Jonidan	Numbered	32	W	0.27	history_table	
+3196	Jonidan	Numbered	33	E	0.27	history_table	
+698	Jonidan	Numbered	33	W	0.27	history_table	
+437	Jonidan	Numbered	34	E	0.27	history_table	
+654	Jonidan	Numbered	34	W	0.23	history_table	
+119	Jonidan	Numbered	35	E	0.23	history_table	
+474	Jonidan	Numbered	35	W	0.27	history_table	
+263	Jonidan	Numbered	36	E	0.27	history_table	
+213	Jonidan	Numbered	36	W	0.27	history_table	
+3150	Jonidan	Numbered	37	E	0.27	history_table	
+3276	Jonidan	Numbered	37	W	0.23	history_table	
+3236	Jonidan	Numbered	38	E	0.23	history_table	
+320	Jonidan	Numbered	38	W	0.23	history_table	
+367	Jonidan	Numbered	39	E	0.23	history_table	
+225	Jonidan	Numbered	39	W	0.23	history_table	
+271	Jonidan	Numbered	40	E	0.27	history_table	
+277	Jonidan	Numbered	40	W	0.23	history_table	
+282	Jonidan	Numbered	41	E	0.23	history_table	
+365	Jonidan	Numbered	41	W	0.27	history_table	
+216	Jonidan	Numbered	42	E	0.23	history_table	
+553	Jonidan	Numbered	42	W	0.23	history_table	
+3289	Jonidan	Numbered	43	E	0.27	history_table	
+502	Jonidan	Numbered	43	W	0.27	history_table	
+396	Jonidan	Numbered	44	E	0.27	history_table	
+451	Jonidan	Numbered	44	W	0.27	history_table	
+649	Jonidan	Numbered	45	E	0.27	history_table	
+244	Jonidan	Numbered	45	W	0.23	history_table	
+3078	Jonidan	Numbered	46	E	0.23	history_table	
+273	Jonidan	Numbered	46	W	0.23	history_table	
+318	Jonidan	Numbered	47	E	0.23	history_table	
+399	Jonidan	Numbered	47	W	0.23	history_table	
+681	Jonidan	Numbered	48	E	0.23	history_table	
+401	Jonidan	Numbered	48	W	0.27	history_table	
+449	Jonidan	Numbered	49	E	0.23	history_table	
+308	Jonidan	Numbered	49	W	0.23	history_table	
+3313	Jonidan	Numbered	50	E	0.23	history_table	
+3226	Jonidan	Numbered	50	W	0.27	history_table	
+3292	Jonidan	Numbered	51	E	0.23	history_table	
+3301	Jonidan	Numbered	51	W	0.23	history_table	
+564	Jonidan	Numbered	52	E	0.27	history_table	
+495	Jonidan	Numbered	52	W	0.27	history_table	
+3107	Jonidan	Numbered	53	E	0.27	history_table	
+641	Jonidan	Numbered	53	W	0.23	history_table	
+483	Jonidan	Numbered	54	E	0.27	history_table	
+606	Jonidan	Numbered	54	W	0.23	history_table	
+357	Jonidan	Numbered	55	E	0.27	history_table	
+576	Jonidan	Numbered	55	W	0.27	history_table	
+3168	Jonidan	Numbered	56	E	0.27	history_table	
+3100	Jonidan	Numbered	56	W	0.27	history_table	
+542	Jonidan	Numbered	57	E	0.27	history_table	
+3082	Jonidan	Numbered	57	W	0.27	history_table	
+503	Jonidan	Numbered	58	E	0.27	history_table	
+100	Jonidan	Numbered	58	W	0.27	history_table	
+482	Jonidan	Numbered	59	E	0.23	history_table	
+3290	Jonidan	Numbered	59	W	0.23	history_table	
+617	Jonidan	Numbered	60	E	0.27	history_table	
+518	Jonidan	Numbered	60	W	0.23	history_table	
+126	Jonidan	Numbered	61	E	0.27	history_table	
+275	Jonidan	Numbered	61	W	0.23	history_table	
+3074	Jonidan	Numbered	62	E	0.27	history_table	
+410	Jonidan	Numbered	62	W	0.27	history_table	
+3257	Jonidan	Numbered	63	E	0.27	history_table	
+480	Jonidan	Numbered	63	W	0.23	history_table	
+643	Jonidan	Numbered	64	E	0.27	history_table	
+395	Jonidan	Numbered	64	W	0.23	history_table	
+624	Jonidan	Numbered	65	E	0.23	history_table	
+3287	Jonidan	Numbered	65	W	0.27	history_table	
+675	Jonidan	Numbered	66	E	0.23	history_table	
+444	Jonidan	Numbered	66	W	0.27	history_table	
+438	Jonidan	Numbered	67	E	0.27	history_table	
+339	Jonidan	Numbered	67	W	0.23	history_table	
+3162	Jonidan	Numbered	68	E	0.27	history_table	
+464	Jonidan	Numbered	68	W	0.23	history_table	
+529	Jonidan	Numbered	69	E	0.23	history_table	
+3103	Jonidan	Numbered	69	W	0.23	history_table	
+3302	Jonidan	Numbered	70	E	0.27	history_table	
+536	Jonidan	Numbered	70	W	0.27	history_table	
+544	Jonidan	Numbered	71	E	0.27	history_table	
+3234	Jonidan	Numbered	71	W	0.23	history_table	
+486	Jonidan	Numbered	72	E	0.27	history_table	
+309	Jonidan	Numbered	72	W	0.23	history_table	
+3187	Jonidan	Numbered	73	E	0.23	history_table	
+534	Jonidan	Numbered	73	W	0.23	history_table	
+180	Jonidan	Numbered	74	E	0.23	history_table	
+296	Jonidan	Numbered	74	W	0.23	history_table	
+3274	Jonidan	Numbered	75	E	0.27	history_table	
+383	Jonidan	Numbered	75	W	0.23	history_table	
+644	Jonidan	Numbered	76	E	0.23	history_table	
+3209	Jonidan	Numbered	76	W	0.23	history_table	
+648	Jonidan	Numbered	77	E	0.23	history_table	
+3279	Jonidan	Numbered	77	W	0.27	history_table	
+3235	Jonidan	Numbered	78	E	0.23	history_table	
+407	Jonidan	Numbered	78	W	0.23	history_table	
+573	Jonidan	Numbered	79	E	0.27	history_table	
+322	Jonidan	Numbered	79	W	0.27	history_table	
+3088	Jonidan	Numbered	80	E	0.23	history_table	
+3096	Jonidan	Numbered	80	W	0.27	history_table	
+695	Jonidan	Numbered	81	E	0.27	history_table	
+307	Jonidan	Numbered	81	W	0.23	history_table	
+595	Jonidan	Numbered	82	E	0.27	history_table	
+517	Jonidan	Numbered	82	W	0.27	history_table	
+454	Jonidan	Numbered	83	E	0.23	history_table	
+3149	Jonidan	Numbered	83	W	0.27	history_table	
+3211	Jonidan	Numbered	84	E	0.27	history_table	
+694	Jonidan	Numbered	84	W	0.23	history_table	
+435	Jonidan	Numbered	85	E	0.23	history_table	
+331	Jonidan	Numbered	85	W	0.27	history_table	
+539	Jonidan	Numbered	86	E	0.27	history_table	
+3177	Jonidan	Numbered	86	W	0.23	history_table	
+493	Jonidan	Numbered	87	E	0.23	history_table	
+475	Jonidan	Numbered	87	W	0.23	history_table	
+699	Jonidan	Numbered	88	E	0.23	history_table	
+3338	Jonidan	Numbered	88	W	0.27	history_table	
+509	Jonidan	Numbered	89	E	0.23	history_table	
+392	Jonidan	Numbered	89	W	0.23	history_table	
+590	Jonidan	Numbered	90	E	0.23	history_table	
+570	Jonidan	Numbered	90	W	0.27	history_table	
+3286	Jonidan	Numbered	91	E	0.23	history_table	
+398	Jonidan	Numbered	91	W	0.23	history_table	
+269	Jonidan	Numbered	92	E	0.23	history_table	
+3260	Jonidan	Numbered	92	W	0.27	history_table	
+427	Jonidan	Numbered	93	E	0.23	history_table	
+497	Jonidan	Numbered	93	W	0.27	history_table	
+3105	Jonidan	Numbered	94	E	0.27	history_table	
+364	Jonidan	Numbered	94	W	0.23	history_table	
+550	Jonidan	Numbered	95	E	0.23	history_table	
+572	Jonidan	Numbered	95	W	0.23	history_table	
+460	Jonidan	Numbered	96	E	0.23	history_table	
+403	Jonidan	Numbered	96	W	0.23	history_table	
+3095	Jonidan	Numbered	97	E	0.23	history_table	
+594	Jonidan	Numbered	97	W	0.23	history_table	
+328	Jonidan	Numbered	98	E	0.27	history_table	
+418	Jonidan	Numbered	98	W	0.23	history_table	
+554	Jonidan	Numbered	99	E	0.27	history_table	
+3259	Jonidan	Numbered	99	W	0.27	history_table	
+3178	Jonidan	Numbered	100	E	0.23	history_table	
+3288	Jonidan	Numbered	100	W	0.27	history_table	
+494	Jonidan	Numbered	101	E	0.23	history_table	
+344	Jonidan	Numbered	101	W	0.27	history_table	
+618	Jonidan	Numbered	102	E	0.23	history_table	
+3085	Jonidan	Numbered	102	W	0.23	history_table	
+3224	Jonidan	Numbered	103	E	0.23	history_table	
+556	Jonidan	Numbered	103	W	0.23	history_table	
+485	Jonidan	Numbered	104	E	0.23	history_table	
+676	Jonidan	Numbered	104	W	0.23	history_table	
+3231	Jonidan	Numbered	105	E	0.23	history_table	
+501	Jonidan	Numbered	105	W	0.23	history_table	
+466	Jonidan	Numbered	106	E	0.23	history_table	
+3323	Jonidan	Numbered	106	W	0.27	history_table	
+290	Jonidan	Numbered	107	E	0.23	history_table	
+603	Jonidan	Numbered	107	W	0.23	history_table	
+3132	Jonidan	Numbered	108	E	0.23	history_table	
+3258	Jonidan	Numbered	108	W	0.23	history_table	
+3166	Jonidan	Numbered	109	E	0.27	history_table	
+3125	Jonidan	Numbered	109	W	0.23	history_table	
+243	Jonidan	Numbered	110	E	0.23	history_table	
+620	Jonidan	Numbered	110	W	0.23	history_table	
+3230	Jonidan	Numbered	111	E	0.23	history_table	
+3087	Jonidan	Numbered	111	W	0.23	history_table	
+229	Jonidan	Numbered	112	E	0.23	history_table	
+260	Jonidan	Numbered	112	W	0.23	history_table	
+3312	Jonokuchi	Numbered	1	E	0.09	history_table	
+163	Jonokuchi	Numbered	1	W	0.16	history_table	
+520	Jonokuchi	Numbered	2	E	0.09	history_table	
+3147	Jonokuchi	Numbered	2	W	0.16	history_table	
+3210	Jonokuchi	Numbered	3	E	0.09	history_table	
+619	Jonokuchi	Numbered	3	W	0.09	history_table	
+3225	Jonokuchi	Numbered	4	E	0.16	history_table	
+332	Jonokuchi	Numbered	4	W	0.09	history_table	
+3208	Jonokuchi	Numbered	5	E	0.16	history_table	
+645	Jonokuchi	Numbered	5	W	0.16	history_table	
+584	Jonokuchi	Numbered	6	E	0.16	history_table	
+3199	Jonokuchi	Numbered	6	W	0.16	history_table	
+511	Jonokuchi	Numbered	7	E	0.16	history_table	
+593	Jonokuchi	Numbered	7	W	0.16	history_table	
+3071	Jonokuchi	Numbered	8	E	0.16	history_table	
+389	Jonokuchi	Numbered	8	W	0.09	history_table	
+3311	Jonokuchi	Numbered	9	E	0.16	history_table	
+496	Jonokuchi	Numbered	9	W	0.16	history_table	
+605	Jonokuchi	Numbered	10	E	0.16	history_table	
+601	Jonokuchi	Numbered	10	W	0.16	history_table	
+3310	Jonokuchi	Numbered	11	E	0.16	history_table	
+640	Jonokuchi	Numbered	11	W	0.16	history_table	
+514	Jonokuchi	Numbered	12	E	0.16	history_table	
+429	Jonokuchi	Numbered	12	W	0.16	history_table	
+602	Jonokuchi	Numbered	13	E	0.16	history_table	
+581	Jonokuchi	Numbered	13	W	0.16	history_table	
+700	Jonokuchi	Numbered	14	E	0.16	history_table	
+3232	Jonokuchi	Numbered	14	W	0.16	history_table	
+3333	Jonokuchi	Numbered	15	E	0.09	history_table	
+428	Jonokuchi	Numbered	15	W	0.16	history_table	
+293	Jonokuchi	Numbered	16	E	0.09	history_table	
+80	Jonokuchi	Numbered	16	W	0.16	history_table	
+558	Jonokuchi	Numbered	17	E	0.16	history_table	
+280	Jonokuchi	Numbered	17	W	0.16	history_table	
+452	Jonokuchi	Numbered	18	E	0.16	history_table	
+3128	Jonokuchi	Numbered	18	W	0.16	history_table	
+555	Jonokuchi	Numbered	19	E	0.16	history_table	
+3163	Jonokuchi	Numbered	19	W	0.09	history_table	
+538	Jonokuchi	Numbered	20	E	0.09	history_table	
+481	Jonokuchi	Numbered	20	W	0.16	history_table	
+604	Jonokuchi	Numbered	21	E	0.16	history_table	
+3299	Jonokuchi	Numbered	21	W	0.16	history_table	
+3183	Jonokuchi	Numbered	22	E	0.16	history_table	
+3321	Jonokuchi	Numbered	22	W	0.16	history_table	
+646	Jonokuchi	Numbered	23	E	0.09	history_table	
+504	Jonokuchi	Numbered	23	W	0.16	history_table	
+490	Jonokuchi	Numbered	24	E	0.16	history_table	
+3124	Jonokuchi	Numbered	24	W	0.16	history_table	
+462	Jonokuchi	Numbered	25	E	0.16	history_table	
+516	Jonokuchi	Numbered	25	W	0.16	history_table	
+707	Jonokuchi	Numbered	26	E	0.16	history_table	
+548	Jonokuchi	Numbered	26	W	0.16	history_table	
+256	Jonokuchi	Numbered	27	E	0.16	history_table	
+3331	Jonokuchi	Numbered	27	W	0.16	history_table	
+3256	Jonokuchi	Numbered	28	E	0.16	history_table	
+3198	Jonokuchi	Numbered	28	W	0.16	history_table	
+3184	Jonokuchi	Numbered	29	E	0.16	history_table	
+3319	Jonokuchi	Numbered	29	W	0.09	history_table	
+3444	Jonokuchi	Numbered	30	E	0.16	history_table	
+150	Jonokuchi	Numbered	30	W	0.16	history_table	
+3086	Jonokuchi	Numbered	31	E	0.16	history_table	
+3350	Jonokuchi	Numbered	31	W	0.16	history_table	
+314	Jonokuchi	Numbered	32	E	0.16	history_table	
+#accuracy	69	0.2754	0.8986	0.652	1.0

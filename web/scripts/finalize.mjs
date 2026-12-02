@@ -122,7 +122,7 @@ export function finalizeHtml(html, rel) {
  * 検索エンジン用の情報を <head> に入れる — このページの正式なアドレス（canonical）と他言語版（hreflang）。
  *
  * @param rel  out 안의 위치 (ko/rikishi/1/index.html) / out 内の位置
- * @param site 'https://pyxisumo.com' (+ 하위 경로) / （+ サブパス）
+ * @param site 'https://pyxisumo.win' (+ 하위 경로) / （+ サブパス）
  * @returns 이 페이지의 정식 주소 (언어 페이지가 아니면 null) / このページの正式なアドレス（言語ページでなければ null）
  */
 export function seoHead(html, rel, site, exists = () => true) {

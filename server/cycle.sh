@@ -2,9 +2,10 @@
 # PyxiSUMO 미니 PC 의 한 바퀴 — systemd 타이머가 부른다 (server/systemd/*.timer).
 # PyxiSUMO ミニ PC の一巡 — systemd タイマーが呼ぶ。
 #
-#   cycle.sh live     대회 중 10분마다: Sumo-API → DB → 화면 자료 → 바뀌었으면 빌드·공개
-#                     場所中10分ごと: Sumo-API → DB → 画面データ → 変わっていればビルド・公開
-#                     (대회 기간이 아니면 Java 가 '건너뜀' 을 알리고 여기서 끝난다 / 場所期間外は Java が「スキップ」を知らせ、ここで終わる)
+#   cycle.sh live     10분마다 자동 갱신 (ingest-auto): 반즈케 발표일부터 기다림 → 대회 중 → 대회 뒤 3일.
+#                     센슈라쿠에 다 끝나는 즉시 예상 반즈케. 바뀌었으면 화면 자료 → 빌드·공개
+#                     10分ごとの自動更新: 番付発表日から待機 → 場所中 → 場所後3日。千秋楽は終わり次第すぐ予想番付。
+#                     (할 일이 없으면 Java 가 PYXISUMO_RESULT=skip 을 알리고 여기서 끝난다 / やることがなければここで終わる)
 #   cycle.sh daily    매일 한 번: (전환 기간) Supabase 복사 → 결정수·선수·반즈케 → 화면 자료 → 빌드·공개
 #                     毎日一回: （移行期間）Supabase コピー → 決まり手・力士・番付 → 画面データ → ビルド・公開
 #   cycle.sh publish  자료가 바뀌었으면 빌드·공개만 / データが変わっていればビルド・公開だけ
@@ -97,10 +98,12 @@ mirror_supabase() {
 cmd="${1:-}"
 case "$cmd" in
   live)
-    out="$(java_run ingest-live 2>&1)" || { echo "$out"; exit 1; }
+    # 자동 갱신 한 바퀴 — 반즈케 발표 기다림 / 대회 중 / 대회 뒤 3일 (Java 가 오늘 할 일을 고른다)
+    # 自動更新の一巡 — 番付発表待ち／場所中／場所後3日（Java が今日やることを選ぶ）
+    out="$(java_run ingest-auto 2>&1)" || { echo "$out"; exit 1; }
     echo "$out" | tail -n 20
-    if grep -q "건너뜁니다" <<< "$out"; then
-      exit 0                      # 대회 기간이 아님 / 場所期間ではない
+    if ! grep -q "PYXISUMO_RESULT=changed" <<< "$out"; then
+      exit 0                      # 할 일이 없었다 / やることがなかった
     fi
     export_site
     publish

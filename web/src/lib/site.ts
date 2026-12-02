@@ -107,7 +107,7 @@ export function yosouLabel(lg: Lang): string {
 }
 
 /**
- * 공개 도메인 (예: pyxisumo.com) — 빌드할 때 PYXISUMO_DOMAIN 으로 정한다. 없으면 ''.
+ * 공개 도메인 (예: pyxisumo.win) — 빌드할 때 PYXISUMO_DOMAIN 으로 정한다. 없으면 ''.
  * 있으면 검색엔진용 정보(canonical·hreflang·sitemap.xml)를 만든다 (scripts/finalize.mjs).
  * 公開ドメイン — ビルド時に PYXISUMO_DOMAIN で指定。あれば検索エンジン用の情報を作る。
  */

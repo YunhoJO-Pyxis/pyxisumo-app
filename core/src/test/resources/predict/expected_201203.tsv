@@ -1,0 +1,87 @@
+#model	v2.1-history10y
+#history	{"blend": 0.75, "groups": {"J1": 14, "J12": 14, "J4": 14, "J8": 14, "K": 10, "M1": 12, "M10": 13, "M13": 13, "M4": 12, "M7": 12, "S": 11, "s1": 10, "s11": 8, "s6": 8}, "n_moves": 5448, "n_pairs": 59, "span": ["200203", "201203"]}
+#table	J1	-15:-23.5 -11:-20.5 -9:-18.0 -7:-12.0 -5:-9.0 -3:-6.0 -1:-2.0 1:3.5 3:7.0 5:9.0 7:12.0 9:14.0 11:16.0 13:17.0
+#table	J12	-15:-27.0 -13:-26.0 -11:-22.0 -9:-16.0 -7:-13.0 -5:-9.0 -3:-6.0 -1:-1.5 1:5.0 3:10.0 5:13.0 7:17.0 9:20.5 11:25.0
+#table	J4	-15:-11.581395348837209 -13:-11.581395348837209 -11:-11.581395348837209 -9:-11.581395348837209 -7:-11.581395348837209 -5:-9.0 -3:-6.0 -1:-2.0 1:5.0 3:7.0 5:11.0 7:13.0 9:15.363636363636363 11:15.363636363636363
+#table	J8	-15:-26.0 -13:-24.0 -11:-20.5 -9:-18.5 -7:-14.0 -5:-9.0 -3:-6.0 -1:-2.0 1:5.0 3:9.0 5:12.0 7:13.0 9:17.5 11:20.5
+#table	K	-9:-14.0 -7:-9.0 -5:-5.0 -3:-4.0 -1:-2.0 1:1.0 3:1.0 5:1.0 7:2.0 9:2.0
+#table	M1	-15:-23.0 -13:-19.0 -11:-16.0 -9:-14.0 -7:-12.0 -5:-8.0 -3:-5.0 -1:-2.0 1:2.0 3:4.0 5:5.0 7:6.5
+#table	M10	-15:-15.0 -13:-15.0 -11:-15.0 -9:-15.0 -7:-12.0 -5:-8.0 -3:-6.0 -1:-2.0 1:4.0 3:10.0 5:12.0 7:16.0 9:16.0
+#table	M13	-15:-23.0 -13:-20.0 -11:-18.0 -9:-15.0 -7:-11.0 -5:-9.0 -3:-5.0 -1:-1.0 1:6.0 3:9.0 5:13.0 7:18.0 9:18.0
+#table	M4	-15:-25.0 -11:-18.0 -9:-13.5 -7:-12.0 -5:-8.0 -3:-5.0 -1:-2.0 1:4.0 3:7.0 5:9.0 7:9.0 9:10.0
+#table	M7	-15:-25.0 -11:-19.0 -9:-14.0 -7:-12.0 -5:-9.0 -3:-6.0 -1:-2.0 1:5.0 3:9.0 5:11.0 7:13.0 9:15.0
+#table	S	-9:-12.0 -7:-9.0 -5:-8.0 -3:-4.0 -1:-2.0 1:0.0 3:0.28125 5:0.28125 7:0.47619047619047616 9:0.47619047619047616 11:0.47619047619047616
+#table	s1	-7:-80.0 -5:-38.0 -4:-22.0 -3:-18.0 -2:-11.0 -1:-7.0 1:5.0 3:8.0 5:10.0 7:16.0
+#table	s11	-7:-80.0 -5:-44.0 -3:-28.0 -1:-12.0 1:8.0 3:14.0 5:21.0 7:30.0
+#table	s6	-7:-81.0 -5:-39.0 -3:-23.5 -1:-10.0 1:6.0 3:10.0 5:13.0 7:19.0
+3081	Makuuchi	Yokozuna	1	E	0.98	yokozuna_lock	0
+3363	Makuuchi	Ozeki	1	E	0.98	ozeki_art8_hold	1
+4240	Makuuchi	Ozeki	1	W	0.98	ozeki_art8_hold	2
+3285	Makuuchi	Ozeki	2	E	0.98	ozeki_art8_hold	3
+3142	Makuuchi	Ozeki	2	W	0.98	ozeki_art8_hold	4
+3181	Makuuchi	Ozeki	3	E	0.7	ozeki_promotion_signal	5
+4226	Makuuchi	Ozeki	3	W	0.98	ozeki_art8_hold	6
+3204	Makuuchi	Sekiwake	1	E	0.62	sanyaku_fill	7
+3249	Makuuchi	Sekiwake	1	W	0.52	sanyaku_fill	8
+4177	Makuuchi	Komusubi	1	E	0.59	sanyaku_fill	9
+3247	Makuuchi	Komusubi	1	W	0.79	sekiwake_7win_komusubi	10
+4225	Makuuchi	Maegashira	1	E	0.7	linear	11
+44	Makuuchi	Maegashira	1	W	0.59	linear	12
+36	Makuuchi	Maegashira	2	E	0.79	linear	13
+3222	Makuuchi	Maegashira	2	W	0.7	linear	14
+3140	Makuuchi	Maegashira	3	E	0.64	linear	15
+3195	Makuuchi	Maegashira	3	W	0.67	linear	16
+3273	Makuuchi	Maegashira	4	E	0.64	linear	17
+4165	Makuuchi	Maegashira	4	W	0.67	linear	18
+3645	Makuuchi	Maegashira	5	E	0.86	makekoshi_no_rise	19
+47	Makuuchi	Maegashira	5	W	0.7	linear	20
+673	Makuuchi	Maegashira	6	E	0.86	makekoshi_no_rise	21
+3835	Makuuchi	Maegashira	6	W	0.64	linear	22
+3854	Makuuchi	Maegashira	7	E	0.76	linear	23
+43	Makuuchi	Maegashira	7	W	0.62	linear	24
+23	Makuuchi	Maegashira	8	E	0.76	linear	25
+3352	Makuuchi	Maegashira	8	W	0.64	linear	26
+4126	Makuuchi	Maegashira	9	E	0.48	linear	27
+3248	Makuuchi	Maegashira	9	W	0.48	linear	28
+637	Makuuchi	Maegashira	10	E	0.49	linear	29
+3851	Makuuchi	Maegashira	10	W	0.73	linear	30
+3395	Makuuchi	Maegashira	11	E	0.62	linear	31
+3399	Makuuchi	Maegashira	11	W	0.76	linear	32
+4125	Makuuchi	Maegashira	12	E	0.86	makekoshi_no_rise	33
+3282	Makuuchi	Maegashira	12	W	0.79	linear	34
+674	Makuuchi	Maegashira	13	E	0.47	linear	35
+3398	Makuuchi	Maegashira	13	W	0.7	linear	36
+4233	Makuuchi	Maegashira	14	E	0.4	linear	37
+51	Makuuchi	Maegashira	14	W	0.5	linear	38
+14	Makuuchi	Maegashira	15	E	0.86	makekoshi_no_rise	39
+25	Makuuchi	Maegashira	15	W	0.76	linear	40
+3091	Makuuchi	Maegashira	16	E	0.63	linear	41
+121	Juryo	Numbered	1	E	0.62	linear	42
+3175	Juryo	Numbered	1	W	0.54	linear	43
+3120	Juryo	Numbered	2	E	0.67	linear	44
+3460	Juryo	Numbered	2	W	0.61	linear	45
+349	Juryo	Numbered	3	E	0.66	linear	46
+3158	Juryo	Numbered	3	W	0.72	linear	47
+3076	Juryo	Numbered	4	E	0.72	linear	48
+3879	Juryo	Numbered	4	W	0.59	linear	49
+672	Juryo	Numbered	5	E	0.58	linear	50
+4089	Juryo	Numbered	5	W	0.66	linear	51
+4068	Juryo	Numbered	6	E	0.72	linear	52
+4197	Juryo	Numbered	6	W	0.55	linear	53
+3330	Juryo	Numbered	7	E	0.54	linear	54
+3365	Juryo	Numbered	7	W	0.61	linear	55
+3886	Juryo	Numbered	8	E	0.78	linear	56
+670	Juryo	Numbered	8	W	0.69	linear	57
+129	Juryo	Numbered	9	E	0.61	linear	58
+4239	Juryo	Numbered	9	W	0.72	linear	59
+3272	Juryo	Numbered	10	E	0.66	linear	60
+3193	Juryo	Numbered	10	W	0.94	linear	61
+4266	Juryo	Numbered	11	E	0.69	linear	62
+3536	Juryo	Numbered	11	W	0.52	linear	63
+3361	Juryo	Numbered	12	E	0.92	makushita_promotion	64
+3550	Juryo	Numbered	12	W	0.14	linear	65
+103	Juryo	Numbered	13	E	0.69	makushita_promotion	66
+671	Juryo	Numbered	13	W	0.63	makushita_promotion	67
+124	Juryo	Numbered	14	E	0.23	linear	68
+3246	Juryo	Numbered	14	W	0.41	makekoshi_no_rise	69
+#accuracy	69	0.4928	0.8986	0.435	0.971

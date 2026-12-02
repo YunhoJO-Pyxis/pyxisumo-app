@@ -83,6 +83,14 @@ public class IngestService {
         banzuke(bashoId, ALL, null);
     }
 
+    /**
+     * 이 대회 반즈케가 발표됐나 — 마쿠우치 한 단만 물어본다 (DB 에 쓰지 않는다). 발표 전에는 빈 응답이 온다.
+     * <br>この場所の番付が発表されたか — 幕内だけ問い合わせる（DB に書かない）。発表前は空の応答が来る。
+     */
+    public boolean banzukeReleased(String bashoId) {
+        return !Fields.rowsOf(api.banzuke(bashoId, "Makuuchi")).isEmpty();
+    }
+
     // ------------------------------------------------------------------
     //  단계 / 段階
     // ------------------------------------------------------------------

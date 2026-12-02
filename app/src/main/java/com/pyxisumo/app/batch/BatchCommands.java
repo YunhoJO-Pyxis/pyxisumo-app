@@ -1,12 +1,16 @@
 package com.pyxisumo.app.batch;
 
 import com.pyxisumo.app.dto.ActiveBashoDto;
+import com.pyxisumo.app.service.AutoCycleService;
+import com.pyxisumo.app.service.PredictService;
 import com.pyxisumo.app.service.BashoService;
 import com.pyxisumo.app.service.SiteExportService;
 import com.pyxisumo.app.service.ingest.IngestService;
 import com.pyxisumo.app.service.ingest.LiveCheck;
 import com.pyxisumo.app.service.ingest.Values;
+import com.pyxisumo.core.predict.BashoIds;
 import java.nio.file.Path;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -26,6 +30,9 @@ import org.springframework.stereotype.Component;
  *   ingest-basho --basho 202611                   대회 반즈케 전 단           / 場所の番付（全段）
  *   ingest-daily                                  결정수·선수 목록 + 최신 반즈케 재확인 / 決まり手・力士一覧＋最新番付の再確認
  *   export-site [--out web/data]                  화면용 자료(JSON) 내보내기 — DB 에 안 씀 / 画面用データ（JSON）の書き出し — DB に書かない
+ *   ingest-auto                                   자동 갱신 한 바퀴 (10분마다) — 반즈케 발표·대회 중·대회 뒤 3일 / 自動更新の一巡（10分ごと）
+ *   predict --source 202611 [--target 202701]     예상 반즈케 만들기 / 予想番付を作る
+ *   evaluate --target 202701                      예상 반즈케 채점 (실제 반즈케가 나온 뒤) / 予想番付の採点（実際の番付が出た後）
  * </pre>
  * --basho 를 빼면 '지금 열리는 대회와 오늘·내일' 을 DB 에서 찾는다 (파이썬판의 장중 갱신과 같다).
  * <br>--basho を省くと「開催中の場所と今日・明日」を DB から探す（Python 版の場所中更新と同じ）。
@@ -44,6 +51,17 @@ public class BatchCommands implements CommandLineRunner {
     private final BashoService bashoService;
     /** 화면용 JSON 내보내기 / 画面用 JSON の書き出し */
     private final SiteExportService export;
+    /** 예상 반즈케 / 予想番付 */
+    private final PredictService predict;
+    /** 자동 갱신 한 바퀴 / 自動更新の一巡 */
+    private final AutoCycleService auto;
+
+    /**
+     * 자동 갱신의 결과 표시 — server/cycle.sh 가 이 줄을 보고 공개할지 정한다 (로그 글자에 기대지 않는다).
+     * <br>自動更新の結果表示 — server/cycle.sh がこの行を見て公開するか決める（ログの文字に頼らない）。
+     */
+    public static final String RESULT_CHANGED = "PYXISUMO_RESULT=changed";
+    public static final String RESULT_SKIP = "PYXISUMO_RESULT=skip";
 
     @Override
     public void run(String... args) {
@@ -78,6 +96,23 @@ public class BatchCommands implements CommandLineRunner {
                 ingest.basho(basho);
             }
             case "ingest-daily" -> daily();
+            case "ingest-auto" -> {
+                AutoCycleService.Result r = auto.run(LocalDateTime.now(Values.JST));
+                System.out.println(r.what());
+                System.out.println(r.changed() ? RESULT_CHANGED : RESULT_SKIP + "  (건너뜁니다 / スキップ)");
+            }
+            case "predict" -> {
+                if (basho == null) basho = option(a, "--source");
+                if (basho == null) throw new IllegalArgumentException("--source 가 필요합니다 / --source が必要です");
+                String targetId = option(a, "--target");
+                predict.predict(basho, targetId != null ? targetId : BashoIds.next(basho))
+                    .orElseThrow(() -> new IllegalStateException("예측하지 못했습니다 / 予想できませんでした"));
+            }
+            case "evaluate" -> {
+                String targetId = option(a, "--target");
+                if (targetId == null) throw new IllegalArgumentException("--target 이 필요합니다 / --target が必要です");
+                if (!predict.evaluate(targetId)) throw new IllegalStateException("채점하지 못했습니다 / 採点できませんでした");
+            }
             case "export-site" -> {
                 String outDir = option(a, "--out");
                 export.export(Path.of(outDir != null ? outDir : "web/data"));
@@ -89,6 +124,9 @@ public class BatchCommands implements CommandLineRunner {
                   ingest-basho  --basho 202611                   대회 반즈케 / 場所の番付
                   ingest-daily                                   매일 갱신 / 毎日の更新
                   export-site  [--out web/data]                  화면용 자료 내보내기 / 画面用データの書き出し
+                  ingest-auto                                    자동 갱신 한 바퀴 / 自動更新の一巡
+                  predict      --source 202611 [--target 202701] 예상 반즈케 만들기 / 予想番付を作る
+                  evaluate     --target 202701                   예상 반즈케 채점 / 予想番付の採点
                 """);
         }
     }
