@@ -54,10 +54,14 @@ const ADSENSE_SRC = /^https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/ads
  *   広告あり: AdSense は多数の Google のアドレスから読み込むため一覧にできない。危険なものだけ止め、http は https に上げる。
  *   このサイトには入力欄がなく、スクリプト注入の危険は低い。
  */
-export function csp(connect, ads = false) {
+export function csp(connect, ads = false, analytics = webAnalytics()) {
   if (ads) {
     return ["base-uri 'self'", "object-src 'none'", "form-action 'self'", "upgrade-insecure-requests"].join("; ");
   }
+  // Cloudflare Web Analytics — Cloudflare 가 전송할 때 끼워 넣는 계측 스크립트와 그 보고처
+  // Cloudflare Web Analytics — Cloudflare が配信時に差し込む計測スクリプトとその送信先
+  const script = analytics ? ["'self'", CF_BEACON_SCRIPT] : ["'self'"];
+  const conn = analytics ? ["'self'", ...connect, CF_BEACON_REPORT] : ["'self'", ...connect];
   return [
     "default-src 'none'",
     "base-uri 'self'",
@@ -65,9 +69,23 @@ export function csp(connect, ads = false) {
     "img-src 'self' data:",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src https://fonts.gstatic.com",
-    "script-src 'self'",
-    `connect-src ${["'self'", ...connect].join(" ")}`,
+    `script-src ${script.join(" ")}`,
+    `connect-src ${conn.join(" ")}`,
   ].join("; ");
+}
+
+/** Cloudflare Web Analytics 의 스크립트·보고 주소 / スクリプト・送信先のアドレス */
+const CF_BEACON_SCRIPT = "https://static.cloudflareinsights.com";
+const CF_BEACON_REPORT = "https://cloudflareinsights.com";
+
+/**
+ * 방문 통계(Cloudflare Web Analytics)를 쓰는가 — PYXISUMO_ANALYTICS=cloudflare.
+ * 계측 스크립트는 Cloudflare 가 전송할 때 자동으로 끼워 넣는다 (대시보드의 Web Analytics 설정).
+ * 여기서는 보안 설정이 그것을 막지 않게만 한다. 개인정보 처리방침도 같은 값을 보고 문장을 바꾼다 (src/lib/site.ts).
+ * 訪問統計を使うか。計測スクリプトは Cloudflare が配信時に自動で差し込む。ここでは CSP がそれを止めないようにするだけ。
+ */
+export function webAnalytics() {
+  return String(process.env.PYXISUMO_ANALYTICS || "").trim().toLowerCase() === "cloudflare";
 }
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");

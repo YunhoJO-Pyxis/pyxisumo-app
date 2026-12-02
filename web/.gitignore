@@ -23,3 +23,6 @@ public/CNAME
 public/ads.txt
 # 검사 결과 / 検査結果
 check-out/
+
+# wrangler (Cloudflare 올리기 도구)의 임시 폴더 / wrangler の一時フォルダ
+.wrangler/

@@ -10,24 +10,25 @@
  *
  * AdSense 줄은 게시자 번호(PYXISUMO_ADSENSE_PUB)를 넣었을 때만 나온다 — 광고가 없는데 광고가 있다고 적지 않으려고.
  * AdSense の行は運営者 ID を入れたときだけ出る — 広告がないのにあると書かないため。
+ * 방문 통계 줄도 같은 방식 — PYXISUMO_ANALYTICS=cloudflare 일 때만. / 訪問統計の行も同じ — PYXISUMO_ANALYTICS=cloudflare のときだけ。
  */
 import { Fragment } from "react";
 import { isCore, trDeep, type CoreLang, type Lang } from "../../lib/i18n";
-import { adsenseClient } from "../../lib/site";
+import { adsenseClient, webAnalytics } from "../../lib/site";
 import { Page, type Meta } from "../Chrome";
 import { ContactLine } from "./AboutPage";
 
 /** 시행일 — 내용을 바꾸면 함께 바꾼다 / 施行日 — 内容を変えたら一緒に変える */
-const EFFECTIVE = "2026-12-01";
+const EFFECTIVE = "2026-12-02";
 
 type Row = { who: string; url: string; what: string; why: string };
 type Text = {
   title: string; sub: string; effective: string;
   noCollectH: string; noCollect: string[];
   sendH: string; sendIntro: string; th: [string, string, string, string];
-  rows: Row[]; adsRow: Row;
+  rows: Row[]; analyticsRow: Row; adsRow: Row;
   adsH: string; ads: string[]; adsLinks: [string, string][];
-  logsH: string; logs: string;
+  logsH: string; logs: string; logsAnalytics: string;
   changeH: string; change: string;
   contactH: string;
 };
@@ -48,6 +49,7 @@ const TEXT: Record<CoreLang, Text> = {
       { who: "Google LLC (Google Fonts)", url: "https://policies.google.com/privacy", what: "IP 주소, 브라우저 정보", why: "글꼴 받기" },
       { who: "Sumo-API (sumo-api.com)", url: "https://www.sumo-api.com/", what: "IP 주소, 브라우저 정보 — '오늘의 대전' 에서 '최신 결과 받기' 단추를 누를 때만", why: "최신 경기 결과 받기" },
     ],
+    analyticsRow: { who: "Cloudflare, Inc. (Cloudflare Web Analytics — 방문 통계)", url: "https://www.cloudflare.com/privacypolicy/", what: "본 페이지 주소, 들어온 곳(리퍼러), 브라우저·기기 종류, 페이지 표시 속도 (쿠키를 쓰지 않고, 한 사람을 따라가지 않습니다)", why: "많이 보는 페이지와 방문 수 파악, 사이트 개선" },
     adsRow: { who: "Google LLC (Google AdSense) 및 광고 제공 업체", url: "https://policies.google.com/technologies/ads", what: "쿠키·광고 식별자, IP 주소, 브라우저 정보, 본 페이지 주소", why: "광고 표시와 효과 측정, 관심사에 맞춘 광고" },
     adsH: "쿠키와 광고",
     ads: [
@@ -62,6 +64,7 @@ const TEXT: Record<CoreLang, Text> = {
     ],
     logsH: "접속 기록과 분석",
     logs: "이 사이트는 따로 방문 분석 도구를 쓰지 않습니다. 사이트를 전송하는 Cloudflare 가 보안과 운영을 위해 접속 기록을 남길 수 있습니다.",
+    logsAnalytics: "많이 보는 페이지와 방문 수를 알기 위해 Cloudflare Web Analytics 를 씁니다. 쿠키나 브라우저 저장소를 쓰지 않고, IP 주소로 한 사람을 따라가지 않으며, 모은 정보는 합계로만 봅니다. 사이트를 전송하는 Cloudflare 가 보안과 운영을 위해 접속 기록을 남길 수도 있습니다.",
     changeH: "바뀔 때",
     change: "내용을 바꾸면 이 페이지를 고치고 시행일을 새로 적습니다.",
     contactH: "문의",
@@ -81,6 +84,7 @@ const TEXT: Record<CoreLang, Text> = {
       { who: "Google LLC（Google Fonts）", url: "https://policies.google.com/privacy", what: "IP アドレス、ブラウザの情報", why: "フォントの取得" },
       { who: "Sumo-API（sumo-api.com）", url: "https://www.sumo-api.com/", what: "IP アドレス、ブラウザの情報 —「今日の取組」で「最新の結果を取得」ボタンを押したときのみ", why: "最新の取組結果の取得" },
     ],
+    analyticsRow: { who: "Cloudflare, Inc.（Cloudflare Web Analytics — アクセス統計）", url: "https://www.cloudflare.com/privacypolicy/", what: "閲覧したページのアドレス、参照元（リファラー）、ブラウザ・端末の種類、ページの表示速度（Cookie を使わず、個人を追跡しません）", why: "よく見られるページと訪問数の把握、サイトの改善" },
     adsRow: { who: "Google LLC（Google AdSense）および広告配信事業者", url: "https://policies.google.com/technologies/ads", what: "Cookie・広告識別子、IP アドレス、ブラウザの情報、閲覧したページのアドレス", why: "広告の表示と効果測定、興味関心に基づく広告" },
     adsH: "Cookie と広告",
     ads: [
@@ -95,6 +99,7 @@ const TEXT: Record<CoreLang, Text> = {
     ],
     logsH: "アクセス記録と分析",
     logs: "このサイトはアクセス解析ツールを使用していません。サイトを配信する Cloudflare が、セキュリティと運用のためにアクセス記録を残すことがあります。",
+    logsAnalytics: "よく見られるページと訪問数を知るため、Cloudflare Web Analytics を使用しています。Cookie やブラウザの保存領域は使わず、IP アドレスで個人を追跡することもなく、集めた情報は集計値としてのみ確認します。サイトを配信する Cloudflare が、セキュリティと運用のためにアクセス記録を残すこともあります。",
     changeH: "変更について",
     change: "内容を変更した場合は、このページを更新し施行日を改めます。",
     contactH: "お問い合わせ",
@@ -114,6 +119,7 @@ const TEXT: Record<CoreLang, Text> = {
       { who: "Google LLC (Google Fonts)", url: "https://policies.google.com/privacy", what: "IP address, browser information", why: "Loading fonts" },
       { who: "Sumo-API (sumo-api.com)", url: "https://www.sumo-api.com/", what: "IP address, browser information — only when you press 'Get latest results' on Today's bouts", why: "Fetching the latest results" },
     ],
+    analyticsRow: { who: "Cloudflare, Inc. (Cloudflare Web Analytics — visit statistics)", url: "https://www.cloudflare.com/privacypolicy/", what: "Page address, referrer, browser and device type, page load speed (no cookies, no tracking of individuals)", why: "Knowing which pages are read and how many visits there are, improving the site" },
     adsRow: { who: "Google LLC (Google AdSense) and ad vendors", url: "https://policies.google.com/technologies/ads", what: "Cookies and ad identifiers, IP address, browser information, page address", why: "Showing and measuring ads, interest-based ads" },
     adsH: "Cookies and advertising",
     ads: [
@@ -128,6 +134,7 @@ const TEXT: Record<CoreLang, Text> = {
     ],
     logsH: "Access logs and analytics",
     logs: "This site does not use an analytics tool. Cloudflare, which delivers the site, may keep access logs for security and operation.",
+    logsAnalytics: "To see which pages are read and how many visits there are, this site uses Cloudflare Web Analytics. It uses no cookies or browser storage, does not track individuals by IP address, and we only look at aggregate numbers. Cloudflare, which delivers the site, may also keep access logs for security and operation.",
     changeH: "Changes",
     change: "If this policy changes, we will update this page and its effective date.",
     contactH: "Contact",
@@ -147,7 +154,8 @@ export function meta(lg: Lang): Meta {
 export default function PrivacyPage({ lg }: { lg: Lang }) {
   const x = textOf(lg);
   const ads = !!adsenseClient();
-  const rows = ads ? [...x.rows, x.adsRow] : x.rows;
+  const wa = webAnalytics();
+  const rows = [...x.rows, ...(wa ? [x.analyticsRow] : []), ...(ads ? [x.adsRow] : [])];
   return (
     <Page lg={lg} path="privacy" current="">
       <div className="page-head">
@@ -179,7 +187,7 @@ export default function PrivacyPage({ lg }: { lg: Lang }) {
             ))}</ul>
           </section>
         ) : null}
-        <section className="g-sec"><h2>{x.logsH}</h2><p>{x.logs}</p></section>
+        <section className="g-sec"><h2>{x.logsH}</h2><p>{wa ? x.logsAnalytics : x.logs}</p></section>
         <section className="g-sec"><h2>{x.changeH}</h2><p>{x.change}</p></section>
         <section className="g-sec" id="contact"><h2>{x.contactH}</h2><ContactLine lg={lg} /></section>
       </main>

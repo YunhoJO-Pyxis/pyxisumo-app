@@ -127,6 +127,15 @@ export function adsenseClient(): string {
 }
 
 /**
+ * 방문 통계(Cloudflare Web Analytics, 쿠키 없음)를 쓰는가 — PYXISUMO_ANALYTICS=cloudflare.
+ * 개인정보 처리방침의 외부 송신 목록과 '접속 기록과 분석' 문장이 이 값을 따른다. 보안 설정은 scripts/finalize.mjs.
+ * 訪問統計（Cloudflare Web Analytics、Cookie なし）を使うか。プライバシーポリシーの外部送信の一覧と文がこの値に従う。
+ */
+export function webAnalytics(): boolean {
+  return String(process.env.PYXISUMO_ANALYTICS || "").trim().toLowerCase() === "cloudflare";
+}
+
+/**
  * 광고 단위 번호 (AdSense 화면에서 만든 '디스플레이 광고' 의 data-ad-slot 숫자). 없으면 '' — 그때는 자동 광고만.
  * 広告ユニット番号（AdSense で作った「ディスプレイ広告」の data-ad-slot の数字）。なければ '' — 自動広告のみ。
  *   PYXISUMO_ADSENSE_SLOT_TOP · PYXISUMO_ADSENSE_SLOT_BOTTOM
