@@ -75,8 +75,11 @@ function person(id: string): RikishiProfileDto {
 export function meta(lg: Lang, id: string): Meta {
   const p = person(id);
   const disp = pick(lg, p.name, p.nameJa, p.nameEn);
+  // 한국어 페이지는 한자 이름도 — 한자로 찾는 사람이 많다 / 韓国語ページは漢字名も
+  const ja = String(p.nameJa ?? "");
+  const shown = lg === "ko" && ja && ja !== disp ? `${disp} (${ja})` : disp;
   return {
-    title: disp,
+    title: t("{name} 프로필·성적", lg, { name: shown }),
     description: t("{name} 프로필 · 성적 이력 · 상대 전적", lg, { name: `${disp} (${p.nameJa ?? ""})` }),
   };
 }

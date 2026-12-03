@@ -123,6 +123,23 @@ export function bashoName(name: unknown, nameJa: unknown, bashoId: unknown, lg: 
   return made;   // 영어·더한 언어 / 英語・追加言語
 }
 
+/**
+ * 검색에 걸리기 쉬운 대회 이름 — 해를 붙인다 (페이지 제목·설명용).
+ * 検索されやすい場所名 — 年を付ける（ページのタイトル・説明用）。
+ *   ko: '2027년 1월 하츠 바쇼'   ja·zh: '2027年初場所'   en 등: 'Hatsu Basho 2027'
+ * 전통 이름이 없는 대회(이름에 이미 해·달이 들어 있음)는 그대로 둔다.
+ * 伝統名のない場所（名前に年・月が入っている）はそのまま。
+ */
+export function bashoTitle(name: unknown, nameJa: unknown, bashoId: unknown, lg: Lang): string {
+  const s = String(bashoId ?? "");
+  const bname = bashoName(name, nameJa, bashoId, lg);
+  if (s.length !== 6 || !/^\d+$/.test(s) || !traditionalName(s, lg)) return bname;
+  const y = s.slice(0, 4);
+  if (lg === "ko") return `${bashoLabel(s, lg)} ${bname}`;
+  if (joinsTight(lg)) return `${y}年${bname}`;
+  return `${bname} ${y}`;
+}
+
 /** DB 에 개최지가 없을 때 (build.default_venue) / DB に開催地がないとき */
 export function defaultVenue(bashoId: unknown): string {
   const s = String(bashoId ?? "");

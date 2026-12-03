@@ -6,7 +6,7 @@
 import type { ReactNode } from "react";
 import { Api } from "../../lib/api";
 import {
-  basisName, bashoLabel, divName, moveTxt, nameSub, rankDisplay, rankKanji, rankShort, rankText, sideName, withJa,
+  basisName, bashoLabel, bashoTitle, divName, moveTxt, nameSub, rankDisplay, rankKanji, rankShort, rankText, sideName, withJa,
 } from "../../lib/format";
 import { DIV_NAMES, nameOf, pick, t, tx, type Lang } from "../../lib/i18n";
 import { fromRates, TOP, type Cond, type PromoTable } from "../../lib/promo";
@@ -19,10 +19,11 @@ import { DIV_ANCHOR, DivisionJump, RecordHtml, RikishiLink } from "../parts";
 export function meta(lg: Lang): Meta {
   const run = Api.findLatest();
   if (!run) return { title: t("반즈케 예측", lg) };
-  const target = run.targetBashoId;
+  // '2027年初場所' — '初場所 予想番付' 로 검색된다 / 「初場所 予想番付」で検索される
+  const full = bashoTitle(null, null, run.targetBashoId, lg);
   return {
-    title: t("{basho} 예상 반즈케", lg, { basho: bashoLabel(target, lg) }),
-    description: t("{basho} 반즈케 예측과 과거 적중률", lg, { basho: bashoLabel(target, lg) }),
+    title: t("{basho} 예상 반즈케", lg, { basho: full }),
+    description: t("{basho} 반즈케 예측과 과거 적중률", lg, { basho: full }),
   };
 }
 

@@ -4,7 +4,7 @@
  */
 import { lastResultDay } from "../../lib/bouts";
 import { Api, type SiteStatsDto } from "../../lib/api";
-import { bashoLabel, bashoName, venueText } from "../../lib/format";
+import { bashoLabel, bashoName, bashoTitle, venueText } from "../../lib/format";
 import { t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
 import { currentBasho, genLine, liveLabel } from "../../lib/site";
@@ -14,10 +14,11 @@ import { BanzukeTable, DivisionJump, NameNote, RaceSection, StatusPill } from ".
 
 export function meta(lg: Lang): Meta {
   const { id: bid, name, nameJa } = currentBasho();
-  const bname = bashoName(name, nameJa, bid, lg);
+  // 해를 넣는다 — '九州場所 番付' 처럼 해와 함께 검색된다 / 年を入れる — 年と一緒に検索される
+  const full = bashoTitle(name, nameJa, bid, lg);
   return {
-    title: t("{basho} 반즈케", lg, { basho: bname }),
-    description: t("{basho} 반즈케 — 마쿠우치·쥬료 전원의 지위", lg, { basho: `${bashoLabel(bid, lg)} ${bname}` }),
+    title: t("{basho} 반즈케", lg, { basho: full }),
+    description: t("{basho} 반즈케 — 마쿠우치·쥬료 전원의 지위", lg, { basho: full }),
   };
 }
 

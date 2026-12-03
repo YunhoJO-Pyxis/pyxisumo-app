@@ -3,7 +3,7 @@
  * 一場所の番付（成績・星取付き）— Python 版 build_banzuke_pages の後半。
  */
 import { Api, type BashoSummaryDto } from "../../lib/api";
-import { bashoLabel, bashoName, venueText } from "../../lib/format";
+import { bashoLabel, bashoName, bashoTitle, venueText } from "../../lib/format";
 import { hoshiForBasho } from "../../lib/hoshi";
 import { t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
@@ -25,10 +25,10 @@ export function params(): string[] {
 
 export function meta(lg: Lang, bid: string): Meta {
   const { name, nameJa } = find(bid);
-  const bname = bashoName(name, nameJa, bid, lg);
+  const full = bashoTitle(name, nameJa, bid, lg);
   return {
-    title: `${bashoLabel(bid, lg)} ${bname}`,
-    description: t("{basho} 반즈케 전체", lg, { basho: `${bashoLabel(bid, lg)} ${bname}` }),
+    title: t("{basho} 반즈케", lg, { basho: full }),
+    description: t("{basho} 반즈케 전체", lg, { basho: full }),
   };
 }
 

@@ -4,7 +4,7 @@
  */
 import { recentBoutLines } from "../../lib/bouts";
 import { Api } from "../../lib/api";
-import { bashoLabel, bashoName, dayLabel, venueText } from "../../lib/format";
+import { bashoLabel, bashoName, bashoTitle, dayLabel, venueText } from "../../lib/format";
 import { hoshiForBasho } from "../../lib/hoshi";
 import { t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
@@ -14,10 +14,10 @@ import { BanzukeTable, DivisionJump, RaceSection, StatusPill } from "../parts";
 
 export function meta(lg: Lang): Meta {
   const { id: bid, name, nameJa } = currentBasho();
-  const bname = bashoName(name, nameJa, bid, lg);
+  const full = bashoTitle(name, nameJa, bid, lg);
   return {
-    title: t("{basho} 진행 상황", lg, { basho: bname }),
-    description: t("{basho} — 성적·휴장·오늘 대전과 역대 전적", lg, { basho: `${bashoLabel(bid, lg)} ${bname}` }),
+    title: t("{basho} 진행 상황", lg, { basho: full }),
+    description: t("{basho} — 성적·휴장·오늘 대전과 역대 전적", lg, { basho: full }),
   };
 }
 

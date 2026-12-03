@@ -8,7 +8,7 @@
 import type { ReactNode } from "react";
 import { dayBouts, tagBouts, type DayBout, type Person } from "../../lib/bouts";
 import { Api } from "../../lib/api";
-import { bashoLabel, dayDate, dayLabel, divName, venueText } from "../../lib/format";
+import { bashoLabel, bashoTitle, dayDate, dayLabel, divName, venueText } from "../../lib/format";
 import { BADGE_TEXT, pick, t, type Lang } from "../../lib/i18n";
 import { asset, href } from "../../lib/paths";
 import { currentBasho, genLine } from "../../lib/site";
@@ -178,8 +178,9 @@ const hint = (lg: Lang) => <p className="tb-hint">{t("가운데의 '역대 3–1
 // ── 오늘·내일 / 今日・明日 ────────────────────────────────────────────────
 export function meta(lg: Lang): Meta {
   const m = model(lg);
+  const { id: bid, name, nameJa } = currentBasho();
   return {
-    title: t("오늘의 대전", lg),
+    title: `${t("오늘의 대전", lg)} — ${bashoTitle(name, nameJa, bid, lg)}`,
     description: t("오늘 결과와 내일 대진표, 역대 상대전적", lg),
     connect: m.today && hasPending(m.days) ? [SUMO_API] : [],
   };

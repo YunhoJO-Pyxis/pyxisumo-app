@@ -854,6 +854,11 @@
    "ja": "{name} プロフィール・成績履歴・対戦成績",
    "en": "{name} — profile, results and head-to-head records"
   },
+  "{name} 프로필·성적": {
+   "ko": "{name} 프로필·성적",
+   "ja": "{name}のプロフィール・成績",
+   "en": "{name} — profile and results"
+  },
   "리키시 찾기": {
    "ko": "리키시 찾기",
    "ja": "力士を探す",
