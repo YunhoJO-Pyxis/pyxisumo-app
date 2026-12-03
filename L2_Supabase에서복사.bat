@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul 2>nul
 cd /d "%~dp0"
-title PyxiSUMO local - copy from Supabase
+title PyxiSUMO local - copy from Supabase (OLD - normally not needed)
 where docker >nul 2>nul
 if errorlevel 1 (
   echo.
@@ -37,12 +37,17 @@ if errorlevel 1 (
 )
 echo.
 echo   This COPIES all data from Supabase into the LOCAL DB on this PC.
-echo   - Supabase is only READ. Nothing is changed there. The GitHub site keeps running.
+echo   - Supabase is only READ. Nothing is changed there.
 echo   - The LOCAL DB is emptied first and replaced with the copy.
 echo.
+echo   [!!] WARNING: since 2026-12-03 the Python version is STOPPED and the Java version
+echo        updates the LOCAL DB by itself (L11_). Supabase is OLD now.
+echo        Copying would REPLACE the newer local data with the old Supabase data.
+echo        Normally you do NOT need this file any more.
+echo.
 set "OK="
-set /p OK="  Continue? (y/N) : "
-if /i not "%OK%"=="y" (
+set /p OK="  Type COPY to continue anyway : "
+if not "%OK%"=="COPY" (
   echo   Cancelled.
   pause
   exit /b 0

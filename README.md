@@ -33,7 +33,7 @@ Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeS
 | `J6_자동갱신한번.bat` | 자동 갱신 한 바퀴 — 미니 PC 가 10분마다 하는 일 (DB 에 씀) / 自動更新を一回（DB に書く） |
 | `J9_서버모드.bat` | 서버 모드 (나중의 미니 PC) / サーバーモード（将来のミニ PC） |
 | `L1_DB켜기.bat` | 내 PC 의 PostgreSQL 켜기 (Docker) + `.env` 만들기 / 自分の PC の PostgreSQL を起動＋`.env` 作成 |
-| `L2_Supabase에서복사.bat` | Supabase 를 **읽기만** 해서 내 PC DB 로 복사 / Supabase を**読むだけ**で自分の DB にコピー |
+| `L2_Supabase에서복사.bat` | (옛 파일 — 파이썬판이 멈춰 이제 쓰지 않음) Supabase → 내 PC DB 복사 / （旧 — Python 版停止のため不要）Supabase → 自分の DB にコピー |
 | `L3_사이트자료만들기.bat` | Java: DB → `web\data` (화면용 자료) / 画面用データの書き出し |
 | `L4_화면준비.bat` | `web` 에 Next.js 설치 (처음 한 번) / Next.js のインストール（初回のみ） |
 | `L5_화면만들기.bat` | 모든 페이지를 `web\out` 에 / 全ページを `web\out` に |
@@ -41,7 +41,10 @@ Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeS
 | `L7_한번에_자료부터_미리보기.bat` | L3 → L5 → L6 |
 | `L8_DB표보기.bat` | 내 PC 의 DB 표 보기 (psql) / 自分の PC の DB テーブルを見る |
 | `L9_DB끄기.bat` | DB 끄기 (자료는 남음) / DB 停止（データは残る） |
-| `L10_공개하기.bat` | DB → 화면 자료 → 빌드 → Cloudflare Pages 에 올리기 (미니 PC 전까지 노트북에서) / 公開（ミニ PC まではノート PC から） |
+| `L10_공개하기.bat` | DB → 화면 자료 → 빌드 → Cloudflare Pages 에 올리기 (손으로 바로) / 公開（手動ですぐ） |
+| `L11_자동갱신켜기.bat` | 자동 갱신 켜기 — 작업 스케줄러: 10분마다 + 매일 05:40, 바뀌면 자동 공개 / 自動更新オン（10分ごと＋毎日 05:40、変われば自動公開） |
+| `L12_자동갱신끄기.bat` | 자동 갱신 끄기 / 自動更新オフ |
+| `L13_자동갱신기록보기.bat` | 자동 갱신 상태와 기록 (메모장) / 自動更新の状態と記録（メモ帳） |
 
 > `L1` 이 `.env` 를 만든 뒤로 이 폴더의 Java 명령은 모두 **내 PC 의 DB** 를 씁니다 (Supabase 에 쓰지 않음).
 > `L1` が `.env` を作った後、このフォルダの Java コマンドはすべて**自分の PC の DB** を使う（Supabase には書かない）。

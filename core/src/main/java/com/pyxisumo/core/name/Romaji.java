@@ -2,12 +2,14 @@ package com.pyxisumo.core.name;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -108,6 +110,11 @@ public final class Romaji {
     static final Map<String, String> KNOWN_READINGS = new HashMap<>();
     static {
         KNOWN_READINGS.put("kazekeno", "카제켄오");   // 風賢央 かぜけんおう — dc 제보 (2026-09)
+    }
+
+    /** 읽기표의 키 (소문자 로마자) — 이름 채우기가 '이미 넣은 값' 을 찾을 때 / 読み表のキー（名前補完が既存値を探すとき） */
+    public static Set<String> knownReadingKeys() {
+        return Collections.unmodifiableSet(KNOWN_READINGS.keySet());
     }
 
     // ------------------------------------------------------------------

@@ -46,6 +46,7 @@ public class AutoCycleService {
     private final IngestService ingest;
     private final PredictService predict;
     private final PredictRepository repo;
+    private final NameService names;
 
     /** 한 바퀴의 결과 / 一巡の結果 */
     public record Result(boolean changed, String what) {}
@@ -130,6 +131,7 @@ public class AutoCycleService {
             log.info("[반즈케 발표 / 番付発表] {} — 전 단을 받습니다 / 全段を取得します", next);
             ingest.basho(next);
             repo.markReleased(next, today);
+            names.fill();                                     // 새로 들어온 이름 / 新しく入った名前
             if (predict.needsEvaluation(next)) predict.evaluate(next);
             return new Result(true, next + " 반즈케 발표 반영 / 番付発表を反映");
         }

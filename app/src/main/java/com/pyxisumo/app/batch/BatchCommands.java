@@ -4,6 +4,7 @@ import com.pyxisumo.app.dto.ActiveBashoDto;
 import com.pyxisumo.app.service.AutoCycleService;
 import com.pyxisumo.app.service.PredictService;
 import com.pyxisumo.app.service.BashoService;
+import com.pyxisumo.app.service.NameService;
 import com.pyxisumo.app.service.SiteExportService;
 import com.pyxisumo.app.service.ingest.IngestService;
 import com.pyxisumo.app.service.ingest.LiveCheck;
@@ -28,7 +29,8 @@ import org.springframework.stereotype.Component;
  *   check-live  [--basho 202611] [--days 13-14]   읽기 전용 비교 (DB 에 안 씀)  / 読み取り専用の比較（DB に書かない）
  *   ingest-live [--basho 202611] [--days 13-14]   장중 갱신 (DB 에 씀)        / 場所中の更新（DB に書く）
  *   ingest-basho --basho 202611                   대회 반즈케 전 단           / 場所の番付（全段）
- *   ingest-daily                                  결정수·선수 목록 + 최신 반즈케 재확인 / 決まり手・力士一覧＋最新番付の再確認
+ *   ingest-daily                                  결정수·선수 목록 + 표기(시트·채우기) + 최신 반즈케 재확인 / 決まり手・力士一覧＋表記＋最新番付の再確認
+ *   names                                         한국어·일본어 표기만 (시트 동기화 + 빈 칸 채우기) / 表記だけ（シート同期＋空欄の補完）
  *   export-site [--out web/data]                  화면용 자료(JSON) 내보내기 — DB 에 안 씀 / 画面用データ（JSON）の書き出し — DB に書かない
  *   ingest-auto                                   자동 갱신 한 바퀴 (10분마다) — 반즈케 발표·대회 중·대회 뒤 3일 / 自動更新の一巡（10分ごと）
  *   predict --source 202611 [--target 202701]     예상 반즈케 만들기 / 予想番付を作る
@@ -55,6 +57,8 @@ public class BatchCommands implements CommandLineRunner {
     private final PredictService predict;
     /** 자동 갱신 한 바퀴 / 自動更新の一巡 */
     private final AutoCycleService auto;
+    /** 한국어·일본어 표기 / 韓国語・日本語表記 */
+    private final NameService names;
 
     /**
      * 자동 갱신의 결과 표시 — server/cycle.sh 가 이 줄을 보고 공개할지 정한다 (로그 글자에 기대지 않는다).
@@ -96,6 +100,10 @@ public class BatchCommands implements CommandLineRunner {
                 ingest.basho(basho);
             }
             case "ingest-daily" -> daily();
+            case "names" -> {
+                names.syncSheets();
+                names.fill();
+            }
             case "ingest-auto" -> {
                 AutoCycleService.Result r = auto.run(LocalDateTime.now(Values.JST));
                 System.out.println(r.what());
@@ -123,6 +131,7 @@ public class BatchCommands implements CommandLineRunner {
                   ingest-live  [--basho 202611] [--days 13-14]   장중 갱신 / 場所中の更新
                   ingest-basho  --basho 202611                   대회 반즈케 / 場所の番付
                   ingest-daily                                   매일 갱신 / 毎日の更新
+                  names                                          표기만 (시트 + 채우기) / 表記だけ（シート＋補完）
                   export-site  [--out web/data]                  화면용 자료 내보내기 / 画面用データの書き出し
                   ingest-auto                                    자동 갱신 한 바퀴 / 自動更新の一巡
                   predict      --source 202611 [--target 202701] 예상 반즈케 만들기 / 予想番付を作る
@@ -132,10 +141,10 @@ public class BatchCommands implements CommandLineRunner {
     }
 
     /**
-     * 매일 갱신 — 결정수·선수 목록, 그리고 발표된 최신 반즈케를 다시 받는다.
-     * (한국어 이름 시트 동기화·이름 채우기는 아직 파이썬판이 한다 — 2단계 이후에 옮긴다)
-     * <br>毎日の更新 — 決まり手・力士一覧、そして発表済みの最新番付を取り直す。
-     * （韓国語名シートの同期・名前の補完はまだ Python 版が行う — 第2段階以降に移す）
+     * 매일 갱신 — 결정수·선수 목록 → 한국어 표기 시트 동기화 → 발표된 최신 반즈케 재확인 → 빈 표기 채우기.
+     * (파이썬판 ingest-daily 와 같은 일. 표기 채우기를 맨 뒤에 두어 반즈케에서 새로 들어온 이름도 채운다)
+     * <br>毎日の更新 — 決まり手・力士一覧 → 韓国語表記のシート同期 → 発表済みの最新番付の再確認 → 空の表記の補完。
+     * （Python 版 ingest-daily と同じ。補完を最後に置き、番付から新しく入った名前も埋める）
      */
     public void daily() {
         try {
@@ -145,7 +154,14 @@ public class BatchCommands implements CommandLineRunner {
             log.warn("결정수 목록을 받지 못했습니다 / 決まり手一覧を取得できませんでした: {}", e.toString());
         }
         ingest.rikishis();
+        try {
+            names.syncSheets();
+        } catch (RuntimeException e) {
+            // 시트가 잠깐 안 열려도 나머지는 돈다 / シートが一時的に開けなくても残りは動く
+            log.warn("시트 동기화를 건너뜁니다 / シート同期をスキップ: {}", e.toString());
+        }
         bashoService.findLatestReleased(Values.todayJst()).ifPresent(ingest::basho);
+        names.fill();
     }
 
     private record Target(String basho, List<Integer> days) {}
