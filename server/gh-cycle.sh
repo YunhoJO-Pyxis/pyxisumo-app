@@ -30,6 +30,8 @@ log() { echo "[$(date '+%F %T %Z')] $*"; }
 java_run() { java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -jar "$JAR" "$@"; }
 
 [ -f "$JAR" ] || { log "[!!] $JAR 가 없습니다 / ありません"; exit 1; }
+DATABASE_URL="$(printf '%s' "${DATABASE_URL:-}" | tr -d '[:space:]')"
+export DATABASE_URL
 [ -n "${DATABASE_URL:-}" ] || { log "[!!] DATABASE_URL (Secret) 이 없습니다 / 未設定"; exit 1; }
 
 changed=0
@@ -74,6 +76,9 @@ log "빌드 / ビルド"
 npm run build
 echo "$hash" > out/data-hash.txt
 
+# 붙여 넣을 때 따라 들어온 줄바꿈·공백을 지운다 (토큰에는 공백이 없다) / 貼り付け時の改行・空白を除く
+CLOUDFLARE_API_TOKEN="$(printf '%s' "${CLOUDFLARE_API_TOKEN:-}" | tr -d '[:space:]')"
+export CLOUDFLARE_API_TOKEN
 [ -n "${CLOUDFLARE_API_TOKEN:-}" ] || { log "[!!] CLOUDFLARE_API_TOKEN (Secret) 이 없습니다 / 未設定"; exit 1; }
 log "Cloudflare Pages 에 올리기 / アップロード (${CF_PAGES_PROJECT})"
 npx --yes wrangler@4 pages deploy out --project-name "$CF_PAGES_PROJECT" --branch main --commit-dirty=true
