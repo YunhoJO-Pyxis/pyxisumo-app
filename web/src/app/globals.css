@@ -1037,3 +1037,14 @@ html:lang(ja) * { word-break: normal !important; line-break: strict; }
 .ad-slot.ad-live { display: block; border: 0; min-height: 0; text-align: center; }
 .ad-slot .ad-label { display: block; margin-bottom: 4px; font-size: .68rem; color: var(--ink-3); letter-spacing: .08em; }
 .site-foot .foot-links a { color: inherit; }
+
+/* ── 첫 주소(/) 소개와 언어 고르기 / 最初のアドレスの紹介と言語の選択 ── */
+.root-intro { display: grid; gap: 14px; margin: 26px 0 30px;
+              grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.root-intro-col { background: var(--surface); border: 1px solid var(--rule); padding: 16px 18px; word-break: keep-all; }
+.root-intro-col h2 { font-size: 1rem; margin: 0 0 8px; }
+.root-intro-col p { margin: 0 0 10px; font-size: .9rem; color: var(--ink-2); }
+.root-intro-col ul { margin: 0 0 10px; padding-left: 1.1em; font-size: .88rem; line-height: 1.7; }
+.root-intro-col .note { font-size: .78rem; color: var(--ink-3); margin: 0; }
+.root-lang-h { font-size: 1rem; margin: 0 0 12px; }
+.card.is-suggest { border-color: var(--ink); box-shadow: var(--shadow); }
