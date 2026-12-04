@@ -1,0 +1,108 @@
+# 자동 갱신 — 서버 없이 GitHub 의 클라우드에서 돈다 (server/gh-cycle.sh).
+# 自動更新 — サーバーなしで GitHub のクラウドで動く。
+#
+#   10분마다        ingest-auto — 반즈케 발표 기다림 · 대회 중 · 대회 뒤 3일. 할 일이 없으면 1~2분 만에 끝난다
+#   매일 05:40      ingest-daily (일본·한국 시각) — 결정수 · 선수 · 최신 반즈케
+#   main 에 올릴 때  화면 코드(web · app · core)가 바뀌었으면 다시 빌드해 공개
+#   손으로          Actions 탭 → 자동 갱신 → Run workflow (tick · daily · publish)
+#
+# 공개 저장소라 실행 시간은 무료다. 노트북의 작업 스케줄러(L11)와 함께 켜 두지 않는다 — 둘이 같은 DB 에 쓴다.
+# 公開リポジトリなので実行時間は無料。ノート PC のタスクスケジューラー（L11）と同時に有効にしない — 同じ DB に書くため。
+name: 자동 갱신 (Auto update)
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # tick
+    - cron: "40 20 * * *"    # daily — 05:40 JST/KST
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - "app/**"
+      - "core/**"
+      - ".github/workflows/auto.yml"
+      - "server/gh-cycle.sh"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "tick = 자동 갱신 한 번 · daily = 매일 수집 · publish = 다시 공개"
+        type: choice
+        options: [tick, daily, publish]
+        default: publish
+      force:
+        description: "자료가 같아도 공개 / データが同じでも公開"
+        type: boolean
+        default: true
+
+# 한 번에 하나만 — 앞의 것이 돌고 있으면 기다린다 (기다리는 것은 하나만 남고 나머지는 취소)
+# 一度に一つだけ — 前のものが動いていれば待つ（待つのは一つだけ、残りは取り消し）
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  TZ: Asia/Tokyo
+  # 사이트에 그대로 보이는 공개 설정 / サイトにそのまま見える公開設定
+  PYXISUMO_DOMAIN: pyxisumo.win
+  PYXISUMO_CONTACT: contact@pyxisumo.win
+  PYXISUMO_ANALYTICS: cloudflare
+  PYXISUMO_ADSENSE_PUB: ca-pub-9192573375469611
+  PYXISUMO_ADS: ""            # 애드센스 승인 뒤 adsense 로 / AdSense 承認後に adsense へ
+  PYXISUMO_NAVER_VERIFY: f06d01770b31be4fee810945761c70786b48a292
+  CF_PAGES_PROJECT: pyxisumo
+  CLOUDFLARE_ACCOUNT_ID: a9c747ef1efeddfa46d66cb19bb5938e
+
+jobs:
+  run:
+    name: 갱신 / 更新
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 할 일 고르기 / やることを選ぶ
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "force=${{ inputs.force && 'force' || '' }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            echo "mode=publish" >> "$GITHUB_OUTPUT"; echo "force=force" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "40 20 * * *" ]; then
+            echo "mode=daily" >> "$GITHUB_OUTPUT"; echo "force=" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=tick" >> "$GITHUB_OUTPUT"; echo "force=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      # 실행 파일은 Java 코드가 바뀌었을 때만 다시 만든다 / 実行ファイルは Java のコードが変わったときだけ作り直す
+      - name: 실행 파일 캐시 / 実行ファイルのキャッシュ
+        id: jar
+        uses: actions/cache@v4
+        with:
+          path: app/build/libs/pyxisumo.jar
+          key: jar-${{ hashFiles('app/src/main/**', 'core/src/main/**', '**/*.gradle.kts', 'gradle/**') }}
+      - if: steps.jar.outputs.cache-hit != 'true'
+        uses: gradle/actions/setup-gradle@v4
+      - if: steps.jar.outputs.cache-hit != 'true'
+        name: 실행 파일 만들기 / 実行ファイルを作る
+        run: bash ./gradlew :app:bootJar --no-daemon
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: 한 바퀴 / 一巡 (${{ steps.mode.outputs.mode }})
+        run: bash server/gh-cycle.sh "${{ steps.mode.outputs.mode }}" "${{ steps.mode.outputs.force }}"
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

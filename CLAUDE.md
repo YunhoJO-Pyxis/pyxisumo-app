@@ -26,6 +26,8 @@
 | `server/*.sh` | 나중의 미니 PC(Ubuntu)용 |
 | `docs/01~07` | 설치, 전환 계획, 로컬 환경, Java 구조, 24시간 운영, 보안·광고, GitHub |
 
+**자동 갱신은 GitHub Actions** (`.github/workflows/auto.yml` → `server/gh-cycle.sh`, 2026-12-05~): 10분마다 ingest-auto, 매일 05:40 ingest-daily, main 에 코드를 올리면 다시 빌드·공개. DB 는 Supabase (Secret `DATABASE_URL`), 올리기는 Secret `CLOUDFLARE_API_TOKEN`. 저장소는 공개. 노트북 작업 스케줄러(L11)는 켜지 않는다 — 같은 DB 에 둘이 쓰게 된다.
+
 흐름: Sumo-API → Java → DB(PostgreSQL, Docker) → `web/data`(JSON) → Next.js 빌드 → `web/out` → **Cloudflare Pages (pyxisumo.win)**.
 방문자는 Cloudflare 만 봅니다. 노트북이 잠들어도 사이트는 마지막 공개판으로 보입니다.
 
