@@ -83,6 +83,9 @@ function main() {
     "",
     "Crawl-delay: 5",
     ...(site ? ["", `Sitemap: ${site}/sitemap.xml`] : []),
+    // 다음(Daum) 웹마스터도구 소유 확인 줄 (PYXISUMO_DAUM_ROBOTS) / Daum ウェブマスターツールの所有確認の行
+    ...(/^#DaumWebMasterTool:[A-Za-z0-9:_-]{8,200}$/.test(String(process.env.PYXISUMO_DAUM_ROBOTS || "").trim())
+      ? ["", String(process.env.PYXISUMO_DAUM_ROBOTS).trim()] : []),
     "",
   ].join("\n"));
 

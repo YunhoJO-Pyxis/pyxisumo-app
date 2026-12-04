@@ -4,7 +4,8 @@ cd /d "%~dp0"
 title PyxiSUMO - publish to Cloudflare Pages
 rem Publish: DB -> web\data -> build -> Cloudflare Pages (see docs\05 "before the mini PC")
 rem Reads from .env: PYXISUMO_DOMAIN, PYXISUMO_CONTACT, PYXISUMO_ADS, PYXISUMO_ADSENSE_PUB,
-rem   PYXISUMO_ADSENSE_SLOT_TOP, PYXISUMO_ADSENSE_SLOT_BOTTOM, PYXISUMO_ANALYTICS, CF_PAGES_PROJECT
+rem   PYXISUMO_ADSENSE_SLOT_TOP, PYXISUMO_ADSENSE_SLOT_BOTTOM, PYXISUMO_ANALYTICS, CF_PAGES_PROJECT,
+rem   PYXISUMO_NAVER_VERIFY, PYXISUMO_DAUM_ROBOTS (search-engine ownership checks)
 where npm >nul 2>nul
 if errorlevel 1 (
   echo.
@@ -44,6 +45,8 @@ set "PYXISUMO_ADSENSE_SLOT_TOP="
 set "PYXISUMO_ADSENSE_SLOT_BOTTOM="
 set "PYXISUMO_ANALYTICS="
 set "CF_PAGES_PROJECT=pyxisumo"
+set "PYXISUMO_NAVER_VERIFY="
+set "PYXISUMO_DAUM_ROBOTS="
 if exist ".env" (
   for /f "usebackq eol=# tokens=1,* delims==" %%a in (".env") do (
     if /i "%%a"=="PYXISUMO_DOMAIN" set "PYXISUMO_DOMAIN=%%b"
@@ -54,6 +57,8 @@ if exist ".env" (
     if /i "%%a"=="PYXISUMO_ADSENSE_SLOT_BOTTOM" set "PYXISUMO_ADSENSE_SLOT_BOTTOM=%%b"
     if /i "%%a"=="PYXISUMO_ANALYTICS" set "PYXISUMO_ANALYTICS=%%b"
     if /i "%%a"=="CF_PAGES_PROJECT" set "CF_PAGES_PROJECT=%%b"
+    if /i "%%a"=="PYXISUMO_NAVER_VERIFY" set "PYXISUMO_NAVER_VERIFY=%%b"
+    if /i "%%a"=="PYXISUMO_DAUM_ROBOTS" set "PYXISUMO_DAUM_ROBOTS=%%b"
   )
 )
 

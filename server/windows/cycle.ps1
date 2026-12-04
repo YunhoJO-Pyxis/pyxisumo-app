@@ -99,6 +99,7 @@ function Import-PublishEnv {
     $defaults = [ordered]@{
         PYXISUMO_DOMAIN = 'pyxisumo.win'; PYXISUMO_CONTACT = ''; PYXISUMO_ADS = ''; PYXISUMO_ADSENSE_PUB = '';
         PYXISUMO_ADSENSE_SLOT_TOP = ''; PYXISUMO_ADSENSE_SLOT_BOTTOM = ''; PYXISUMO_ANALYTICS = ''; CF_PAGES_PROJECT = 'pyxisumo'
+        PYXISUMO_NAVER_VERIFY = ''; PYXISUMO_DAUM_ROBOTS = ''
     }
     $envFile = Join-Path $Root '.env'
     if (Test-Path $envFile) {

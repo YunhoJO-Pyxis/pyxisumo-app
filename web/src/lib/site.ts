@@ -127,6 +127,15 @@ export function adsenseClient(): string {
 }
 
 /**
+ * 네이버 서치어드바이저 소유 확인 값 (PYXISUMO_NAVER_VERIFY) — <meta name="naver-site-verification" content="이 값">. 형식이 틀리면 ''.
+ * NAVER サーチアドバイザーの所有確認の値。形式が違えば ''。
+ */
+export function naverVerify(): string {
+  const v = String(process.env.PYXISUMO_NAVER_VERIFY || "").trim();
+  return /^[A-Za-z0-9_-]{10,100}$/.test(v) ? v : "";
+}
+
+/**
  * 방문 통계(Cloudflare Web Analytics, 쿠키 없음)를 쓰는가 — PYXISUMO_ANALYTICS=cloudflare.
  * 개인정보 처리방침의 외부 송신 목록과 '접속 기록과 분석' 문장이 이 값을 따른다. 보안 설정은 scripts/finalize.mjs.
  * 訪問統計（Cloudflare Web Analytics、Cookie なし）を使うか。プライバシーポリシーの外部送信の一覧と文がこの値に従う。
