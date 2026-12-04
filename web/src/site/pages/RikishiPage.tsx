@@ -385,7 +385,7 @@ export function searchIndex(lg: Lang) {
 }
 
 export function searchMeta(lg: Lang): Meta {
-  return { title: t("리키시 찾기", lg), description: t("시코나를 한국어·일본어·영어로 검색", lg) };
+  return { title: t("선수 검색", lg), description: t("시코나를 한국어·일본어·영어로 검색", lg) };
 }
 
 export function SearchPage({ lg }: { lg: Lang }) {
@@ -395,7 +395,7 @@ export function SearchPage({ lg }: { lg: Lang }) {
     <Page lg={lg} path="rikishi" current="rikishi" generated={genLine(lg)} scripts={[`${lg}/search.js`]}>
       <div className="page-head">
         <p className="eyebrow">{t("선수 검색", lg)}</p>
-        <h1>{t("리키시 찾기", lg)}</h1>
+        <h1>{t("선수 검색", lg)}</h1>
         <p className="sub">{t("반즈케에 오른 적이 있는 {n}명을 수록했습니다.", lg, { n: comma(index.length) })}</p>
       </div>
       <main>

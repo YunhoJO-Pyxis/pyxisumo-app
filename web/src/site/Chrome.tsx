@@ -131,7 +131,7 @@ export function Page({ lg, path, langs = LANGS, fallback = "", current, generate
       {/* 언어마다 다른 글꼴 — React 가 <head> 로 올려 준다 / 言語ごとのフォント — React が <head> へ移す */}
       <link rel="stylesheet" precedence="default"
         href={`https://fonts.googleapis.com/css2?${font}&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+JP:wght@700;900&display=swap`} />
-      <header className="site-head">
+      <header className="site-head" id="top">
         <div className="wrap">
           <a className="brand" href={href(lg, "")}><b>PyxiSUMO</b><span>{t("스모의 나침반", lg)}</span></a>
           <nav className="site-nav">
@@ -166,6 +166,11 @@ export function Page({ lg, path, langs = LANGS, fallback = "", current, generate
           {generated ? <p>{generated}</p> : null}
         </div>
       </footer>
+      {/* 맨 위로 — 스크립트가 없어도 #top 링크로 동작 / ページトップへ — スクリプトなしでも #top リンクとして動く */}
+      <a href="#top" className="to-top" id="to-top" aria-label={t("맨 위로", lg)} title={t("맨 위로", lg)}>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5l-7 7h4.5v7h5v-7H19z" fill="currentColor" /></svg>
+      </a>
+      <script src={asset("assets/page-ui.js")}></script>
     </>
   );
 }

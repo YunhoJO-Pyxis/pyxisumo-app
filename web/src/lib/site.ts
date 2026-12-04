@@ -100,10 +100,10 @@ export function liveLabel(lg: Lang): string {
   return t("{when} 바쇼", lg, { when: bashoLabel(currentBasho().id, lg) });
 }
 
-/** 탭 이름 '반즈케 예측 (2026년 11월 바쇼)' / タブ名 */
+/** 탭 이름 '예상 반즈케' / タブ名 */
 export function yosouLabel(lg: Lang): string {
-  const tg = yosouTarget();
-  return tg ? t("반즈케 예측 ({basho})", lg, { basho: t("{when} 바쇼", lg, { when: bashoLabel(tg, lg) }) }) : t("반즈케 예측", lg);
+  // 메뉴 이름은 페이지 제목과 같은 '예상 반즈케' — 대회 이름은 제목에 있다 / メニュー名はページ題名と同じ「予想番付」
+  return t("예상 반즈케", lg);
 }
 
 /**

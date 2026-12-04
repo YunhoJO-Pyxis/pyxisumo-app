@@ -9,6 +9,7 @@
 import type { Metadata } from "next";
 import { HTML_LANG, LANGS, LANG_LABEL, t } from "../lib/i18n";
 import { asset, href } from "../lib/paths";
+import { shareImage } from "../site/next";
 
 export const metadata: Metadata = {
   title: { absolute: "PyxiSUMO — 스모 반즈케·예상 반즈케 · 大相撲の番付と予想番付 · Sumo banzuke and predictions" },
@@ -16,6 +17,13 @@ export const metadata: Metadata = {
     "PyxiSUMO — 일본 대스모의 반즈케, 다음 대회 예상 반즈케, 선수 프로필과 성적을 9개 언어로. " +
     "大相撲の番付・次の場所の予想番付・力士のプロフィールと成績を9言語で。 " +
     "Sumo banzuke, next-tournament predictions and wrestler records in nine languages.",
+  // 링크를 붙였을 때 보이는 제목·설명·그림 / リンクを貼ったときに出る題名・説明・画像
+  openGraph: {
+    title: "PyxiSUMO", type: "website", siteName: "PyxiSUMO",
+    description: "스모 반즈케·예상 반즈케·선수 성적 · 大相撲の番付・予想番付・力士の成績 · Sumo banzuke, predictions and records",
+    ...shareImage(),
+  },
+  twitter: { card: "summary_large_image", title: "PyxiSUMO", ...shareImage() },
 };
 
 type Intro = { lg: "ko" | "ja" | "en"; head: string; lead: string; items: [string, string][]; note: string };

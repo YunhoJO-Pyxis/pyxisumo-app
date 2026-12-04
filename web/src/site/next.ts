@@ -3,7 +3,8 @@
  * Next.js との橋渡し — ページのメタ情報（Metadata）と言語値の検査。
  */
 import type { Metadata } from "next";
-import { isLang, type Lang } from "../lib/i18n";
+import { HTML_LANG, isLang, joinsTight, t, type Lang } from "../lib/i18n";
+import { siteDomain } from "../lib/site";
 import { defaultDescription, type Meta } from "./Chrome";
 
 export function asLang(v: string): Lang {
@@ -17,12 +18,34 @@ export function asLang(v: string): Lang {
  */
 export function toMetadata(m: Meta, lg: Lang): Metadata {
   const title = `${m.title} · PyxiSUMO`;
-  const description = m.description || defaultDescription(lg);
+  // 페이지마다의 짧은 설명 + 사이트 소개 한 문장 — 검색 결과 아래 글이 너무 짧지 않게
+  // ページごとの短い説明 + サイト紹介の一文 — 検索結果の説明文が短すぎないように
+  const base = (m.description || defaultDescription(lg)).trim();
+  const sep = /[.!?。！？]$/.test(base) ? " " : joinsTight(lg) ? "。" : ". ";
+  const description = `${base}${sep}${siteTagline(lg)}`;
   return {
     title: { absolute: title },
     description,
     referrer: "strict-origin-when-cross-origin",
-    openGraph: { title, description, type: "website" },
+    openGraph: {
+      title, description, type: "website", siteName: "PyxiSUMO", locale: HTML_LANG[lg].replace("-", "_"),
+      ...shareImage(),
+    },
+    twitter: { card: "summary_large_image", title, description, ...shareImage() },
     other: m.connect && m.connect.length ? { "pyx-csp-connect": m.connect.join(" ") } : {},
   };
+}
+
+/** 사이트 소개 한 문장 (9개 언어) / サイト紹介の一文（9言語） */
+export function siteTagline(lg: Lang): string {
+  return t("PyxiSUMO는 일본 대스모의 반즈케, 다음 대회 예상 반즈케, 선수 프로필과 성적을 9개 언어로 정리한 팬 사이트입니다.", lg);
+}
+
+/**
+ * 링크를 붙였을 때 보이는 그림 (카카오톡·X·Reddit 등). 주소는 절대 주소여야 해서 도메인이 있을 때만.
+ * リンクを貼ったときに出る画像。絶対 URL が必要なのでドメインがあるときだけ。
+ */
+export function shareImage(): { images?: { url: string; width: number; height: number; alt: string }[] } {
+  const d = siteDomain();
+  return d ? { images: [{ url: `https://${d}/og-image.png`, width: 1200, height: 630, alt: "PyxiSUMO" }] } : {};
 }

@@ -33,7 +33,7 @@ html[lang="ja"] { --f-body: 'IBM Plex Sans JP', -apple-system, 'Segoe UI', 'Yu G
 html[lang="en"], html[lang="fr"], html[lang="es"], html[lang="de"], html[lang="mn"], html[lang="uk"] {
   --f-body: 'IBM Plex Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
-html[lang="zh-Hant"] { --f-body: 'Noto Sans TC', -apple-system, 'Segoe UI', 'Microsoft JhengHei', 'PingFang TC', sans-serif; }
+html[lang="zh-Hans"] { --f-body: 'Noto Sans SC', -apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif; }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -197,7 +197,18 @@ img { max-width: 100%; }
   .site-head { position: static; }
   .site-head .wrap { gap: 10px 14px; }
   .head-tools { margin-left: 0; order: 1; }
-  .site-nav { order: 2; width: 100%; margin-left: 0; }
+  /* 메뉴 9개를 세 줄로 펼치면 본문이 화면 아래로 밀린다 → 한 줄로 두고 손가락으로 가로로 민다.
+     오른쪽 끝을 흐리게 해 '더 있다' 를 알린다 (지금 페이지 메뉴는 assets/page-ui.js 가 보이는 자리로 민다).
+     メニュー9個を3行に広げると本文が下へ押される → 一行にして横にスクロール。右端をぼかして続きがあると示す。 */
+  .site-nav {
+    order: 2; width: 100%; margin-left: 0;
+    flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+            mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    padding-right: 24px;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { flex: none; }
   /* 언어 목록은 왼쪽 끝 단추 아래로 펼친다 (오른쪽 기준이면 화면 밖으로 나간다) / 左端のボタンの下に開く */
   .lang-switch { left: 0; right: auto; }
 }
@@ -1051,3 +1062,30 @@ html:lang(ja) * { word-break: normal !important; line-break: strict; }
 .root-intro-col .note { font-size: .78rem; color: var(--ink-3); margin: 0; }
 .root-lang-h { font-size: 1rem; margin: 0 0 12px; }
 .card.is-suggest { border-color: var(--ink); box-shadow: var(--shadow); }
+
+/* ── 접는 안내 상자 / たためる案内の箱 ──
+   굵은 첫 문장만 보이고, 누르면 나머지가 펼쳐진다 — 예상 반즈케 표가 바로 보이게.
+   太字の一文だけ見せ、押すと残りが開く — 予想番付の表がすぐ見えるように。 */
+.note-fold > summary {
+  cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 8px;
+}
+.note-fold > summary::-webkit-details-marker { display: none; }
+.note-fold > summary::after {
+  content: "+"; margin-left: auto; font-family: var(--f-mono); color: var(--ink-3); font-weight: 500;
+}
+.note-fold[open] > summary::after { content: "−"; }
+.note-fold[open] > summary { margin-bottom: 8px; }
+.note-fold > p { margin: 0; }
+
+/* ── 맨 위로 단추 / ページトップへ ── */
+.to-top {
+  position: fixed; right: 18px; bottom: 18px; z-index: 20;
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--ink); color: var(--surface); text-decoration: none;
+  box-shadow: var(--shadow); border: 1px solid var(--rule-strong);
+  transition: opacity .2s, transform .2s;
+}
+.to-top:hover { transform: translateY(-2px); }
+:root.has-js .to-top:not(.show) { opacity: 0; pointer-events: none; transform: translateY(8px); }
+@media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }

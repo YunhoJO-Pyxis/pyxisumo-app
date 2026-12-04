@@ -21,6 +21,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <script src={asset("assets/theme.js")}></script>
+        {/* 사이트 아이콘 — 탭·즐겨찾기·검색 결과 / サイトアイコン — タブ・ブックマーク・検索結果 */}
+        <link rel="icon" href={asset("favicon.ico")} sizes="48x48" />
+        <link rel="icon" href={asset("icon.svg")} type="image/svg+xml" />
+        <link rel="apple-touch-icon" href={asset("apple-touch-icon.png")} />
         {client ? <meta name="google-adsense-account" content={client} /> : null}
         {naver ? <meta name="naver-site-verification" content={naver} /> : null}
         {client && adsMode() === "adsense"

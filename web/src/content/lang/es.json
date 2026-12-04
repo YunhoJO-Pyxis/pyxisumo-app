@@ -298,7 +298,7 @@
  "Pushing the opponent out with the hands, without taking the mawashi. The second most common kimarite.": "Sacar al rival empujándolo con las manos, sin agarrar el mawashi. El segundo kimarite más frecuente.",
  "Putting body weight on the opponent and bearing down on him from above until he falls.": "Cargar el peso del cuerpo sobre el rival y aplastarlo desde arriba hasta que cae.",
  "PyxiSUMO": "PyxiSUMO",
- "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Traditional), Mongolian and Ukrainian.": "PyxiSUMO es un sitio de aficionados gestionado por un particular. Presenta el banzuke (clasificación), los resultados y los combates del sumo profesional (大相撲) en nueve idiomas: coreano, japonés, inglés, francés, español, alemán, chino (tradicional), mongol y ucraniano.",
+ "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Simplified), Mongolian and Ukrainian.": "PyxiSUMO es un sitio de aficionados gestionado por un particular. Presenta el banzuke (clasificación), los resultados y los combates del sumo profesional (大相撲) en nueve idiomas: coreano, japonés, inglés, francés, español, alemán, chino (simplificado), mongol y ucraniano.",
  "PyxiSUMO is an unofficial fan site run by an individual and is not affiliated with the Japan Sumo Association (日本相撲協会).": "PyxiSUMO es un sitio de aficionados no oficial gestionado por un particular y no tiene relación con la Asociación Japonesa de Sumo (日本相撲協会).",
  "PyxiSUMO is an unofficial site run by an individual. It is not affiliated with the Japan Sumo Association (日本相撲協会) or any other organization. Please check the Association's official website for official information.": "PyxiSUMO es un sitio no oficial gestionado por un particular. No tiene relación con la Asociación Japonesa de Sumo (日本相撲協会) ni con ninguna otra organización. Para información oficial, consulta el sitio web oficial de la Asociación.",
  "PyxiSUMO joins sumo with Pyxis, the constellation of the mariner's compass.": "PyxiSUMO une el sumo con Pyxis, la constelación de la brújula del navegante.",
@@ -522,5 +522,7 @@
  "▲ means the actual rank is above the prediction (the prediction was too low), ▼ means it is below (the prediction was too high). If the two match, the row reads as a hit.": "▲ significa que el rango real está por encima de la predicción (la predicción se quedó corta), ▼ que está por debajo (la predicción fue demasiado alta). Si coinciden, la fila marca un acierto.",
  "○ Light": "○ Claro",
  "● Dark": "● Oscuro",
- "◐ Auto": "◐ Auto"
+ "◐ Auto": "◐ Auto",
+ "PyxiSUMO is a fan site with sumo banzuke, next-tournament predictions, and wrestler profiles and records in nine languages.": "PyxiSUMO es un sitio de aficionados con el banzuke de sumo, la previsión del próximo torneo y los perfiles y resultados de los luchadores en nueve idiomas.",
+ "Back to top": "Volver arriba"
 }

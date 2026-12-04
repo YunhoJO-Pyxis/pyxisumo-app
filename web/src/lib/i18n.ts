@@ -27,7 +27,7 @@ import uk from "../content/lang/uk.json";
 
 /** 기본 세 언어 — 파이썬판과 같은 화면 / 基本三言語 — Python 版と同じ画面 */
 export type CoreLang = "ko" | "ja" | "en";
-/** 더한 언어 — 프랑스어·스페인어·독일어·중국어(번체)·몽골어·우크라이나어 / 追加言語 */
+/** 더한 언어 — 프랑스어·스페인어·독일어·중국어(간체)·몽골어·우크라이나어 / 追加言語 */
 export type ExtraLang = "fr" | "es" | "de" | "zh" | "mn" | "uk";
 export type Lang = CoreLang | ExtraLang;
 
@@ -44,19 +44,19 @@ const DICT: Record<ExtraLang, Record<string, string>> = { fr, es, de, zh, mn, uk
 /** 언어 고르기에 보이는 이름 (그 언어 스스로의 이름) / 言語切り替えに見える名前（その言語自身の名前） */
 export const LANG_LABEL: Record<Lang, string> = {
   ...(data.LANG_LABEL as Record<CoreLang, string>),
-  fr: "Français", es: "Español", de: "Deutsch", zh: "繁體中文", mn: "Монгол", uk: "Українська",
+  fr: "Français", es: "Español", de: "Deutsch", zh: "简体中文", mn: "Монгол", uk: "Українська",
 };
 /** <html lang> · hreflang 값 / <html lang>・hreflang の値 */
 export const HTML_LANG: Record<Lang, string> = {
   ...(data.HTML_LANG as Record<CoreLang, string>),
-  fr: "fr", es: "es", de: "de", zh: "zh-Hant", mn: "mn", uk: "uk",
+  fr: "fr", es: "es", de: "de", zh: "zh-Hans", mn: "mn", uk: "uk",
 };
 const PLEX = "family=IBM+Plex+Sans:wght@300;400;500;600;700";
 /** 언어마다 불러올 글꼴 (Google Fonts) / 言語ごとに読み込むフォント */
 export const FONT_CSS: Record<Lang, string> = {
   ...(data.FONT_CSS as Record<CoreLang, string>),
   fr: PLEX, es: PLEX, de: PLEX, mn: PLEX, uk: PLEX,
-  zh: "family=Noto+Sans+TC:wght@300;400;500;700",
+  zh: "family=Noto+Sans+SC:wght@300;400;500;700",
 };
 export const RANK_NAMES = data.RANK_NAMES as Table;
 export const DIV_NAMES = data.DIV_NAMES as Table;

@@ -298,7 +298,7 @@
  "Pushing the opponent out with the hands, without taking the mawashi. The second most common kimarite.": "Маваши барихгүйгээр гараар түлхэж гаргах. Ёрикиригийн дараах хоёр дахь түгээмэл кимаритэ.",
  "Putting body weight on the opponent and bearing down on him from above until he falls.": "Биеийн жингээ өрсөлдөгч дээр тавьж, дээрээс нь дарж унагаах.",
  "PyxiSUMO": "PyxiSUMO",
- "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Traditional), Mongolian and Ukrainian.": "PyxiSUMO бол хувь хүний ажиллуулдаг фэн сайт. Мэргэжлийн сумо (大相撲)-гийн банзукэ (зэрэглэл), дүн, барилдааныг солонгос, япон, англи, франц, испани, герман, хятад (уламжлалт), монгол, украин гэсэн есөн хэлээр толилуулдаг.",
+ "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Simplified), Mongolian and Ukrainian.": "PyxiSUMO бол хувь хүний ажиллуулдаг фэн сайт. Мэргэжлийн сумо (大相撲)-гийн банзукэ (зэрэглэл), дүн, барилдааныг солонгос, япон, англи, франц, испани, герман, хятад (хялбаршуулсан), монгол, украин гэсэн есөн хэлээр толилуулдаг.",
  "PyxiSUMO is an unofficial fan site run by an individual and is not affiliated with the Japan Sumo Association (日本相撲協会).": "PyxiSUMO бол хувь хүний ажиллуулдаг албан бус фэн сайт бөгөөд Японы Сумо Холбоо (日本相撲協会)-той ямар ч холбоогүй.",
  "PyxiSUMO is an unofficial site run by an individual. It is not affiliated with the Japan Sumo Association (日本相撲協会) or any other organization. Please check the Association's official website for official information.": "PyxiSUMO бол хувь хүний ажиллуулдаг албан бус сайт. Японы Сумо Холбоо (日本相撲協会) болон өөр ямар ч байгууллагатай холбоогүй. Албан ёсны мэдээллийг Холбооны албан ёсны сайтаас шалгана уу.",
  "PyxiSUMO joins sumo with Pyxis, the constellation of the mariner's compass.": "PyxiSUMO гэдэг нэр нь сумо болон Луужингийн орд (Pyxis)-ыг нийлүүлж өгсөн нэр.",
@@ -522,5 +522,7 @@
  "▲ means the actual rank is above the prediction (the prediction was too low), ▼ means it is below (the prediction was too high). If the two match, the row reads as a hit.": "▲ бол бодит зэрэг таамгаас дээр (таамаг хэт доогуур байсан), ▼ бол доор (таамаг хэт өндөр байсан) гэсэн үг. Хоёр таарвал тухайн мөрөнд оносон гэж гарна.",
  "○ Light": "○ Цайвар",
  "● Dark": "● Бараан",
- "◐ Auto": "◐ Авто"
+ "◐ Auto": "◐ Авто",
+ "PyxiSUMO is a fan site with sumo banzuke, next-tournament predictions, and wrestler profiles and records in nine languages.": "PyxiSUMO бол сумогийн банзукэ, дараагийн тэмцээний таамаг, бөхчүүдийн танилцуулга, амжилтыг есөн хэлээр хүргэдэг фэн сайт юм.",
+ "Back to top": "Дээш буцах"
 }

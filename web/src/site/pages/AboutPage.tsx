@@ -28,7 +28,7 @@ const TEXT: Record<CoreLang, Text> = {
     eyebrow: "PyxiSUMO", title: "사이트 소개", sub: "이 사이트가 무엇이고, 무엇을 근거로 만들어지는지 적었습니다.",
     whatH: "무엇을 하는 사이트인가",
     what: [
-      "PyxiSUMO는 일본 대스모(大相撲)의 반즈케(番付)·성적·대전 결과를 한국어·일본어·영어·프랑스어·스페인어·독일어·중국어(번체)·몽골어·우크라이나어, 9개 언어로 정리해 보여 주는 개인 팬 사이트입니다.",
+      "PyxiSUMO는 일본 대스모(大相撲)의 반즈케(番付)·성적·대전 결과를 한국어·일본어·영어·프랑스어·스페인어·독일어·중국어(간체)·몽골어·우크라이나어, 9개 언어로 정리해 보여 주는 개인 팬 사이트입니다.",
       "대회 중의 우승 경쟁, 날짜별 대전, 선수별 성적 이력과 상대 전적, 출신지별 선수, 다음 대회 반즈케 예측을 한곳에서 볼 수 있게 했습니다.",
       "프랑스어·스페인어·독일어·중국어·몽골어·우크라이나어판에는 세키토리(쥬료 이상)를 지낸 선수의 페이지가 있고, 그 밖의 선수는 영어 페이지로 이어집니다. 선수 이름은 중국어판은 한자, 나머지는 로마자로 적습니다.",
     ],
@@ -58,7 +58,7 @@ const TEXT: Record<CoreLang, Text> = {
     eyebrow: "PyxiSUMO", title: "サイトについて", sub: "このサイトが何で、何を根拠に作られているかをまとめました。",
     whatH: "どんなサイトか",
     what: [
-      "PyxiSUMO は、大相撲の番付・成績・取組結果を、韓国語・日本語・英語・フランス語・スペイン語・ドイツ語・中国語（繁体字）・モンゴル語・ウクライナ語の9言語でまとめて見せる個人のファンサイトです。",
+      "PyxiSUMO は、大相撲の番付・成績・取組結果を、韓国語・日本語・英語・フランス語・スペイン語・ドイツ語・中国語（簡体字）・モンゴル語・ウクライナ語の9言語でまとめて見せる個人のファンサイトです。",
       "場所中の優勝争い、日別の取組、力士ごとの成績の履歴と対戦成績、出身地別の力士、次の場所の番付予想を一か所で見られるようにしました。",
       "フランス語・スペイン語・ドイツ語・中国語・モンゴル語・ウクライナ語版には関取（十両以上）経験者の力士ページがあり、それ以外の力士は英語ページにつながります。力士名は中国語版では漢字、その他ではローマ字で表記します。",
     ],
@@ -88,7 +88,7 @@ const TEXT: Record<CoreLang, Text> = {
     eyebrow: "PyxiSUMO", title: "About", sub: "What this site is and what it is built from.",
     whatH: "What this site does",
     what: [
-      "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Traditional), Mongolian and Ukrainian.",
+      "PyxiSUMO is a fan site run by an individual. It presents the banzuke (rankings), results and bouts of professional sumo (大相撲) in nine languages: Korean, Japanese, English, French, Spanish, German, Chinese (Simplified), Mongolian and Ukrainian.",
       "It brings together the title race during a tournament, bouts by day, each wrestler's record and head-to-head history, wrestlers by birthplace, and a forecast of the next banzuke.",
       "The French, Spanish, German, Chinese, Mongolian and Ukrainian editions have pages for every wrestler who has reached sekitori rank (juryo or higher); other wrestlers link to their English page. Wrestler names are written in kanji in the Chinese edition and in romaji elsewhere.",
     ],

@@ -74,5 +74,13 @@
   "{place} 출신": {
     "ja": "{place}出身",
     "en": "From {place}"
+  },
+  "PyxiSUMO는 일본 대스모의 반즈케, 다음 대회 예상 반즈케, 선수 프로필과 성적을 9개 언어로 정리한 팬 사이트입니다.": {
+    "ja": "PyxiSUMOは大相撲の番付・次の場所の予想番付・力士のプロフィールと成績を9言語でまとめたファンサイトです。",
+    "en": "PyxiSUMO is a fan site with sumo banzuke, next-tournament predictions, and wrestler profiles and records in nine languages."
+  },
+  "맨 위로": {
+    "ja": "ページの先頭へ",
+    "en": "Back to top"
   }
 }

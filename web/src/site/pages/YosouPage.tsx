@@ -18,7 +18,7 @@ import { DIV_ANCHOR, DivisionJump, RecordHtml, RikishiLink } from "../parts";
 
 export function meta(lg: Lang): Meta {
   const run = Api.findLatest();
-  if (!run) return { title: t("반즈케 예측", lg) };
+  if (!run) return { title: t("예상 반즈케", lg) };
   // '2027年初場所' — '初場所 予想番付' 로 검색된다 / 「初場所 予想番付」で検索される
   const full = bashoTitle(null, null, run.targetBashoId, lg);
   return {
@@ -98,7 +98,7 @@ export default function YosouPage({ lg }: { lg: Lang }) {
     return (
       <Page lg={lg} path="yosou" current="yosou" generated={genLine(lg)}>
         <div className="page-head">
-          <p className="eyebrow">{t("반즈케 예측", lg)}</p>
+          <p className="eyebrow">{t("예상 반즈케", lg)}</p>
           <h1>{t("아직 예측이 없습니다", lg)}</h1>
           <p className="sub">{t("대회가 끝난 다음 날 예측을 만들 수 있습니다.", lg)}</p>
         </div>
@@ -341,9 +341,9 @@ export default function YosouPage({ lg }: { lg: Lang }) {
     compare = <div className="note"><p>{t("실제 반즈케는 발표되었지만 예측한 선수와 맞춰볼 수 있는 항목이 없습니다.", lg)}</p></div>;
   } else {
     compare = (
-      <div className="note"><p><strong>{t("실제 반즈케 발표 전입니다.", lg)}</strong>{" "}
-        {t("{basho} 반즈케가 발표되면 이 자리에 실제 지위와 예측과의 차이가 함께 표시됩니다. 반즈케는 보통 대회 개막 약 2주 전 월요일에 발표됩니다.", lg, { basho: bashoLabel(target, lg) })}
-      </p></div>
+      <details className="note note-fold"><summary><strong>{t("실제 반즈케 발표 전입니다.", lg)}</strong></summary>
+        <p>{t("{basho} 반즈케가 발표되면 이 자리에 실제 지위와 예측과의 차이가 함께 표시됩니다. 반즈케는 보통 대회 개막 약 2주 전 월요일에 발표됩니다.", lg, { basho: bashoLabel(target, lg) })}</p>
+      </details>
     );
   }
 
@@ -377,9 +377,9 @@ export default function YosouPage({ lg }: { lg: Lang }) {
   }
 
   const lowerNote = rows.some((r) => ["Sandanme", "Jonidan", "Jonokuchi"].includes(String(r.division))) ? (
-    <div className="note"><p><strong>{t("신입은 예측하지 않습니다.", lg)}</strong>{" "}
-      {t("마에즈모를 거쳐 처음 이름을 올리는 신입과 반즈케 밖에서 돌아오는 선수는 직전 대회 성적이 없어 자리를 계산할 수 없습니다. 실제 반즈케에서는 이들이 조노쿠치 아래쪽에 붙으므로, 조노쿠치의 매수와 인원은 실제와 몇 매 어긋날 수 있습니다.", lg)}
-    </p></div>
+    <details className="note note-fold"><summary><strong>{t("신입은 예측하지 않습니다.", lg)}</strong></summary>
+      <p>{t("마에즈모를 거쳐 처음 이름을 올리는 신입과 반즈케 밖에서 돌아오는 선수는 직전 대회 성적이 없어 자리를 계산할 수 없습니다. 실제 반즈케에서는 이들이 조노쿠치 아래쪽에 붙으므로, 조노쿠치의 매수와 인원은 실제와 몇 매 어긋날 수 있습니다.", lg)}</p>
+    </details>
   ) : null;
 
   // 헤야별 보기 / 部屋別表示
@@ -456,18 +456,18 @@ export default function YosouPage({ lg }: { lg: Lang }) {
   return (
     <Page lg={lg} path="yosou" current="yosou" generated={genLine(lg)} scripts={["filter.js", "yosou.js"]}>
       <div className="page-head">
-        <p className="eyebrow">{t("반즈케 예측", lg)} · {model ?? ""}</p>
+        <p className="eyebrow">{t("예상 반즈케", lg)} · {model ?? ""}</p>
         <h1>{t("{basho} 예상 반즈케", lg, { basho: bashoLabel(target, lg) })}</h1>
         <p className="sub">{t("{basho} 성적을 근거로 계산했습니다.", lg, { basho: bashoLabel(source, lg) })}{" "}
           {learned}{" "}
           {t("{when} 생성 · 공식 발표가 아닙니다.", lg, { when: String(created ?? "") })}</p>
       </div>
       <main>
-        <div className="note">
-          <p><strong>{t("반즈케에는 정확한 규칙이 거의 없습니다.", lg)}</strong>{" "}
-            {t("성문 규정은 오제키 강등·복귀(편성요령 8조), 각 단 정원, 산야쿠 최소 정원 정도이고 매수 변동은 대부분 관례입니다. 그래서 이 예측은 정답이 아니라", lg)}{" "}
+        <details className="note note-fold">
+          <summary><strong>{t("반즈케에는 정확한 규칙이 거의 없습니다.", lg)}</strong></summary>
+          <p>{t("성문 규정은 오제키 강등·복귀(편성요령 8조), 각 단 정원, 산야쿠 최소 정원 정도이고 매수 변동은 대부분 관례입니다. 그래서 이 예측은 정답이 아니라", lg)}{" "}
             <strong>{t("재현 가능한 계산과 정직한 적중률", lg)}</strong>{t("을 목표로 합니다.", lg)}</p>
-        </div>
+        </details>
         {compare}
         {divTable}
         {lowerNote}

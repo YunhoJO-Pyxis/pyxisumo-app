@@ -33,7 +33,7 @@ function walk(dir, acc = []) {
  * 언어 폴더 → <html lang>·hreflang 값과 og:locale (src/lib/i18n.ts 의 LANGS·HTML_LANG 과 맞출 것)
  * 言語フォルダ → <html lang>・hreflang の値と og:locale（src/lib/i18n.ts の LANGS・HTML_LANG と合わせること）
  */
-export const LANG_TAG = { ko: "ko", ja: "ja", en: "en", fr: "fr", es: "es", de: "de", zh: "zh-Hant", mn: "mn", uk: "uk" };
+export const LANG_TAG = { ko: "ko", ja: "ja", en: "en", fr: "fr", es: "es", de: "de", zh: "zh-Hans", mn: "mn", uk: "uk" };
 const LOCALE = { ko: "ko_KR", ja: "ja_JP", en: "en_US", fr: "fr_FR", es: "es_ES", de: "de_DE", zh: "zh_TW", mn: "mn_MN", uk: "uk_UA" };
 const LANG_DIRS = Object.keys(LANG_TAG);
 
