@@ -75,9 +75,11 @@ function person(id: string): RikishiProfileDto {
 export function meta(lg: Lang, id: string): Meta {
   const p = person(id);
   const disp = pick(lg, p.name, p.nameJa, p.nameEn);
+  // 제목에는 시코나만 (본명은 빼고) — '大の里　泰輝' → '大の里' / タイトルは四股名だけ（本名は除く）
   // 한국어 페이지는 한자 이름도 — 한자로 찾는 사람이 많다 / 韓国語ページは漢字名も
-  const ja = String(p.nameJa ?? "");
-  const shown = lg === "ko" && ja && ja !== disp ? `${disp} (${ja})` : disp;
+  const sk = shikonaOnly(disp) || disp;
+  const ja = shikonaOnly(p.nameJa);
+  const shown = lg === "ko" && ja && ja !== sk ? `${sk} (${ja})` : sk;
   return {
     title: t("{name} 프로필·성적", lg, { name: shown }),
     description: t("{name} 프로필 · 성적 이력 · 상대 전적", lg, { name: `${disp} (${p.nameJa ?? ""})` }),

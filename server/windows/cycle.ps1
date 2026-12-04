@@ -69,7 +69,7 @@ function Try-Lock([string]$name) {
 }
 
 # 명령 하나를 돌리고 출력은 기록에 / コマンドを一つ実行し、出力は記録へ
-function Invoke-Step([string]$title, [string]$cmdline, [string]$dir = $Root) {
+function Invoke-Step([string]$title, [string]$cmdline, [string]$dir = $Root, [switch]$NoLog) {
     Log "▶ $title"
     $tmp = Join-Path $State "step-$PID.out"
     Push-Location $dir
@@ -84,7 +84,8 @@ function Invoke-Step([string]$title, [string]$cmdline, [string]$dir = $Root) {
         $text = [System.IO.File]::ReadAllText($tmp, [System.Text.Encoding]::UTF8)
         Remove-Item $tmp -Force -ErrorAction SilentlyContinue
     }
-    if ($text) { Write-LogText $text.TrimEnd() }
+    # -NoLog: 계정 정보가 찍히는 출력은 기록에 남기지 않는다 / アカウント情報が出る出力は記録しない
+    if ($text -and -not $NoLog) { Write-LogText $text.TrimEnd() }
     if ($rc -ne 0) { Log "[!!] 실패 / 失敗 (exit $rc): $title" }
     return [pscustomobject]@{ Code = $rc; Text = $text }
 }
@@ -227,7 +228,7 @@ function Run-Publish([switch]$Always) {
                 return
             }
             $web = Join-Path $Root 'web'
-            $who = Invoke-Step 'Cloudflare 로그인 확인 / ログイン確認' 'npx --yes wrangler@4 whoami' $web
+            $who = Invoke-Step 'Cloudflare 로그인 확인 / ログイン確認' 'npx --yes wrangler@4 whoami' $web -NoLog
             if ($who.Text -notmatch 'You are logged in') {
                 Log '[!!] Cloudflare 에 로그인되어 있지 않습니다 — L10_ 을 한 번 직접 실행해 로그인하세요 / 未ログイン — L10_ を一度手動で実行'
                 Set-Status 'publish' '실패: Cloudflare 로그인 필요 (L10_) / 失敗: ログインが必要'
