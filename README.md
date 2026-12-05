@@ -1,5 +1,8 @@
 # PyxiSUMO — Java 판 (Java 21 · Spring Boot · Gradle)
 
+> **저작권 / 著作権 / Copyright** — 오픈 소스가 아닙니다. 무단 복제·배포·사이트 운영 금지 ([LICENSE](LICENSE)). / オープンソースではありません。無断転載・複製禁止。/ Not open source — all rights reserved, no reuse without permission.
+
+
 파이썬으로 된 PyxiSUMO 를 Java/Spring(백엔드)과 TypeScript/React(화면)로 옮기는 프로젝트입니다.
 Python で書かれた PyxiSUMO を Java/Spring（バックエンド）と TypeScript/React（画面）に移すプロジェクトです。
 
