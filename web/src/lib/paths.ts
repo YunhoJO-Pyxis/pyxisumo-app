@@ -26,5 +26,11 @@ export function href(lg: Lang, path: string, hash = ""): string {
 
 /** 자산(스크립트·자료 파일) 주소 — 언어와 상관없음 / 資産（スクリプト・データ）のアドレス — 言語に依存しない */
 export function asset(path: string): string {
-  return `${BASE}/${path.replace(/^\/+/, "")}`;
+  const p = `${BASE}/${path.replace(/^\/+/, "")}`;
+  // 스크립트는 판 번호를 붙인다 — 브라우저가 옛 파일을 몇 시간 붙잡고 있지 않게 (Cloudflare 기본 4시간)
+  // スクリプトには版番号を付ける — ブラウザが古いファイルを数時間保持しないように
+  return /\.js$/.test(p) && ASSET_VERSION ? `${p}?v=${ASSET_VERSION}` : p;
 }
+
+/** 빌드마다 바뀌는 판 번호 (GitHub 커밋 → 없으면 빌드 시각) / ビルドごとの版番号 */
+const ASSET_VERSION = (process.env.GITHUB_SHA || "").slice(0, 8) || String(Date.now().toString(36));
