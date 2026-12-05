@@ -28,6 +28,8 @@
 
 **자동 갱신은 GitHub Actions** (`.github/workflows/auto.yml` → `server/gh-cycle.sh`, 2026-12-05~): 10분마다 ingest-auto, 매일 05:40 ingest-daily, main 에 코드를 올리면 다시 빌드·공개. DB 는 Supabase (Secret `DATABASE_URL`), 올리기는 Secret `CLOUDFLARE_API_TOKEN`. 저장소는 공개. GitHub 자체 예약은 자주 빠져서 **Cloudflare Worker `pyxisumo-cron`** (기록: `server/pyxisumo-cron.js`, 비밀값 GH_TOKEN)이 10분마다·매일 05:40 에 workflow_dispatch 로 부른다. 노트북 작업 스케줄러(L11)는 켜지 않는다 — 같은 DB 에 둘이 쓰게 된다.
 
+**DB 는 실행마다 복사본으로** (2026-12-05~): Supabase 무료 한도는 egress(읽어 가는 양) 월 5GB 인데, 화면 자료 한 번에 수십 MB 를 읽어서 대회 중 10분마다 하면 하루 만에 넘는다. 그래서 GitHub 캐시(`build/dbcache/db.dump`)의 DB 를 실행 안의 PostgreSQL 18 에 넣어 읽고 쓰고, Supabase 에는 **daily 때 하루 한 번 통째로 백업**한다 (쓰기는 한도 밖). 백업은 basho·banzuke_entry·torikumi·rikishi 수가 Supabase 보다 줄었으면 하지 않는다. 노트북에서 Supabase 를 고쳤으면(L14) Actions → Run workflow 에서 **reload** 를 켜고 한 번 돌린다 — 안 그러면 다음 daily 가 덮어쓴다. 사용량: Supabase → Organization → Usage.
+
 흐름: Sumo-API → Java → DB(PostgreSQL, Docker) → `web/data`(JSON) → Next.js 빌드 → `web/out` → **Cloudflare Pages (pyxisumo.win)**.
 방문자는 Cloudflare 만 봅니다. 노트북이 잠들어도 사이트는 마지막 공개판으로 보입니다.
 
