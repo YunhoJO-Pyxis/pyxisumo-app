@@ -1089,3 +1089,9 @@ html:lang(ja) * { word-break: normal !important; line-break: strict; }
 .to-top:hover { transform: translateY(-2px); }
 :root.has-js .to-top:not(.show) { opacity: 0; pointer-events: none; transform: translateY(8px); }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+
+/* 첫 화면 '다음 대회' 칸 / 最初の画面の「次の場所」 */
+.next-basho { border-left-color: var(--gold, #c8a46a); }
+.next-basho .race-links { margin: 8px 0 0; }
+.next-days { display: inline-block; margin-left: 4px; padding: 0 7px; border-radius: 999px; font-size: .78rem; font-weight: 700;
+  background: var(--indigo-soft); color: var(--ink); }

@@ -13,6 +13,7 @@ import { bashoList, genLine } from "../../lib/site";
 import { i } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
 import { RikishiLink } from "../parts";
+import { yushoCounts } from "./RecordsPage";
 
 type L9 = Record<Lang, string>;
 const tx = (o: L9, lg: Lang, v: Record<string, string | number> = {}) =>
@@ -30,6 +31,9 @@ const W = {
   colYears: { ko: "활동", ja: "在位", en: "Career", fr: "Carrière", es: "Carrera", de: "Karriere", zh: "生涯", mn: "Карьер", uk: "Кар'єра" },
   none: { ko: "없음", ja: "なし", en: "None", fr: "Aucun", es: "Ninguno", de: "Keine", zh: "无", mn: "Байхгүй", uk: "Немає" },
   note: { ko: "선수의 헤야는 마지막으로 소속된 곳 기준입니다. 역대 세키토리는 2000년 이후 반즈케에 오른 선수 중 쥬료 이상을 지낸 사람입니다.", ja: "力士の部屋は最後に所属した部屋です。歴代関取は2000年以降に番付に載った力士のうち、十両以上を経験した人です。", en: "A rikishi is listed under his last stable. Past sekitori are those on the banzuke since 2000 who reached juryo or higher.", fr: "Un lutteur est classé dans sa dernière écurie. Les anciens sekitori sont ceux inscrits au banzuke depuis 2000 ayant atteint juryo ou plus.", es: "Cada luchador figura en su último establo. Los antiguos sekitori son los que aparecen en el banzuke desde 2000 y llegaron a juryo o más.", de: "Ringer stehen unter ihrer letzten Beya. Frühere Sekitori sind alle seit 2000 im Banzuke, die Juryo oder höher erreichten.", zh: "力士按最后所属的部屋列出。历代关取为2000年以后登上番付、达到十两以上的力士。", mn: "Бөхийг хамгийн сүүлд харьяалагдсан бэяагаар нь харуулна. Өмнөх секитори нь 2000 оноос хойш банзукэд орсон, жүрёо ба түүнээс дээш хүрсэн бөхчүүд.", uk: "Борця вказано за його останньою школою. Колишні секіторі — ті, хто з 2000 року був у банзуке й досяг дзюрьо або вище." },
+  colYusho: { ko: "우승", ja: "優勝", en: "Titles", fr: "Titres", es: "Títulos", de: "Titel", zh: "优胜", mn: "Түрүү", uk: "Перемоги" },
+  times: { ko: "{n}회", ja: "{n}回", en: "{n}", fr: "{n}", es: "{n}", de: "{n}", zh: "{n}次", mn: "{n}", uk: "{n}" },
+  sum: { ko: "소속 선수의 마쿠우치 우승 합계 {n}회", ja: "所属力士の幕内優勝 合計{n}回", en: "{n} makuuchi titles in total by its rikishi", fr: "{n} titres en makuuchi au total pour ses lutteurs", es: "{n} títulos de makuuchi en total de sus luchadores", de: "Insgesamt {n} Makuuchi-Titel seiner Ringer", zh: "所属力士幕内优胜合计{n}次", mn: "Бөхчүүдийн макүүчийн нийт {n} түрүү", uk: "Загалом {n} перемог у макуучі її борців" },
   back: { ko: "헤야 목록", ja: "部屋一覧", en: "All stables", fr: "Toutes les écuries", es: "Todos los establos", de: "Alle Beya", zh: "部屋一览", mn: "Бүх бэяа", uk: "Усі школи" },
 } satisfies Record<string, L9>;
 
@@ -80,6 +84,9 @@ export default function HeyaOnePage({ lg, slug }: { lg: Lang; slug: string }) {
   const h = heya(slug);
   const m = meta(lg, slug);
   const { latest, now, past } = lists(slug);
+  const yc = yushoCounts();
+  const ys = (p: RikishiProfileDto) => yc.get(String(p.id)) ?? 0;
+  const total = [...now.map((x) => x.p), ...past].reduce((a, p) => a + ys(p), 0);
   const mon = h ? ichimonFor(h.nameEn) : null;
   const [monKo, monJa] = ichimonLabel(mon);
   const links: ReactNode[] = [];
@@ -99,18 +106,20 @@ export default function HeyaOnePage({ lg, slug }: { lg: Lang; slug: string }) {
           {mon ? <> · {t("{mon} 일문", lg, { mon: t(monKo, lg) })}{nameSub(lg, monJa, t(monKo, lg)) ? ` ${monJa}一門` : ""}</> : null}</p>
         <h1>{m.title}</h1>
         <p className="sub">{m.description}</p>
+        {total ? <p className="sub"><strong>{tx(W.sum, lg, { n: total })}</strong></p> : null}
         {links.length ? <div className="links">{links}</div> : null}
       </div>
       <main>
         <h2>{tx(W.now, lg, { basho: bashoLabel(latest, lg) })}</h2>
         {now.length ? (
           <div className="table-scroll"><table className="wide">
-            <thead><tr><th>{tx(W.colRank, lg)}</th><th>{tx(W.colWho, lg)}</th><th>{tx(W.colRec, lg)}</th></tr></thead>
+            <thead><tr><th>{tx(W.colRank, lg)}</th><th>{tx(W.colWho, lg)}</th><th>{tx(W.colRec, lg)}</th><th>{tx(W.colYusho, lg)}</th></tr></thead>
             <tbody>{now.map(({ p, h: x }) => (
               <tr key={String(p.id)}>
                 <td>{rankShort(x.rankKind, x.rankNum, x.division, lg)}</td>
                 <td>{who(p)}</td>
                 <td className="num">{recTxt(x.wins, x.losses, x.absences, lg)}</td>
+                <td className="num">{ys(p) ? tx(W.times, lg, { n: ys(p) }) : "–"}</td>
               </tr>
             ))}</tbody>
           </table></div>
@@ -118,11 +127,12 @@ export default function HeyaOnePage({ lg, slug }: { lg: Lang; slug: string }) {
         <h2>{tx(W.past, lg)}</h2>
         {past.length ? (
           <div className="table-scroll"><table className="wide">
-            <thead><tr><th>{tx(W.colWho, lg)}</th><th>{tx(W.colBest, lg)}</th><th>{tx(W.colYears, lg)}</th></tr></thead>
+            <thead><tr><th>{tx(W.colWho, lg)}</th><th>{tx(W.colBest, lg)}</th><th>{tx(W.colYusho, lg)}</th><th>{tx(W.colYears, lg)}</th></tr></thead>
             <tbody>{past.map((p) => (
               <tr key={String(p.id)}>
                 <td>{who(p)}</td>
                 <td>{rankShort(p.bestKind, p.bestNum, p.bestDivision, lg)}</td>
+                <td className="num">{ys(p) ? tx(W.times, lg, { n: ys(p) }) : "–"}</td>
                 <td>{bashoLabel(p.debutBasho, lg)} – {bashoLabel(p.lastBasho, lg)}</td>
               </tr>
             ))}</tbody>

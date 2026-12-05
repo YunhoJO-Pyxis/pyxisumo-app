@@ -10,6 +10,7 @@ import { href } from "../../lib/paths";
 import { currentBasho, genLine, liveLabel } from "../../lib/site";
 import { comma, i } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
+import { NextBasho } from "../NextBasho";
 import { BanzukeTable, DivisionJump, NameNote, RaceSection, StatusPill } from "../parts";
 
 export function meta(lg: Lang): Meta {
@@ -66,6 +67,7 @@ export default function IndexPage({ lg }: { lg: Lang }) {
       </div>
       <main>
         {now}
+        <NextBasho lg={lg} />
         <div className="note ok">
           <p>
             {t("이 표는", lg)} <strong>{t("발표된 반즈케 그대로", lg)}</strong>{t("입니다 — 지위·선수·헤야만 있습니다.", lg)}{" "}

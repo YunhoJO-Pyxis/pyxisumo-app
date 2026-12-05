@@ -101,6 +101,12 @@ function data() {
   cache = { prof, histAll, wins };
   return cache;
 }
+/** 선수별 마쿠우치 우승 횟수 (1909년~ 모은 것 전부) — 헤야 페이지도 쓴다 / 力士別の幕内優勝回数 */
+export function yushoCounts(): Map<string, number> {
+  const m = new Map<string, number>();
+  for (const w of data().wins) m.set(w.rikishiId, (m.get(w.rikishiId) ?? 0) + 1);
+  return m;
+}
 const firstWin = () => { const y = data().wins; return y.length ? y[y.length - 1].bashoId : ""; };
 const firstRank = () => {
   let m = data().histAll.reduce((m, h) => (String(h.bashoId) < m ? String(h.bashoId) : m), "999999");
@@ -134,7 +140,7 @@ function Who({ lg, id }: { lg: Lang; id: unknown }): ReactNode {
 }
 
 /** 날짜 '1월 10일 (일)' — 그 언어의 달력 표기로 / その言語の暦表記で */
-function dateTxt(iso: string, lg: Lang): string {
+export function dateTxt(iso: string, lg: Lang): string {
   const d = new Date(`${iso}T00:00:00Z`);
   return new Intl.DateTimeFormat(HTML_LANG[lg], { month: "short", day: "numeric", weekday: "short", timeZone: "UTC" }).format(d);
 }
