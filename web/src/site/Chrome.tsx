@@ -11,13 +11,22 @@ import { asset, href } from "../lib/paths";
 import { adsMode, adsenseClient, adsenseSlot, liveLabel, yosouLabel } from "../lib/site";
 
 /** 탭 목록 — [열쇠, 이름, 경로] / タブ一覧 — [キー, 名前, パス] */
+/** 새 메뉴 두 개의 글자 (9개 언어) / 新メニュー二つの文言（9言語） */
+const NAV_X: Record<"schedule" | "records", Record<Lang, string>> = {
+  schedule: { ko: "대회 일정", ja: "本場所日程", en: "Schedule", fr: "Calendrier", es: "Calendario", de: "Turnierkalender", zh: "赛程", mn: "Тэмцээний хуваарь", uk: "Розклад турнірів" },
+  records: { ko: "역대 기록", ja: "歴代記録", en: "Records", fr: "Records", es: "Récords", de: "Rekorde", zh: "历代纪录", mn: "Түүхэн амжилт", uk: "Рекорди" },
+};
+
+/** 메뉴 — 많이 찾는 순서 / メニュー — よく見られる順 */
 function navItems(lg: Lang): [string, string, string][] {
   return [
     ["", t("현재 반즈케", lg), ""],
-    ["basho", liveLabel(lg), "basho"],
-    ["today", t("오늘의 대전", lg), "today"],
     ["yosou", yosouLabel(lg), "yosou"],
+    ["today", t("오늘의 대전", lg), "today"],
+    ["basho", liveLabel(lg), "basho"],
     ["rikishi", t("선수 검색", lg), "rikishi"],
+    ["schedule", NAV_X.schedule[lg], "schedule"],
+    ["records", NAV_X.records[lg], "records"],
     ["h2h", t("역대 상대전적 검색", lg), "h2h"],
     ["heya", t("헤야", lg), "heya"],
     ["banzuke", t("지난 대회", lg), "banzuke"],
