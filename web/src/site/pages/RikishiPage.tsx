@@ -82,7 +82,10 @@ export function meta(lg: Lang, id: string): Meta {
   const shown = lg === "ko" && ja && ja !== sk ? `${sk} (${ja})` : sk;
   return {
     title: t("{name} 프로필·성적", lg, { name: shown }),
-    description: t("{name} 프로필 · 성적 이력 · 상대 전적", lg, { name: `${disp} (${p.nameJa ?? ""})` }),
+    // 한자 이름이 없으면 빈 괄호 '()' 를 붙이지 않는다 / 漢字名がなければ空の括弧を付けない
+    description: t("{name} 프로필 · 성적 이력 · 상대 전적", lg, {
+      name: p.nameJa && String(p.nameJa) !== String(disp) ? `${disp} (${p.nameJa})` : String(disp),
+    }),
   };
 }
 
