@@ -18,6 +18,8 @@ import HeyaPage, * as heya from "./pages/HeyaPage";
 import IndexPage, * as index from "./pages/IndexPage";
 import OriginPage, * as origin from "./pages/OriginPage";
 import * as records from "./pages/RecordsPage";
+import RacePage, * as race from "./pages/RacePage";
+import HeyaOnePage, * as heyaOne from "./pages/HeyaOnePage";
 import PrivacyPage, * as privacy from "./pages/PrivacyPage";
 import RikishiPage, * as rikishi from "./pages/RikishiPage";
 import TodayPage, * as today from "./pages/TodayPage";
@@ -44,12 +46,14 @@ export const ROUTES: Route[] = [
   { name: "rikishi", path: (id) => `rikishi/${id}`, params: (lg) => rikishi.params(lg), meta: (lg, id) => rikishi.meta(lg, id), render: (lg, id) => <RikishiPage lg={lg} id={id} /> },
   { name: "origin-list", path: () => "origin", params: one, meta: (lg) => origin.listMeta(lg), render: (lg) => <origin.OriginListPage lg={lg} /> },
   { name: "origin", path: (s) => `origin/${s}`, params: () => origin.params(), meta: (lg, s) => origin.meta(lg, s), render: (lg, s) => <OriginPage lg={lg} slug={s} /> },
+  { name: "race", path: () => "race", params: one, meta: (lg) => race.meta(lg), render: (lg) => <RacePage lg={lg} /> },
   { name: "schedule", path: () => "schedule", params: one, meta: (lg) => records.scheduleMeta(lg), render: (lg) => <records.SchedulePage lg={lg} /> },
   { name: "records", path: () => "records", params: one, meta: (lg) => records.recordsMeta(lg), render: (lg) => <records.RecordsPage lg={lg} /> },
   { name: "records-yusho", path: () => "records/yusho", params: one, meta: (lg) => records.yushoMeta(lg), render: (lg) => <records.YushoPage lg={lg} /> },
   { name: "records-yokozuna", path: () => "records/yokozuna", params: one, meta: (lg) => records.yokozunaMeta(lg), render: (lg) => <records.YokozunaPage lg={lg} /> },
   { name: "h2h", path: () => "h2h", params: one, meta: (lg) => h2h.meta(lg), render: (lg) => <H2hPage lg={lg} /> },
   { name: "heya", path: () => "heya", params: one, meta: (lg) => heya.meta(lg), render: (lg) => <HeyaPage lg={lg} /> },
+  { name: "heya-one", path: (s) => `heya/${s}`, params: () => heyaOne.params(), meta: (lg, s) => heyaOne.meta(lg, s), render: (lg, s) => <HeyaOnePage lg={lg} slug={s} /> },
   { name: "banzuke-list", path: () => "banzuke", params: one, meta: (lg) => banzukeList.meta(lg), render: (lg) => <BanzukeListPage lg={lg} /> },
   { name: "banzuke", path: (b) => `banzuke/${b}`, params: banzuke.params, meta: (lg, b) => banzuke.meta(lg, b), render: (lg, b) => <BanzukePage lg={lg} bid={b} /> },
   { name: "guide", path: () => "guide", params: one, meta: (lg) => guide.meta(lg), render: (lg) => <GuidePage lg={lg} /> },

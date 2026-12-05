@@ -11,6 +11,7 @@ import { href } from "../../lib/paths";
 import { currentBasho, genLine, genTime } from "../../lib/site";
 import { Page, type Meta } from "../Chrome";
 import { BanzukeTable, DivisionJump, RaceSection, StatusPill } from "../parts";
+import { NAV_RACE } from "./RacePage";
 
 export function meta(lg: Lang): Meta {
   const { id: bid, name, nameJa } = currentBasho();
@@ -83,6 +84,7 @@ export default function BashoPage({ lg }: { lg: Lang }) {
       <main>
         {liveBox}
         <RaceSection lg={lg} bid={b} rows={rows} doneDay={rday} finished={String(status) === "finished"} />
+        {rday ? <p className="bz-note"><a href={href(lg, "race")}>{NAV_RACE[lg]} →</a></p> : null}
         {note}
         <DivisionJump lg={lg} rows={rows} />
         <BanzukeTable lg={lg} rows={rows} boutLines={lines} hoshi={hoshiForBasho(b, rows)} />

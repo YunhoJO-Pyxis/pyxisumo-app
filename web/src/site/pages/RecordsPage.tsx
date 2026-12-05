@@ -142,7 +142,7 @@ function dateTxt(iso: string, lg: Lang): string {
 // ── 대회 일정 / 本場所日程 ─────────────────────────────────────────────
 export function scheduleMeta(lg: Lang): Meta {
   const y1 = YEARS[0], y2 = YEARS[YEARS.length - 1];
-  return { title: tx(lg, W.schTitle, { y1, y2 }), description: tx(lg, W.schDesc, { y1, y2 }) };
+  return { title: tx(lg, W.schTitle, { y1, y2 }), description: tx(lg, W.schDesc, { y1, y2 }), image: "og/schedule.png" };
 }
 
 export function SchedulePage({ lg }: { lg: Lang }) {
@@ -181,7 +181,7 @@ export function SchedulePage({ lg }: { lg: Lang }) {
 
 // ── 역대 기록 (길잡이) / 歴代記録（案内） ───────────────────────────────
 export function recordsMeta(lg: Lang): Meta {
-  return { title: tx(lg, W.recTitle), description: tx(lg, W.recDesc) };
+  return { title: tx(lg, W.recTitle), description: tx(lg, W.recDesc), image: "og/yusho.png" };
 }
 
 export function RecordsPage({ lg }: { lg: Lang }) {
@@ -231,7 +231,7 @@ function topTitles(): [string, number, string][] {
 // ── 마쿠우치 우승자 / 幕内優勝力士 ────────────────────────────────────
 export function yushoMeta(lg: Lang): Meta {
   const from = yushoFrom();
-  return { title: tx(lg, W.yuTitle, { from }), description: tx(lg, W.yuDesc, { from }) };
+  return { title: tx(lg, W.yuTitle, { from }), description: tx(lg, W.yuDesc, { from }), image: "og/yusho.png" };
 }
 
 export function YushoPage({ lg }: { lg: Lang }) {
@@ -274,7 +274,7 @@ export function YushoPage({ lg }: { lg: Lang }) {
 // ── 요코즈나·오제키 / 横綱・大関 ─────────────────────────────────────
 export function yokozunaMeta(lg: Lang): Meta {
   const from = rankFrom();
-  return { title: tx(lg, W.ykTitle, { from }), description: tx(lg, W.ykDesc, { from }) };
+  return { title: tx(lg, W.ykTitle, { from }), description: tx(lg, W.ykDesc, { from }), image: "og/yokozuna.png" };
 }
 
 type Holder = { id: string; first: string; last: string; count: number; titles: number };

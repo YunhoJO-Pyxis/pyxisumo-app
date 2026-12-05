@@ -11,6 +11,7 @@ import { href } from "../../lib/paths";
 import { genLine, hasPageIn, rikishiHref } from "../../lib/site";
 import { comma, f, i, tf } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
+import { params as heyaParams } from "./HeyaOnePage";
 import { originText, parseShusshin } from "../../lib/origin";
 import { hasOriginPage } from "./OriginPage";
 import { RikishiLink } from "../parts";
@@ -327,7 +328,11 @@ export default function RikishiPage({ lg, id }: { lg: Lang; id: string }) {
   });
 
   const meta: ReactNode[] = [];
-  if (heya) meta.push(t("{heya} 소속", lg, { heya: namePair(lg, heya, heyaJa, heyaEn) }));
+  if (heya) {
+    const label = t("{heya} 소속", lg, { heya: namePair(lg, heya, heyaJa, heyaEn) });
+    // 헤야 페이지가 있으면 잇는다 / 部屋ページがあればリンク
+    meta.push(p.heyaSlug && heyaParams().includes(String(p.heyaSlug)) ? <a href={href(lg, `heya/${p.heyaSlug}`)}>{label}</a> : label);
+  }
   if (shusshin) {
     // 출신지 — 나라·도도부현을 그 언어로, 출신지별 페이지로 링크 / 出身地 — 国・都道府県をその言語で、出身地別ページへリンク
     const o = parseShusshin(shusshin);
@@ -343,7 +348,7 @@ export default function RikishiPage({ lg, id }: { lg: Lang; id: string }) {
       <div className="page-head">
         <p className="eyebrow"><a href={href(lg, "rikishi")}>{t("선수 검색", lg)}</a></p>
         <h1>{disp}{sub ? <>{" "}<span className="bz-ja" style={{ fontSize: "1.1rem" }}>{sub}</span></> : null}
-          {retired ? <span className="tag-retired">{t("은퇴", lg)}</span> : null}</h1>
+          {retired ? <>{" "}<span className="tag-retired">{t("은퇴", lg)}</span></> : null}</h1>
         <p className="sub">{meta.map((m, n) => <span key={n}>{n ? " · " : ""}{m}</span>)}</p>
       </div>
       <main>

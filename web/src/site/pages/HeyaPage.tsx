@@ -13,7 +13,7 @@ import { i } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
 
 export function meta(lg: Lang): Meta {
-  return { title: t("스모 헤야", lg), description: t("헤야별 소속 세키토리와 공식 YouTube·SNS 링크", lg) };
+  return { title: t("스모 헤야", lg), description: t("헤야별 소속 세키토리와 공식 YouTube·SNS 링크", lg), image: "og/heya.png" };
 }
 
 export default function HeyaPage({ lg }: { lg: Lang }) {
@@ -61,7 +61,7 @@ export default function HeyaPage({ lg }: { lg: Lang }) {
     const sub = nameLang(lg) === "en" ? "" : String(nameEn ?? "");
     return (
       <div className="card" data-ichimon={mon ?? "unknown"} key={String(slug)}>
-        <div className="t">{title}</div>
+        <div className="t"><a href={href(lg, `heya/${slug}`)}>{title}</a></div>
         {sub ? <div className="ja">{sub}</div> : null}
         {monTxt}
         <div className="m">{t("세키토리 {n}명", lg, { n: i(nSekitori) })}{mnames ? ` · ${mnames}` : ""}</div>

@@ -29,9 +29,9 @@ export function toMetadata(m: Meta, lg: Lang): Metadata {
     referrer: "strict-origin-when-cross-origin",
     openGraph: {
       title, description, type: "website", siteName: "PyxiSUMO", locale: HTML_LANG[lg].replace("-", "_"),
-      ...shareImage(),
+      ...shareImage(m.image),
     },
-    twitter: { card: "summary_large_image", title, description, ...shareImage() },
+    twitter: { card: "summary_large_image", title, description, ...shareImage(m.image) },
     other: m.connect && m.connect.length ? { "pyx-csp-connect": m.connect.join(" ") } : {},
   };
 }
@@ -45,7 +45,7 @@ export function siteTagline(lg: Lang): string {
  * 링크를 붙였을 때 보이는 그림 (카카오톡·X·Reddit 등). 주소는 절대 주소여야 해서 도메인이 있을 때만.
  * リンクを貼ったときに出る画像。絶対 URL が必要なのでドメインがあるときだけ。
  */
-export function shareImage(): { images?: { url: string; width: number; height: number; alt: string }[] } {
+export function shareImage(image = "og-image.png"): { images?: { url: string; width: number; height: number; alt: string }[] } {
   const d = siteDomain();
-  return d ? { images: [{ url: `https://${d}/og-image.png`, width: 1200, height: 630, alt: "PyxiSUMO" }] } : {};
+  return d ? { images: [{ url: `https://${d}/${image.replace(/^\/+/, "")}`, width: 1200, height: 630, alt: "PyxiSUMO" }] } : {};
 }

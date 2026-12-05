@@ -135,7 +135,8 @@ export function bashoTitle(name: unknown, nameJa: unknown, bashoId: unknown, lg:
   const bname = bashoName(name, nameJa, bashoId, lg);
   if (s.length !== 6 || !/^\d+$/.test(s) || !traditionalName(s, lg)) return bname;
   const y = s.slice(0, 4);
-  if (lg === "ko") return `${bashoLabel(s, lg)} ${bname}`;
+  // 특별한 이름(3월 바쇼 등)은 이미 달이 들어 있어 해만 붙인다 / 特別な名前は月を含むので年だけ付ける
+  if (lg === "ko") return BASHO_SPECIAL[s] ? `${y}년 ${bname}` : `${bashoLabel(s, lg)} ${bname}`;
   if (joinsTight(lg)) return `${y}年${bname}`;
   return `${bname} ${y}`;
 }
@@ -153,10 +154,22 @@ export function defaultVenue(bashoId: unknown): string {
   return "";
 }
 
+/** 개최지 한국어 / 開催地の韓国語 */
+const VENUE_KO: Record<string, string> = {
+  "両国国技館": "료고쿠 국기관",
+  "エディオンアリーナ大阪": "에디온 아레나 오사카",
+  "大阪府立体育会館": "오사카 부립 체육회관",
+  "ドルフィンズアリーナ": "돌핀스 아레나",
+  "愛知県体育館": "아이치현 체육관",
+  "IGアリーナ": "IG 아레나",
+  "福岡国際センター": "후쿠오카 국제센터",
+};
+
 /** 개최지 — 영어 화면에서는 로마자 / 開催地 — 英語画面ではローマ字 */
 export function venueText(venue: unknown, lg: Lang): string {
   const v = String(venue ?? "").trim();
   if (!v) return "";
+  if (lg === "ko") return VENUE_KO[v] ?? v;
   return nameLang(lg) === "en" ? VENUE_EN[v] ?? v : v;   // 한자를 못 읽는 언어는 로마자 / 漢字を読めない言語はローマ字
 }
 

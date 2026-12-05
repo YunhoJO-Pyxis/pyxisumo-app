@@ -16,14 +16,44 @@ import { comma, f, fixed, i, pct, pyRound } from "../../lib/util";
 import { Page, type Meta } from "../Chrome";
 import { DIV_ANCHOR, DivisionJump, RecordHtml, RikishiLink } from "../parts";
 
+type L9 = Record<Lang, string>;
+const fill9 = (o: L9, lg: Lang, v: Record<string, string | number>) =>
+  (o[lg] ?? o.en).replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m));
+/** 발표 뒤 — 검색·공유에 보이는 제목을 '답 맞추기' 로 / 発表後 — 検索・共有で見えるタイトルを「答え合わせ」に */
+const RES_TITLE: L9 = {
+  ko: "{basho} 예상 반즈케 결과 — 실제와 비교", ja: "{basho} 予想番付の答え合わせ", en: "{basho} banzuke prediction vs. actual",
+  fr: "Prévision du banzuke {basho} : résultat", es: "Predicción del banzuke {basho}: resultado", de: "Banzuke-Prognose {basho}: Ergebnis",
+  zh: "{basho} 预测番付对答案", mn: "{basho} банзукэ таамаглал ба бодит дүн", uk: "Прогноз банзуке {basho}: результат",
+};
+const RES_DESC: L9 = {
+  ko: "세키토리 {n}명 중 {exact} 정확히 적중, {w1} 한 매 이내. 예상 지위와 실제 반즈케를 선수별로 비교합니다.",
+  ja: "関取{n}人のうち{exact}がぴたり的中、{w1}が1枚以内。予想の地位と実際の番付を力士ごとに比べます。",
+  en: "{exact} of {n} sekitori predicted exactly, {w1} within one rank. Predicted and actual banzuke compared rikishi by rikishi.",
+  fr: "{exact} des {n} sekitori prévus exactement, {w1} à un rang près. Prévision et banzuke réel comparés lutteur par lutteur.",
+  es: "{exact} de {n} sekitori acertados exactamente, {w1} a un rango. Predicción y banzuke real comparados luchador por luchador.",
+  de: "{exact} von {n} Sekitori exakt getroffen, {w1} innerhalb eines Rangs. Prognose und tatsächliches Banzuke je Ringer verglichen.",
+  zh: "关取{n}人中{exact}完全命中，{w1}在1枚以内。逐个力士对比预测地位与实际番付。",
+  mn: "{n} секитори-оос {exact} яг таарсан, {w1} нэг зэрэг дотор. Таамаглал ба бодит банзукэг бөх бүрээр харьцуулна.",
+  uk: "{exact} з {n} секіторі вгадано точно, {w1} — у межах одного рангу. Прогноз і справжнє банзуке по кожному борцю.",
+};
+
 export function meta(lg: Lang): Meta {
   const run = Api.findLatest();
   if (!run) return { title: t("예상 반즈케", lg) };
   // '2027年初場所' — '初場所 予想番付' 로 검색된다 / 「初場所 予想番付」で検索される
   const full = bashoTitle(null, null, run.targetBashoId, lg);
+  // 실제 반즈케가 나와 채점이 끝났으면 (이 예측의 판으로) / 実際の番付が出て採点済みなら
+  const ev = Api.findAccuracyHistory().filter((a) => a.targetBashoId === run.targetBashoId)
+    .sort((a, b) => Number(b.modelVersion === run.modelVersion) - Number(a.modelVersion === run.modelVersion)
+      || String(b.evaluatedOn ?? "").localeCompare(String(a.evaluatedOn ?? "")))[0];
+  if (ev && ev.gradedCount) {
+    const v = { basho: full, n: i(ev.gradedCount), exact: pct(f(ev.exactRate), 1), w1: pct(f(ev.within1Rate), 1) };
+    return { title: fill9(RES_TITLE, lg, v), description: fill9(RES_DESC, lg, v), image: "og/yosou.png" };
+  }
   return {
     title: t("{basho} 예상 반즈케", lg, { basho: full }),
     description: t("{basho} 반즈케 예측과 과거 적중률", lg, { basho: full }),
+    image: "og/yosou.png",
   };
 }
 

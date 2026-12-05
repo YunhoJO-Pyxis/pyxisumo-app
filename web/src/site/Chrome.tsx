@@ -185,7 +185,7 @@ export function Page({ lg, path, langs = LANGS, fallback = "", current, generate
 }
 
 /** 페이지 머리 정보 — title 은 'X · PyxiSUMO' 로 붙는다 / ページのメタ情報 */
-export type Meta = { title: string; description?: string; connect?: string[] };
+export type Meta = { title: string; description?: string; connect?: string[]; /** 공유 그림 (public 안의 경로, 예: og/yosou.png) / 共有画像 */ image?: string };
 
 export function defaultDescription(lg: Lang): string {
   return t("{site} — 일본 스모 반즈케와 예측", lg, { site: "PyxiSUMO" });
