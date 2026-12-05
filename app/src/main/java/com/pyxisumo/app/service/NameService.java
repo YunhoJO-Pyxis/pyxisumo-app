@@ -87,6 +87,10 @@ public class NameService {
 
     @Transactional
     public Stats fill() {
+        // Sumo-API 에 한자가 없는 선수(주로 은퇴)의 시코나 한자 — 빈 칸에만 / 漢字がない力士の四股名 — 空欄だけ
+        int kanji = repo.fillLatestJa(loadKanji());
+        if (kanji > 0) log.info("시코나 한자 채우기 / 四股名の漢字補完 {}건 (names/shikona-ja.tsv)", kanji);
+
         // 한자 이름 뒤 읽는 법 괄호 떼기 — '旭富士(あさひふじ)' → 旭富士 + あさひふじ
         // 漢字名の後ろの読みの括弧を外す
         int reading = repo.countReading();
@@ -165,5 +169,22 @@ public class NameService {
 
     private static boolean truthy(String s) {
         return s != null && !s.isEmpty();
+    }
+
+    /** names/shikona-ja.tsv → (name_ja, sumo_api_id) / 読み込み */
+    static List<Object[]> loadKanji() {
+        List<Object[]> out = new ArrayList<>();
+        try (var in = NameService.class.getResourceAsStream("/names/shikona-ja.tsv")) {
+            if (in == null) return out;
+            for (String line : new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8).split("\\R")) {
+                if (line.isBlank() || line.startsWith("#")) continue;
+                String[] f = line.split("\t", 2);
+                if (f.length < 2 || f[1].isBlank()) continue;
+                out.add(new Object[] {f[1].strip(), Integer.parseInt(f[0].strip())});
+            }
+        } catch (java.io.IOException | NumberFormatException e) {
+            log.warn("names/shikona-ja.tsv 를 읽지 못했습니다 / 読めません: {}", e.toString());
+        }
+        return out;
     }
 }

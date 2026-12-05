@@ -100,6 +100,21 @@ public class NameRepository {
             swap(idVal)));
     }
 
+    /**
+     * 선수의 가장 최근 시코나에 한자가 비어 있으면 채운다 — (name_ja, sumo_api_id) 묶음.
+     * <br>力士の最新の四股名に漢字が空なら埋める — (name_ja, sumo_api_id) の組。
+     */
+    public int fillLatestJa(List<Object[]> jaApiId) {
+        if (jaApiId.isEmpty()) return 0;
+        return sum(jdbc.batchUpdate("""
+            UPDATE shikona s SET name_ja = ?
+            FROM rikishi r
+            WHERE r.sumo_api_id = ? AND s.rikishi_id = r.id
+              AND (s.name_ja IS NULL OR s.name_ja = '')
+              AND s.from_basho = (SELECT max(x.from_basho) FROM shikona x WHERE x.rikishi_id = r.id)
+            """, jaApiId));
+    }
+
     /** 이미 있는 시코나 한국어를 고쳐 쓴다 (기계가 넣은 값일 때만 부른다) / 既存の韓国語を書き直す */
     public int repairShikonaKo(List<Object[]> idVal) {
         return sum(jdbc.batchUpdate("UPDATE shikona SET name_ko = ? WHERE id = ?", swap(idVal)));
