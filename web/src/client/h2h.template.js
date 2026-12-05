@@ -22,6 +22,9 @@
 
    이름은 외부 자료다. innerHTML 로 넣지 않고 textContent 로 만든다. */
 (function () {
+  // 링크 주소는 이 사이트 안의 경로만 쓴다 (javascript: 같은 주소가 섞여 들어와도 막는다)
+  // リンクはサイト内のパスだけ使う（javascript: などが紛れ込んでも防ぐ）
+  function safeHref(u) { return typeof u === 'string' && /^\/(?!\/)/.test(u) ? u : ''; }
   'use strict';
   var dataEl = document.getElementById('h2h-data');
   var form = document.getElementById('h2h-form');
@@ -222,7 +225,7 @@
        누르면 그 선수 페이지로 간다 (선수 검색 카드와 같이). */
     function side(p, n, cls) {
       var a = el('a', 'card h2h-card ' + cls);
-      a.href = p.u || (D.rk + encodeURIComponent(p.i) + '/');   /* 그 언어에 페이지가 없으면 영어 페이지 / なければ英語ページ */
+      a.href = safeHref(p.u) || (D.rk + encodeURIComponent(p.i) + '/');   /* 그 언어에 페이지가 없으면 영어 페이지 / なければ英語ページ */
       a.appendChild(el('div', 't', p.d));
       if (p.s) { a.appendChild(el('div', 'ja', p.s)); }
       a.appendChild(el('div', 'm', p.r + (p.h ? ' \u00b7 ' + p.h : '')));

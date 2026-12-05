@@ -180,7 +180,17 @@ export function sitemapXml(urls) {
  * Cloudflare Pages 가 읽는 머리글 파일 (_headers). 다른 곳에 올리면 그냥 무시된다.
  * Cloudflare Pages が読むヘッダーファイル（_headers）。他の場所では無視される。
  */
-export function headersFile() {
+/**
+ * 머리글로 보내는 CSP — 페이지 안의 meta CSP 와 함께 둘 다 지켜진다 (더 좁은 쪽이 이긴다).
+ * 그래서 여기에는 모든 페이지를 합친 범위를 둔다: 광고가 없으면 엄격한 설정 + 오늘의 대전이 부르는 Sumo-API.
+ * ヘッダーで送る CSP — ページ内の meta CSP と両方守られる（狭い方が勝つ）。全ページを合わせた範囲を置く。
+ */
+export function headerCsp(ads = false) {
+  const base = ads ? csp([], true) : csp(["https://sumo-api.com"], false);
+  return `${base}; frame-ancestors 'none'; object-src 'none'`;
+}
+
+export function headersFile(ads = false) {
   return [
     "# 보안 머리글 — 모든 페이지 / セキュリティヘッダー — 全ページ",
     "/*",
@@ -194,7 +204,10 @@ export function headersFile() {
     "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()",
     // 다른 사이트가 이 페이지를 틀(iframe) 안에 넣지 못하게 (클릭 가로채기 막기) / 他サイトの iframe に入れさせない
     "  X-Frame-Options: DENY",
-    "  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; object-src 'none'",
+    `  Content-Security-Policy: ${headerCsp(ads)}`,
+    // 다른 사이트가 이 사이트의 파일을 몰래 끌어다 쓰지 못하게 / 他サイトがこのサイトのファイルを読み込めないように
+    "  Cross-Origin-Resource-Policy: same-origin",
+    "  X-Permitted-Cross-Domain-Policies: none",
     // 광고를 누르면 새 창이 열리므로 popups 는 허락 / 広告クリックで新しいウィンドウが開くので popups は許可
     "  Cross-Origin-Opener-Policy: same-origin-allow-popups",
     "",
@@ -207,6 +220,23 @@ export function headersFile() {
     "  X-Robots-Tag: noindex",
     "",
   ].join("\n");
+}
+
+/**
+ * 내 PC 미리보기(serve out, L6)도 같은 보안 머리글을 보내게 — serve 가 읽는 serve.json.
+ * 개발 환경에서 보안 검사(ZAP 등)를 해도 운영과 같은 결과가 나오도록.
+ * PC のプレビュー（serve out）も同じセキュリティヘッダーを送るように — serve が読む serve.json。
+ */
+export function serveJson(ads = false) {
+  const lines = headersFile(ads).split("\n");
+  const start = lines.indexOf("/*");
+  const headers = [];
+  for (const l of lines.slice(start + 1)) {
+    if (!l.startsWith("  ")) break;
+    const i = l.indexOf(":");
+    headers.push({ key: l.slice(2, i).trim(), value: l.slice(i + 1).trim() });
+  }
+  return JSON.stringify({ headers: [{ source: "**/*", headers }] }, null, 2) + "\n";
 }
 
 /** 빈 폴더를 지운다 (안쪽부터) / 空のフォルダを消す（内側から） */
@@ -237,10 +267,12 @@ function main() {
   const site = siteUrl();
   const urls = [];
   let pages = 0, removed = 0, bad = 0, gone = 0;
+  let anyAds = false;   // 광고가 붙은 페이지가 있으면 머리글 CSP 도 광고용으로 / 広告付きページがあればヘッダー CSP も広告用に
   for (const f of files) {
     const rel = path.relative(OUT, f);
     if (f.endsWith(".html")) {
       const r = finalizeHtml(fs.readFileSync(f, "utf-8"), rel);
+      if (/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/.test(r.html)) anyAds = true;
       if (site) {
         const s = seoHead(r.html, rel, site, (lg, inner) => fs.existsSync(path.join(OUT, lg, inner, "index.html")));
         r.html = s.html;
@@ -254,7 +286,7 @@ function main() {
       pages++;
       removed += r.removed;
       if (r.left) { bad++; console.error(`  [!!] 실행 스크립트가 남음 / 実行スクリプトが残存: ${rel}`); }
-    } else if (f.endsWith(".txt") && !/^(robots|ads)\.txt$/.test(path.basename(f))) {
+    } else if (f.endsWith(".txt") && !/^(robots|ads|security)\.txt$/.test(path.basename(f))) {
       fs.rmSync(f);   // React 화면 자료(RSC) — 이제 쓰지 않는다 / React の画面データ（RSC）— もう使わない
       gone++;
     }
@@ -274,7 +306,8 @@ function main() {
     }
   }
   const emptied = removeEmptyDirs(OUT);
-  fs.writeFileSync(path.join(OUT, "_headers"), headersFile(), "utf-8");
+  fs.writeFileSync(path.join(OUT, "_headers"), headersFile(anyAds), "utf-8");
+  fs.writeFileSync(path.join(OUT, "serve.json"), serveJson(anyAds), "utf-8");
   if (site) fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemapXml(urls), "utf-8");
   const total = walk(OUT).length;
   if (site) console.log(`  finalize: 검색엔진용 주소 ${urls.length}개 (${site}) · sitemap.xml / 検索エンジン用アドレス ${urls.length} 件`);

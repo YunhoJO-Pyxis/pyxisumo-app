@@ -1,0 +1,4 @@
+Contact: mailto:contact@pyxisumo.win
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: ko, ja, en
+Canonical: https://pyxisumo.win/.well-known/security.txt

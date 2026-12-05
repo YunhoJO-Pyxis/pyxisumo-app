@@ -3,6 +3,9 @@
   var out = document.getElementById('results');
   if (!box || !out) return;
   var rows = [];
+  // 링크 주소는 이 사이트 안의 경로만 쓴다 (javascript: 같은 주소가 섞여 들어와도 막는다)
+  // リンクはサイト内のパスだけ使う（javascript: などが紛れ込んでも防ぐ）
+  function safeHref(u) { return typeof u === 'string' && /^\/(?!\/)/.test(u) ? u : ''; }
 
   // 자료는 페이지 안에 들어 있다. fetch 를 쓰면 파일을 직접 열었을 때
   // 브라우저가 막아 검색이 통째로 죽는다.
@@ -56,7 +59,7 @@
     hits.slice(0, 120).forEach(function (r) {
       var a = document.createElement('a');
       a.className = r.x ? 'card is-retired' : 'card';
-      a.href = r.u || (encodeURIComponent(r.i) + '/');
+      a.href = safeHref(r.u) || (encodeURIComponent(r.i) + '/');
       var title = div('t', r.n || '');
       if (r.x) {
         // 은퇴 선수를 현역과 같은 모양으로 보여주면 지금 뛰는 줄 알게 된다.
