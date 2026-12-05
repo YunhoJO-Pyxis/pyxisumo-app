@@ -1,0 +1,4857 @@
+{
+"source": "1909-06 ~ 1959-09: Wikipedia 'List of sumo top division champions' / 1959-11 ~ 2015-11 및 지위: Sumo-API (https://www.sumo-api.com/)",
+"yusho": [
+{
+"b": "190906",
+"r": "w-takamiyama-i",
+"rank": "Maegashira 7 East",
+"w": 7,
+"l": 0,
+"a": 0
+},
+{
+"b": "191001",
+"r": "w-hitachiyama",
+"rank": "Yokozuna East",
+"w": 7,
+"l": 0,
+"a": 0
+},
+{
+"b": "191006",
+"r": "w-tachiyama",
+"rank": "Ozeki 1 West",
+"w": 9,
+"l": 0,
+"a": 0
+},
+{
+"b": "191102",
+"r": "w-tachiyama",
+"rank": "Ozeki 1 West",
+"w": 8,
+"l": 0,
+"a": 1
+},
+{
+"b": "191106",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191201",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 East",
+"w": 8,
+"l": 1,
+"a": 0
+},
+{
+"b": "191205",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191301",
+"r": "w-otori",
+"rank": "Ozeki 1 West",
+"w": 7,
+"l": 0,
+"a": 1
+},
+{
+"b": "191305",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191401",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191406",
+"r": "w-ryogoku",
+"rank": "Maegashira 14 East",
+"w": 9,
+"l": 0,
+"a": 0
+},
+{
+"b": "191501",
+"r": "w-otori",
+"rank": "Ozeki 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191506",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191601",
+"r": "w-nishinoumi-ii",
+"rank": "Ozeki 1 East",
+"w": 8,
+"l": 0,
+"a": 0
+},
+{
+"b": "191605",
+"r": "w-tachiyama",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191701",
+"r": "w-onishiki",
+"rank": "Ozeki 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191705",
+"r": "w-tochigiyama",
+"rank": "Ozeki 1 West",
+"w": 9,
+"l": 0,
+"a": 1
+},
+{
+"b": "191801",
+"r": "w-tochigiyama",
+"rank": "Ozeki 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "191805",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 2 East",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "191901",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 1 East",
+"w": 9,
+"l": 0,
+"a": 0
+},
+{
+"b": "191905",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "192001",
+"r": "w-onishiki",
+"rank": "Yokozuna 2 East",
+"w": 8,
+"l": 1,
+"a": 0
+},
+{
+"b": "192005",
+"r": "w-onishiki",
+"rank": "Yokozuna 1 West",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "192101",
+"r": "w-onishiki",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "192105",
+"r": "w-tsunenohana",
+"rank": "Ozeki East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "192201",
+"r": "w-tsurugahama",
+"rank": "Maegashira 4 East",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "192205",
+"r": "w-onishiki",
+"rank": "Yokozuna 2 West",
+"w": 8,
+"l": 1,
+"a": 0
+},
+{
+"b": "192302",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 2 East",
+"w": 8,
+"l": 1,
+"a": 0
+},
+{
+"b": "192305",
+"r": "w-tsunenohana",
+"rank": "Ozeki West",
+"w": 9,
+"l": 0,
+"a": 1
+},
+{
+"b": "192401",
+"r": "w-tochigiyama",
+"rank": "Yokozuna West",
+"w": 9,
+"l": 0,
+"a": 0
+},
+{
+"b": "192405",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192501",
+"r": "w-tochigiyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "192505",
+"r": "w-nishinoumi-iii",
+"rank": "Yokozuna 2 East",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "192601",
+"r": "w-tsunenohana",
+"rank": "Yokozuna West",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "192605",
+"r": "w-orochiyama",
+"rank": "Maegashira 8 West",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192701",
+"r": "w-miyagiyama",
+"rank": "Yokozuna 2 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192703",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192705",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192710",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192801",
+"r": "w-hitachiiwa",
+"rank": "Ozeki 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192803",
+"r": "w-noshirogata",
+"rank": "Ozeki 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192805",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 West",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "192810",
+"r": "w-miyagiyama",
+"rank": "Yokozuna 1 East",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "192901",
+"r": "w-tamanishiki",
+"rank": "Sekiwake 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192903",
+"r": "w-toyokuni",
+"rank": "Ozeki 1 West",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "192905",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "192909",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 East",
+"w": 8,
+"l": 3,
+"a": 0
+},
+{
+"b": "193001",
+"r": "w-toyokuni",
+"rank": "Ozeki 1 West",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "193003",
+"r": "w-tsunenohana",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193005",
+"r": "w-yamanishiki",
+"rank": "Maegashira 5 East",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193010",
+"r": "w-tamanishiki",
+"rank": "Ozeki 2 West",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "193101",
+"r": "w-tamanishiki",
+"rank": "Ozeki 1 East",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "193103",
+"r": "w-tamanishiki",
+"rank": "Ozeki 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193105",
+"r": "w-musashiyama",
+"rank": "Komusubi 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193110",
+"r": "w-ayazakura",
+"rank": "Maegashira 4 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193202",
+"r": "w-shimizugawa",
+"rank": "Sekiwake 1 West",
+"w": 8,
+"l": 0,
+"a": 0
+},
+{
+"b": "193203",
+"r": "w-okitsuumi",
+"rank": "Komusubi 1 West",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "193205",
+"r": "w-tamanishiki",
+"rank": "Ozeki 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193210",
+"r": "w-shimizugawa",
+"rank": "Ozeki 2 East",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "193301",
+"r": "w-minanogawa",
+"rank": "Maegashira 9 East",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193305",
+"r": "w-tamanishiki",
+"rank": "Yokozuna",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193401",
+"r": "w-minanogawa",
+"rank": "Sekiwake West",
+"w": 9,
+"l": 2,
+"a": 0
+},
+{
+"b": "193405",
+"r": "w-shimizugawa",
+"rank": "Ozeki 1 West",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193501",
+"r": "w-tamanishiki",
+"rank": "Yokozuna",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193505",
+"r": "w-tamanishiki",
+"rank": "Yokozuna",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "193601",
+"r": "w-tamanishiki",
+"rank": "Yokozuna East",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193605",
+"r": "w-futabayama",
+"rank": "Sekiwake West",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193701",
+"r": "w-futabayama",
+"rank": "Ozeki 1 East",
+"w": 11,
+"l": 0,
+"a": 0
+},
+{
+"b": "193705",
+"r": "w-futabayama",
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 0,
+"a": 0
+},
+{
+"b": "193801",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 0,
+"a": 0
+},
+{
+"b": "193805",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 0,
+"a": 0
+},
+{
+"b": "193901",
+"r": "w-dewaminato",
+"rank": "Maegashira 17 West",
+"w": 13,
+"l": 0,
+"a": 0
+},
+{
+"b": "193905",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "194001",
+"r": "w-futabayama",
+"rank": "Yokozuna East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "194005",
+"r": "w-akinoumi",
+"rank": "Sekiwake 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "194101",
+"r": "w-futabayama",
+"rank": "Yokozuna West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "194105",
+"r": "w-haguroyama",
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "194201",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "194205",
+"r": "w-futabayama",
+"rank": "Yokozuna East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "194301",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "194305",
+"r": "w-futabayama",
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "194401",
+"r": "w-saganohana",
+"rank": "Komusubi West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "194405",
+"r": "w-haguroyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "194409",
+"r": "w-maedayama",
+"rank": "Ozeki West",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "194505",
+"r": "w-bishuyama",
+"rank": "Maegashira 1 East",
+"w": 7,
+"l": 0,
+"a": 0
+},
+{
+"b": "194509",
+"r": "w-haguroyama",
+"rank": "Yokozuna 1 West",
+"w": 10,
+"l": 0,
+"a": 0
+},
+{
+"b": "194609",
+"r": "w-haguroyama",
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 0,
+"a": 0
+},
+{
+"b": "194705",
+"r": "w-haguroyama",
+"rank": "Yokozuna East",
+"w": 9,
+"l": 1,
+"a": 0
+},
+{
+"b": "194709",
+"r": "w-haguroyama",
+"rank": "Yokozuna 1 East",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "194805",
+"r": "w-azumafuji",
+"rank": "Ozeki 2 West",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "194809",
+"r": "w-masuiyama-i",
+"rank": "Sekiwake West",
+"w": 10,
+"l": 1,
+"a": 0
+},
+{
+"b": "194901",
+"r": "w-azumafuji",
+"rank": "Yokozuna 2 West",
+"w": 10,
+"l": 2,
+"a": 0
+},
+{
+"b": "194905",
+"r": "w-masuiyama-i",
+"rank": "Ozeki West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "194909",
+"r": 1404,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195001",
+"r": 1404,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "195005",
+"r": "w-azumafuji",
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195009",
+"r": "w-terukuni",
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195101",
+"r": "w-terukuni",
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195105",
+"r": 1404,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195109",
+"r": "w-azumafuji",
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 1,
+"a": 1
+},
+{
+"b": "195201",
+"r": "w-haguroyama",
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195205",
+"r": "w-azumafuji",
+"rank": "Yokozuna 2 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195209",
+"r": 1407,
+"rank": "Sekiwake 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195301",
+"r": "w-kagamisato",
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195303",
+"r": 1407,
+"rank": "Ozeki East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195305",
+"r": "w-tokitsuyama",
+"rank": "Maegashira 6 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195309",
+"r": "w-azumafuji",
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195401",
+"r": "w-yoshibayama",
+"rank": "Ozeki 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195403",
+"r": "w-mitsuneyama",
+"rank": "Ozeki East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "195405",
+"r": 1407,
+"rank": "Ozeki West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195409",
+"r": 1407,
+"rank": "Ozeki East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195501",
+"r": 1404,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "195503",
+"r": 1404,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195505",
+"r": 1407,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195509",
+"r": "w-kagamisato",
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195601",
+"r": "w-kagamisato",
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195603",
+"r": 1403,
+"rank": "Sekiwake 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "195605",
+"r": 1402,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "195609",
+"r": "w-kagamisato",
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195701",
+"r": 1404,
+"rank": "Yokozuna 2 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195703",
+"r": 1403,
+"rank": "Sekiwake 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195705",
+"r": "w-annenyama",
+"rank": "Komusubi 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195709",
+"r": 1407,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195711",
+"r": "w-tamanoumi-i",
+"rank": "Maegashira 14 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195801",
+"r": 1402,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195803",
+"r": 1403,
+"rank": "Ozeki East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195805",
+"r": 1407,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195807",
+"r": 1402,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "195809",
+"r": 1402,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195811",
+"r": 1403,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195901",
+"r": 1402,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195903",
+"r": 1407,
+"rank": "Yokozuna West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195905",
+"r": 1402,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195907",
+"r": 1407,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "195909",
+"r": 1402,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "195911",
+"r": 1401,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196001",
+"r": 1407,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196003",
+"r": 1402,
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196005",
+"r": 1513,
+"rank": "Maegashira 4 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196007",
+"r": 1402,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196009",
+"r": 1402,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196011",
+"r": 1511,
+"rank": "Sekiwake 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196101",
+"r": 1319,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196103",
+"r": 1403,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196105",
+"r": 2672,
+"rank": "Maegashira 13 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "196107",
+"r": 1511,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196109",
+"r": 1511,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "196111",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196201",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196203",
+"r": 2672,
+"rank": "Sekiwake 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196205",
+"r": 2779,
+"rank": "Sekiwake 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196207",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196209",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196211",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196301",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196303",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196305",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196307",
+"r": 1333,
+"rank": "Ozeki 3 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196309",
+"r": 1319,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196311",
+"r": 2779,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196401",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196403",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196405",
+"r": 2779,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196407",
+"r": 1325,
+"rank": "Maegashira 9 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196409",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196411",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196501",
+"r": 2672,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196503",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196505",
+"r": 2672,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196507",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196509",
+"r": 1319,
+"rank": "Yokozuna 2 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "196511",
+"r": 1511,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196601",
+"r": 1319,
+"rank": "Yokozuna 2 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196603",
+"r": 1511,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196605",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196607",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196609",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196611",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196701",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196703",
+"r": 2075,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196705",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196707",
+"r": 1319,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196709",
+"r": 1511,
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196711",
+"r": 2672,
+"rank": "Yokozuna 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "196801",
+"r": 2672,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196803",
+"r": 2254,
+"rank": "Maegashira 8 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196805",
+"r": 2304,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196807",
+"r": 2079,
+"rank": "Ozeki 2 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196809",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "196811",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196901",
+"r": 1511,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "196903",
+"r": 2079,
+"rank": "Ozeki 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196905",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196907",
+"r": 2086,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "196909",
+"r": 2304,
+"rank": "Ozeki 2 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "196911",
+"r": 2075,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197001",
+"r": 2075,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197003",
+"r": 1511,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197005",
+"r": 2075,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197007",
+"r": 2075,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197009",
+"r": 2304,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197011",
+"r": 2304,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197101",
+"r": 1511,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197103",
+"r": 2304,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197105",
+"r": 2075,
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197107",
+"r": 2304,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197109",
+"r": 2075,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197111",
+"r": 2075,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197201",
+"r": 1772,
+"rank": "Maegashira 5 West",
+"w": 11,
+"l": 4,
+"a": 0
+},
+{
+"b": "197203",
+"r": 1888,
+"rank": "Sekiwake 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197205",
+"r": 1032,
+"rank": "Sekiwake 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197207",
+"r": 1014,
+"rank": "Maegashira 4 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197209",
+"r": 2075,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197211",
+"r": 2079,
+"rank": "Ozeki 2 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197301",
+"r": 2079,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197303",
+"r": 2075,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197305",
+"r": 1032,
+"rank": "Ozeki 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197307",
+"r": 2079,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197309",
+"r": 1032,
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197311",
+"r": 1032,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 2,
+"a": 1
+},
+{
+"b": "197401",
+"r": 1036,
+"rank": "Sekiwake 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197403",
+"r": 1032,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197405",
+"r": 1036,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197407",
+"r": 1032,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197409",
+"r": 1032,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197411",
+"r": 1634,
+"rank": "Komusubi 2 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197501",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197503",
+"r": 1030,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197505",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197507",
+"r": 1773,
+"rank": "Maegashira 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197509",
+"r": 1030,
+"rank": "Ozeki 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "197511",
+"r": 1217,
+"rank": "Sekiwake 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197601",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197603",
+"r": 1032,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197605",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197607",
+"r": 1032,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197609",
+"r": 1634,
+"rank": "Maegashira 4 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197611",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197701",
+"r": 1032,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197703",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197705",
+"r": 1033,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197707",
+"r": 1032,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197709",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197711",
+"r": 1032,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197801",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197803",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197805",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197807",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197809",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197811",
+"r": 1033,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197901",
+"r": 1036,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197903",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "197905",
+"r": 1033,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197907",
+"r": 1032,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "197909",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "197911",
+"r": 1217,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198001",
+"r": 1217,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198003",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198005",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198007",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198009",
+"r": 1033,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198011",
+"r": 1032,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198101",
+"r": 1024,
+"rank": "Sekiwake 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198103",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198105",
+"r": 1036,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198107",
+"r": 1024,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198109",
+"r": 1023,
+"rank": "Sekiwake 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198111",
+"r": 1024,
+"rank": "Yokozuna 2 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198201",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198203",
+"r": 1024,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198205",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198207",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198209",
+"r": 1010,
+"rank": "Ozeki 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198211",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198301",
+"r": 1023,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198303",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198305",
+"r": 971,
+"rank": "Sekiwake 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198307",
+"r": 1010,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198309",
+"r": 1010,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198311",
+"r": 1024,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198401",
+"r": 1010,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198403",
+"r": 980,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198405",
+"r": 1036,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198407",
+"r": 980,
+"rank": "Ozeki 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198409",
+"r": 967,
+"rank": "Maegashira 12 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198411",
+"r": 1024,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198501",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198503",
+"r": 1035,
+"rank": "Ozeki 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198505",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198507",
+"r": 971,
+"rank": "Ozeki 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198509",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198511",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198601",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198603",
+"r": 1136,
+"rank": "Sekiwake 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198605",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198607",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198609",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198611",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198701",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198703",
+"r": 1136,
+"rank": "Ozeki 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198705",
+"r": 904,
+"rank": "Ozeki 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198707",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198709",
+"r": 1136,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198711",
+"r": 1024,
+"rank": "Yokozuna 2 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198801",
+"r": 5649,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198803",
+"r": 904,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198805",
+"r": 1024,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198807",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198809",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198811",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198901",
+"r": 1136,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198903",
+"r": 1024,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "198905",
+"r": 1136,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "198907",
+"r": 1024,
+"rank": "Yokozuna 2 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "198909",
+"r": 1024,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "198911",
+"r": 5308,
+"rank": "Ozeki 2 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199001",
+"r": 1024,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199003",
+"r": 1136,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199005",
+"r": 5649,
+"rank": "Ozeki 2 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199007",
+"r": 5649,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199009",
+"r": 1136,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199011",
+"r": 1024,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199101",
+"r": 956,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199103",
+"r": 1136,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199105",
+"r": 5649,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199107",
+"r": 1054,
+"rank": "Maegashira 13 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199109",
+"r": 4912,
+"rank": "Maegashira 5 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199111",
+"r": 5308,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199201",
+"r": 4789,
+"rank": "Maegashira 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199203",
+"r": 5308,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199205",
+"r": 4913,
+"rank": "Sekiwake 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199207",
+"r": 1560,
+"rank": "Maegashira 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199209",
+"r": 4789,
+"rank": "Komusubi 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199211",
+"r": 4913,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199301",
+"r": 4913,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199303",
+"r": 4997,
+"rank": "Komusubi 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199305",
+"r": 4789,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199307",
+"r": 4913,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199309",
+"r": 4913,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199311",
+"r": 4913,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199401",
+"r": 4789,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199403",
+"r": 4913,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199405",
+"r": 4789,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199407",
+"r": 3859,
+"rank": "Ozeki 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "199409",
+"r": 4789,
+"rank": "Ozeki 2 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "199411",
+"r": 4789,
+"rank": "Ozeki 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "199501",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199503",
+"r": 4913,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199505",
+"r": 4789,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199507",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199509",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "199511",
+"r": 4997,
+"rank": "Ozeki 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199601",
+"r": 3853,
+"rank": "Ozeki 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199603",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199605",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199607",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199609",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "199611",
+"r": 3859,
+"rank": "Ozeki 1 West",
+"w": 11,
+"l": 4,
+"a": 0
+},
+{
+"b": "199701",
+"r": 4997,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199703",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199705",
+"r": 4913,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199707",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199709",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199711",
+"r": 3853,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199801",
+"r": 3859,
+"rank": "Ozeki 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199803",
+"r": 4997,
+"rank": "Ozeki 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199805",
+"r": 4997,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199807",
+"r": 4789,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199809",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199811",
+"r": 4912,
+"rank": "Maegashira 12 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "199901",
+"r": 3858,
+"rank": "Sekiwake 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199903",
+"r": 3859,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199905",
+"r": 3859,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199907",
+"r": 3852,
+"rank": "Sekiwake 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "199909",
+"r": 3859,
+"rank": "Yokozuna 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "199911",
+"r": 3859,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "200001",
+"r": 3855,
+"rank": "Sekiwake 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200003",
+"r": 3836,
+"rank": "Maegashira 14 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200005",
+"r": 4071,
+"rank": "Komusubi 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200007",
+"r": 4913,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200009",
+"r": 3859,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200011",
+"r": 4913,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200101",
+"r": 4789,
+"rank": "Yokozuna 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200103",
+"r": 4071,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200105",
+"r": 4789,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200107",
+"r": 4071,
+"rank": "Ozeki 3 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200109",
+"r": 3845,
+"rank": "Maegashira 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200111",
+"r": 3859,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200201",
+"r": 3849,
+"rank": "Ozeki 2 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200203",
+"r": 3859,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200205",
+"r": 3859,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200207",
+"r": 3858,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200209",
+"r": 3859,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200211",
+"r": 3846,
+"rank": "Ozeki 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200301",
+"r": 3846,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200303",
+"r": 3858,
+"rank": "Ozeki 2 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "200305",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200307",
+"r": 4071,
+"rank": "Ozeki 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "200309",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200311",
+"r": 3849,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200401",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200403",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200405",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200407",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200409",
+"r": 4071,
+"rank": "Ozeki 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200411",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200501",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200503",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200505",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200507",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200509",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200511",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200601",
+"r": 3849,
+"rank": "Ozeki 2 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200603",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200605",
+"r": 3081,
+"rank": "Ozeki 3 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200607",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200609",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200611",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200701",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200703",
+"r": 3081,
+"rank": "Ozeki 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200705",
+"r": 3081,
+"rank": "Ozeki 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200707",
+"r": 3846,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200709",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200711",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "200801",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200803",
+"r": 3846,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200805",
+"r": 4226,
+"rank": "Ozeki 2 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200807",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200809",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200811",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "200901",
+"r": 3846,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200903",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "200905",
+"r": 3363,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200907",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200909",
+"r": 3846,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "200911",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201001",
+"r": 3846,
+"rank": "Yokozuna 1 West",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201003",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201005",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201007",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201009",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201011",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201101",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201105",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201107",
+"r": 3363,
+"rank": "Ozeki 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201109",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201111",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201201",
+"r": 4240,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201203",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201205",
+"r": 3835,
+"rank": "Maegashira 7 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "201207",
+"r": 3363,
+"rank": "Ozeki 2 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201209",
+"r": 3363,
+"rank": "Ozeki 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201211",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201301",
+"r": 3363,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201303",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201305",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201307",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201309",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201311",
+"r": 3363,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201401",
+"r": 3081,
+"rank": "Yokozuna 1 West",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201403",
+"r": 3181,
+"rank": "Ozeki 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201405",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201407",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 13,
+"l": 2,
+"a": 0
+},
+{
+"b": "201409",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201411",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201501",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 15,
+"l": 0,
+"a": 0
+},
+{
+"b": "201503",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201505",
+"r": 45,
+"rank": "Sekiwake 1 East",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "201507",
+"r": 3081,
+"rank": "Yokozuna 1 East",
+"w": 14,
+"l": 1,
+"a": 0
+},
+{
+"b": "201509",
+"r": 3181,
+"rank": "Yokozuna 1 West",
+"w": 12,
+"l": 3,
+"a": 0
+},
+{
+"b": "201511",
+"r": 3363,
+"rank": "Yokozuna 2 East",
+"w": 13,
+"l": 2,
+"a": 0
+}
+],
+"holders": [
+{
+"r": 1404,
+"kind": "Yokozuna",
+"first": "195803",
+"last": "195901",
+"n": 6
+},
+{
+"r": 1402,
+"kind": "Yokozuna",
+"first": "195803",
+"last": "196205",
+"n": 26
+},
+{
+"r": 1403,
+"kind": "Ozeki",
+"first": "195803",
+"last": "195903",
+"n": 7
+},
+{
+"r": 1407,
+"kind": "Yokozuna",
+"first": "195803",
+"last": "196005",
+"n": 14
+},
+{
+"r": 1406,
+"kind": "Ozeki",
+"first": "195803",
+"last": "195811",
+"n": 5
+},
+{
+"r": 1405,
+"kind": "Ozeki",
+"first": "195805",
+"last": "196211",
+"n": 28
+},
+{
+"r": 1403,
+"kind": "Yokozuna",
+"first": "195905",
+"last": "196201",
+"n": 17
+},
+{
+"r": 1401,
+"kind": "Ozeki",
+"first": "195911",
+"last": "196111",
+"n": 13
+},
+{
+"r": 1319,
+"kind": "Ozeki",
+"first": "196009",
+"last": "196109",
+"n": 7
+},
+{
+"r": 1511,
+"kind": "Ozeki",
+"first": "196101",
+"last": "196109",
+"n": 5
+},
+{
+"r": 1333,
+"kind": "Ozeki",
+"first": "196107",
+"last": "196605",
+"n": 30
+},
+{
+"r": 1319,
+"kind": "Yokozuna",
+"first": "196111",
+"last": "196907",
+"n": 47
+},
+{
+"r": 1511,
+"kind": "Yokozuna",
+"first": "196111",
+"last": "197105",
+"n": 58
+},
+{
+"r": 2672,
+"kind": "Ozeki",
+"first": "196205",
+"last": "196501",
+"n": 17
+},
+{
+"r": 2779,
+"kind": "Ozeki",
+"first": "196207",
+"last": "196401",
+"n": 10
+},
+{
+"r": 1388,
+"kind": "Ozeki",
+"first": "196207",
+"last": "196601",
+"n": 22
+},
+{
+"r": 2573,
+"kind": "Ozeki",
+"first": "196303",
+"last": "196809",
+"n": 34
+},
+{
+"r": 2779,
+"kind": "Yokozuna",
+"first": "196403",
+"last": "196611",
+"n": 17
+},
+{
+"r": 2672,
+"kind": "Yokozuna",
+"first": "196503",
+"last": "196803",
+"n": 19
+},
+{
+"r": 2075,
+"kind": "Ozeki",
+"first": "196609",
+"last": "197001",
+"n": 21
+},
+{
+"r": 2304,
+"kind": "Ozeki",
+"first": "196611",
+"last": "197001",
+"n": 20
+},
+{
+"r": 2079,
+"kind": "Ozeki",
+"first": "196711",
+"last": "197301",
+"n": 32
+},
+{
+"r": 2086,
+"kind": "Ozeki",
+"first": "196907",
+"last": "197401",
+"n": 28
+},
+{
+"r": 2075,
+"kind": "Yokozuna",
+"first": "197003",
+"last": "197407",
+"n": 27
+},
+{
+"r": 2304,
+"kind": "Yokozuna",
+"first": "197003",
+"last": "197109",
+"n": 10
+},
+{
+"r": 2078,
+"kind": "Ozeki",
+"first": "197009",
+"last": "197203",
+"n": 10
+},
+{
+"r": 1959,
+"kind": "Ozeki",
+"first": "197011",
+"last": "197411",
+"n": 25
+},
+{
+"r": 1032,
+"kind": "Ozeki",
+"first": "197211",
+"last": "197305",
+"n": 4
+},
+{
+"r": 1030,
+"kind": "Ozeki",
+"first": "197211",
+"last": "198101",
+"n": 50
+},
+{
+"r": 2079,
+"kind": "Yokozuna",
+"first": "197303",
+"last": "197407",
+"n": 9
+},
+{
+"r": 1032,
+"kind": "Yokozuna",
+"first": "197307",
+"last": "198103",
+"n": 47
+},
+{
+"r": 1708,
+"kind": "Ozeki",
+"first": "197309",
+"last": "197405",
+"n": 5
+},
+{
+"r": 1036,
+"kind": "Ozeki",
+"first": "197403",
+"last": "197407",
+"n": 3
+},
+{
+"r": 1036,
+"kind": "Yokozuna",
+"first": "197409",
+"last": "198501",
+"n": 63
+},
+{
+"r": 1634,
+"kind": "Ozeki",
+"first": "197503",
+"last": "197709",
+"n": 9
+},
+{
+"r": 1217,
+"kind": "Ozeki",
+"first": "197601",
+"last": "197907",
+"n": 21
+},
+{
+"r": 1506,
+"kind": "Ozeki",
+"first": "197605",
+"last": "197909",
+"n": 21
+},
+{
+"r": 1033,
+"kind": "Ozeki",
+"first": "197703",
+"last": "197805",
+"n": 8
+},
+{
+"r": 1033,
+"kind": "Yokozuna",
+"first": "197807",
+"last": "198301",
+"n": 28
+},
+{
+"r": 1217,
+"kind": "Yokozuna",
+"first": "197909",
+"last": "198011",
+"n": 8
+},
+{
+"r": 1218,
+"kind": "Ozeki",
+"first": "198003",
+"last": "198103",
+"n": 7
+},
+{
+"r": 1024,
+"kind": "Ozeki",
+"first": "198103",
+"last": "198107",
+"n": 3
+},
+{
+"r": 1024,
+"kind": "Yokozuna",
+"first": "198109",
+"last": "199105",
+"n": 59
+},
+{
+"r": 1023,
+"kind": "Ozeki",
+"first": "198111",
+"last": "198505",
+"n": 22
+},
+{
+"r": 1010,
+"kind": "Ozeki",
+"first": "198203",
+"last": "198307",
+"n": 9
+},
+{
+"r": 980,
+"kind": "Ozeki",
+"first": "198301",
+"last": "198707",
+"n": 28
+},
+{
+"r": 1035,
+"kind": "Ozeki",
+"first": "198305",
+"last": "198903",
+"n": 36
+},
+{
+"r": 971,
+"kind": "Ozeki",
+"first": "198307",
+"last": "199009",
+"n": 44
+},
+{
+"r": 1010,
+"kind": "Yokozuna",
+"first": "198309",
+"last": "198601",
+"n": 15
+},
+{
+"r": 904,
+"kind": "Ozeki",
+"first": "198509",
+"last": "198709",
+"n": 13
+},
+{
+"r": 1275,
+"kind": "Ozeki",
+"first": "198601",
+"last": "198607",
+"n": 4
+},
+{
+"r": 1136,
+"kind": "Ozeki",
+"first": "198609",
+"last": "198705",
+"n": 5
+},
+{
+"r": 1275,
+"kind": "Yokozuna",
+"first": "198609",
+"last": "198801",
+"n": 9
+},
+{
+"r": 1136,
+"kind": "Yokozuna",
+"first": "198707",
+"last": "199205",
+"n": 30
+},
+{
+"r": 5308,
+"kind": "Ozeki",
+"first": "198707",
+"last": "199311",
+"n": 39
+},
+{
+"r": 904,
+"kind": "Yokozuna",
+"first": "198711",
+"last": "199107",
+"n": 23
+},
+{
+"r": 5649,
+"kind": "Ozeki",
+"first": "198711",
+"last": "199007",
+"n": 17
+},
+{
+"r": 956,
+"kind": "Ozeki",
+"first": "199005",
+"last": "199211",
+"n": 16
+},
+{
+"r": 5649,
+"kind": "Yokozuna",
+"first": "199009",
+"last": "199201",
+"n": 9
+},
+{
+"r": 4913,
+"kind": "Ozeki",
+"first": "199207",
+"last": "199301",
+"n": 4
+},
+{
+"r": 4913,
+"kind": "Yokozuna",
+"first": "199303",
+"last": "199911",
+"n": 41
+},
+{
+"r": 4789,
+"kind": "Ozeki",
+"first": "199303",
+"last": "199411",
+"n": 11
+},
+{
+"r": 4997,
+"kind": "Ozeki",
+"first": "199309",
+"last": "199805",
+"n": 29
+},
+{
+"r": 3853,
+"kind": "Ozeki",
+"first": "199403",
+"last": "199911",
+"n": 35
+},
+{
+"r": 3859,
+"kind": "Ozeki",
+"first": "199403",
+"last": "199905",
+"n": 32
+},
+{
+"r": 4789,
+"kind": "Yokozuna",
+"first": "199501",
+"last": "199911",
+"n": 30
+},
+{
+"r": 4997,
+"kind": "Yokozuna",
+"first": "199807",
+"last": "199911",
+"n": 9
+},
+{
+"r": 3858,
+"kind": "Ozeki",
+"first": "199903",
+"last": "199911",
+"n": 5
+},
+{
+"r": 3859,
+"kind": "Yokozuna",
+"first": "199907",
+"last": "199911",
+"n": 3
+},
+{
+"r": 3852,
+"kind": "Ozeki",
+"first": "199909",
+"last": "199911",
+"n": 2
+}
+],
+"names": {
+"1404": {
+"en": "Chiyonoyama",
+"ja": "千代の山",
+"ko": "치요노야마"
+},
+"1402": {
+"en": "Wakanohana I",
+"ja": "若乃花（初代）",
+"ko": "와카노하나 (초대)"
+},
+"1403": {
+"en": "Asashio III",
+"ja": "朝潮（三代）",
+"ko": "아사시오 (3대)"
+},
+"1407": {
+"en": "Tochinishiki",
+"ja": "栃錦",
+"ko": "토치니시키"
+},
+"1406": {
+"en": "Matsunobori",
+"ja": "松登",
+"ko": "마츠노보리"
+},
+"1405": {
+"en": "Kotogahama",
+"ja": "琴ヶ濵",
+"ko": "코토가하마"
+},
+"1401": {
+"en": "Wakahaguro",
+"ja": "若羽黒",
+"ko": "와카하구로"
+},
+"1319": {
+"en": "Kashiwado",
+"ja": "柏戸",
+"ko": "카시와도"
+},
+"1511": {
+"en": "Taiho",
+"ja": "大鵬",
+"ko": "다이호"
+},
+"1333": {
+"en": "Kitabayama",
+"ja": "北葉山",
+"ko": "키타바야마"
+},
+"2672": {
+"en": "Sadanoyama",
+"ja": "佐田の山",
+"ko": "사다노야마"
+},
+"2779": {
+"en": "Tochinoumi",
+"ja": "栃ノ海",
+"ko": "토치노우미"
+},
+"1388": {
+"en": "Tochihikari",
+"ja": "栃光",
+"ko": "토치히카리"
+},
+"2573": {
+"en": "Yutakayama",
+"ja": "豊山",
+"ko": "유타카야마"
+},
+"2075": {
+"en": "Kitanofuji",
+"ja": "北の富士",
+"ko": "키타노후지"
+},
+"2304": {
+"en": "Tamanoumi",
+"ja": "玉の海",
+"ko": "타마노우미"
+},
+"2079": {
+"en": "Kotozakura",
+"ja": "琴櫻",
+"ko": "코토자쿠라"
+},
+"2086": {
+"en": "Kiyokuni",
+"ja": "清國",
+"ko": "키요쿠니"
+},
+"2078": {
+"en": "Maenoyama",
+"ja": "前の山",
+"ko": "마에노야마"
+},
+"1959": {
+"en": "Daikirin",
+"ja": "大麒麟",
+"ko": "다이키린"
+},
+"1032": {
+"en": "Wajima",
+"ja": "輪島",
+"ko": "와지마"
+},
+"1030": {
+"en": "Takanohana I",
+"ja": "貴ノ花（初代）",
+"ko": "타카노하나 (초대)"
+},
+"1708": {
+"en": "Daiju",
+"ja": "大受",
+"ko": "다이주"
+},
+"1036": {
+"en": "Kitanoumi",
+"ja": "北の湖",
+"ko": "키타노우미"
+},
+"1634": {
+"en": "Kaiketsu",
+"ja": "魁傑",
+"ko": "카이케츠"
+},
+"1217": {
+"en": "Mienoumi",
+"ja": "三重ノ海",
+"ko": "미에노우미"
+},
+"1506": {
+"en": "Asahikuni",
+"ja": "旭國",
+"ko": "아사히쿠니"
+},
+"1033": {
+"en": "Wakanohana II",
+"ja": "若乃花（二代）",
+"ko": "와카노하나 (2대)"
+},
+"1218": {
+"en": "Masuiyama II",
+"ja": "増位山（二代）",
+"ko": "마스이야마 (2대)"
+},
+"1024": {
+"en": "Chiyonofuji",
+"ja": "千代の富士",
+"ko": "치요노후지"
+},
+"1023": {
+"en": "Kotokaze",
+"ja": "琴風",
+"ko": "코토카제"
+},
+"1010": {
+"en": "Takanosato",
+"ja": "隆の里",
+"ko": "타카노사토"
+},
+"980": {
+"en": "Wakashimazu",
+"ja": "若嶋津",
+"ko": "와카시마즈"
+},
+"1035": {
+"en": "Asashio IV",
+"ja": "朝潮（四代）",
+"ko": "아사시오 (4대)"
+},
+"971": {
+"en": "Hokutenyu",
+"ja": "北天佑",
+"ko": "호쿠텐유"
+},
+"904": {
+"en": "Onokuni",
+"ja": "大乃国",
+"ko": "오노쿠니"
+},
+"1275": {
+"en": "Futahaguro",
+"ja": "双羽黒",
+"ko": "후타하구로"
+},
+"1136": {
+"en": "Hokutoumi",
+"ja": "北勝海",
+"ko": "호쿠토우미"
+},
+"5308": {
+"en": "Konishiki",
+"ja": "小錦",
+"ko": "코니시키"
+},
+"5649": {
+"en": "Asahifuji",
+"ja": "旭富士",
+"ko": "아사히후지"
+},
+"956": {
+"en": "Kirishima",
+"ja": "霧島",
+"ko": "키리시마"
+},
+"1513": {
+"en": "Daigo",
+"ja": "大豪",
+"ko": "다이고"
+},
+"1325": {
+"en": "Fujinishiki",
+"ja": "富士錦",
+"ko": "후지니시키"
+},
+"2254": {
+"en": "Wakanami",
+"ja": "若浪",
+"ko": "와카나미"
+},
+"1772": {
+"en": "Tochiazuma I",
+"ja": "栃東（初代）",
+"ko": "토치아즈마 (초대)"
+},
+"1888": {
+"en": "Hasegawa",
+"ja": "長谷川",
+"ko": "하세가와"
+},
+"1014": {
+"en": "Takamiyama",
+"ja": "高見山",
+"ko": "타카미야마"
+},
+"1773": {
+"en": "Kongo",
+"ja": "金剛",
+"ko": "콘고"
+},
+"967": {
+"en": "Tagaryu",
+"ja": "多賀竜",
+"ko": "타가류"
+},
+"1054": {
+"en": "Kotofuji",
+"ja": "琴富士",
+"ko": "코토후지"
+},
+"4912": {
+"en": "Kotonishiki",
+"ja": "琴錦",
+"ko": "코토니시키"
+},
+"4789": {
+"en": "Takanohana",
+"ja": "貴乃花",
+"ko": "타카노하나"
+},
+"4913": {
+"en": "Akebono",
+"ja": "曙",
+"ko": "아케보노"
+},
+"1560": {
+"en": "Mitoizumi",
+"ja": "水戸泉",
+"ko": "미토이즈미"
+},
+"4997": {
+"en": "Wakanohana III",
+"ja": "若乃花（三代）",
+"ko": "와카노하나 (3대)"
+},
+"3859": {
+"en": "Musashimaru",
+"ja": "武蔵丸",
+"ko": "무사시마루"
+},
+"3853": {
+"en": "Takanonami",
+"ja": "貴ノ浪",
+"ko": "타카노나미"
+},
+"3858": {
+"en": "Chiyotaikai",
+"ja": "千代大海",
+"ko": "치요타이카이"
+},
+"3852": {
+"en": "Dejima",
+"ja": "出島",
+"ko": "데지마"
+},
+"3855": {
+"en": "Musoyama",
+"ja": "武双山",
+"ko": "무소야마"
+},
+"3836": {
+"en": "Takatoriki",
+"ja": "貴闘力",
+"ko": "타카토리키"
+},
+"4071": {
+"en": "Kaio",
+"ja": "魁皇",
+"ko": "카이오"
+},
+"3845": {
+"en": "Kotomitsuki",
+"ja": "琴光喜",
+"ko": "코토미츠키"
+},
+"3849": {
+"en": "Tochiazuma",
+"ja": "栃東",
+"ko": "토치아즈마"
+},
+"3846": {
+"en": "Asashoryu",
+"ja": "朝青龍",
+"ko": "아사쇼류"
+},
+"3081": {
+"en": "Hakuho",
+"ja": "白鵬",
+"ko": "하쿠호"
+},
+"4226": {
+"en": "Kotooshu",
+"ja": "琴欧洲",
+"ko": "코토오슈"
+},
+"3363": {
+"en": "Harumafuji",
+"ja": "日馬富士",
+"ko": "하루마후지"
+},
+"4240": {
+"en": "Baruto",
+"ja": "把瑠都",
+"ko": "바루토"
+},
+"3835": {
+"en": "Kyokutenho",
+"ja": "旭天鵬",
+"ko": "쿄쿠텐호"
+},
+"3181": {
+"en": "Kakuryu",
+"ja": "鶴竜",
+"ko": "카쿠류"
+},
+"1": {
+"en": "Takakeisho",
+"ja": "貴景勝",
+"ko": "타카케이쇼"
+},
+"43": {
+"en": "Tochinoshin",
+"ja": "栃ノ心",
+"ko": "토치노신"
+},
+"46": {
+"en": "Ichinojo",
+"ja": "逸ノ城",
+"ko": "이치노조"
+},
+"103": {
+"en": "Tokushoryu",
+"ja": "徳勝龍",
+"ko": "토쿠쇼류"
+},
+"3142": {
+"en": "Kotoshogiku",
+"ja": "琴奨菊",
+"ko": "코토쇼기쿠"
+},
+"3249": {
+"en": "Goeido",
+"ja": "豪栄道",
+"ko": "고에이도"
+},
+"3285": {
+"en": "Kisenosato",
+"ja": "稀勢の里",
+"ko": "키세노사토"
+},
+"3854": {
+"en": "Miyabiyama",
+"ja": "雅山",
+"ko": "미야비야마"
+},
+"w-takamiyama-i": {
+"en": "Takamiyama I",
+"ja": "高見山（初代）",
+"ko": "타카미야마 (초대)"
+},
+"w-hitachiyama": {
+"en": "Hitachiyama",
+"ja": "常陸山",
+"ko": "히타치야마"
+},
+"w-tachiyama": {
+"en": "Tachiyama",
+"ja": "太刀山",
+"ko": "타치야마"
+},
+"w-otori": {
+"en": "Ōtori",
+"ja": "鳳",
+"ko": "오토리"
+},
+"w-ryogoku": {
+"en": "Ryōgoku",
+"ja": "両國",
+"ko": "료고쿠"
+},
+"w-nishinoumi-ii": {
+"en": "Nishinoumi II",
+"ja": "西ノ海（二代）",
+"ko": "니시노우미 (2대)"
+},
+"w-onishiki": {
+"en": "Ōnishiki",
+"ja": "大錦",
+"ko": "오니시키"
+},
+"w-tochigiyama": {
+"en": "Tochigiyama",
+"ja": "栃木山",
+"ko": "토치기야마"
+},
+"w-tsunenohana": {
+"en": "Tsunenohana",
+"ja": "常ノ花",
+"ko": "츠네노하나"
+},
+"w-tsurugahama": {
+"en": "Tsurugahama",
+"ja": "鶴ヶ濱",
+"ko": "츠루가하마"
+},
+"w-nishinoumi-iii": {
+"en": "Nishinoumi III",
+"ja": "西ノ海（三代）",
+"ko": "니시노우미 (3대)"
+},
+"w-orochiyama": {
+"en": "Orochiyama",
+"ja": "大蛇山",
+"ko": "오로치야마"
+},
+"w-miyagiyama": {
+"en": "Miyagiyama",
+"ja": "宮城山",
+"ko": "미야기야마"
+},
+"w-hitachiiwa": {
+"en": "Hitachiiwa",
+"ja": "常陸岩",
+"ko": "히타치이와"
+},
+"w-noshirogata": {
+"en": "Noshirogata",
+"ja": "能代潟",
+"ko": "노시로가타"
+},
+"w-tamanishiki": {
+"en": "Tamanishiki",
+"ja": "玉錦",
+"ko": "타마니시키"
+},
+"w-toyokuni": {
+"en": "Toyokuni",
+"ja": "豊國",
+"ko": "토요쿠니"
+},
+"w-yamanishiki": {
+"en": "Yamanishiki",
+"ja": "山錦",
+"ko": "야마니시키"
+},
+"w-musashiyama": {
+"en": "Musashiyama",
+"ja": "武藏山",
+"ko": "무사시야마"
+},
+"w-ayazakura": {
+"en": "Ayazakura",
+"ja": "綾櫻",
+"ko": "아야자쿠라"
+},
+"w-shimizugawa": {
+"en": "Shimizugawa",
+"ja": "清水川",
+"ko": "시미즈가와"
+},
+"w-okitsuumi": {
+"en": "Okitsuumi",
+"ja": "沖ツ海",
+"ko": "오키츠우미"
+},
+"w-minanogawa": {
+"en": "Minanogawa",
+"ja": "男女ノ川",
+"ko": "미나노가와"
+},
+"w-futabayama": {
+"en": "Futabayama",
+"ja": "双葉山",
+"ko": "후타바야마"
+},
+"w-dewaminato": {
+"en": "Dewaminato",
+"ja": "出羽湊",
+"ko": "데와미나토"
+},
+"w-akinoumi": {
+"en": "Akinoumi",
+"ja": "安藝ノ海",
+"ko": "아키노우미"
+},
+"w-haguroyama": {
+"en": "Haguroyama",
+"ja": "羽黒山",
+"ko": "하구로야마"
+},
+"w-saganohana": {
+"en": "Saganohana",
+"ja": "佐賀ノ花",
+"ko": "사가노하나"
+},
+"w-maedayama": {
+"en": "Maedayama",
+"ja": "前田山",
+"ko": "마에다야마"
+},
+"w-bishuyama": {
+"en": "Bishūyama",
+"ja": "備州山",
+"ko": "비슈야마"
+},
+"w-azumafuji": {
+"en": "Azumafuji",
+"ja": "東富士",
+"ko": "아즈마후지"
+},
+"w-masuiyama-i": {
+"en": "Masuiyama I",
+"ja": "増位山（初代）",
+"ko": "마스이야마 (초대)"
+},
+"w-terukuni": {
+"en": "Terukuni",
+"ja": "照國",
+"ko": "테루쿠니"
+},
+"w-kagamisato": {
+"en": "Kagamisato",
+"ja": "鏡里",
+"ko": "카가미사토"
+},
+"w-tokitsuyama": {
+"en": "Tokitsuyama",
+"ja": "時津山",
+"ko": "토키츠야마"
+},
+"w-yoshibayama": {
+"en": "Yoshibayama",
+"ja": "吉葉山",
+"ko": "요시바야마"
+},
+"w-mitsuneyama": {
+"en": "Mitsuneyama",
+"ja": "三根山",
+"ko": "미츠네야마"
+},
+"w-annenyama": {
+"en": "Annenyama",
+"ja": "安念山",
+"ko": "안넨야마"
+},
+"w-tamanoumi-i": {
+"en": "Tamanoumi I",
+"ja": "玉乃海",
+"ko": "타마노우미"
+}
+}
+}

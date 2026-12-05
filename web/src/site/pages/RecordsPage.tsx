@@ -4,17 +4,18 @@
  *
  *   /{lang}/schedule/           대회 일정 (src/content/schedule.json — 일본스모협회 연간 일정)
  *   /{lang}/records/            역대 기록 (아래 두 페이지로 가는 길)
- *   /{lang}/records/yusho/      마쿠우치 우승자 — 자료: rikishi/awards (2016년~)
- *   /{lang}/records/yokozuna/   요코즈나·오제키 — 자료: rikishi/history (2000년~)
+ *   /{lang}/records/yusho/      마쿠우치 우승자 — 자료: rikishi/awards + content/yusho-history.json (Sumo-API 에서 모은 과거 우승)
+ *   /{lang}/records/yokozuna/   요코즈나·오제키 — 자료: rikishi/history + content/yusho-history.json (1958년~)
  *
  * 글자는 이 파일 안에 9개 언어로 함께 둔다 (이 페이지들만 쓰는 글이라 i18n.json 을 키우지 않으려고).
  * 文言はこのファイル内に9言語でまとめて置く（これらのページだけで使うため i18n.json を大きくしない）。
  */
 import type { ReactNode } from "react";
 import schedule from "../../content/schedule.json";
-import { Api, type AwardDto, type RikishiHistoryDto, type RikishiProfileDto } from "../../lib/api";
+import past from "../../content/yusho-history.json";
+import { Api, type RikishiHistoryDto, type RikishiProfileDto } from "../../lib/api";
 import { bashoTitle, namePair, nameSub, rankName, rankShort, recTxt, venueText } from "../../lib/format";
-import { HTML_LANG, t, type Lang } from "../../lib/i18n";
+import { HTML_LANG, nameLang, t, type Lang } from "../../lib/i18n";
 import { href } from "../../lib/paths";
 import { bashoList, genLine, rikishiHref, yosouTarget } from "../../lib/site";
 import { Page, type Meta } from "../Chrome";
@@ -52,7 +53,7 @@ const W = {
   colWho: { ko: "선수", ja: "力士", en: "Rikishi", fr: "Lutteur", es: "Luchador", de: "Ringer", zh: "力士", mn: "Бөх", uk: "Борець" },
   colTitles: { ko: "우승", ja: "優勝", en: "Titles", fr: "Titres", es: "Títulos", de: "Titel", zh: "优胜", mn: "Түрүү", uk: "Перемоги" },
   times: { ko: "{n}회", ja: "{n}回", en: "{n}", fr: "{n}", es: "{n}", de: "{n}", zh: "{n}次", mn: "{n}", uk: "{n}" },
-  yuRange: { ko: "우승 기록은 {from}년 1월 대회부터 있습니다. 그 이전 우승은 아직 넣지 못했습니다.", ja: "優勝の記録は{from}年1月場所からです。それ以前の優勝はまだ収録していません。", en: "Title records start with the January {from} tournament; earlier titles are not included yet.", fr: "Les titres sont enregistrés à partir du tournoi de janvier {from} ; les titres antérieurs ne sont pas encore inclus.", es: "Los títulos se registran desde el torneo de enero de {from}; los anteriores aún no están incluidos.", de: "Titel sind ab dem Januar-Turnier {from} erfasst; frühere Titel sind noch nicht enthalten.", zh: "优胜纪录自{from}年1月场所起；更早的优胜尚未收录。", mn: "Түрүүний бүртгэл {from} оны 1-р сарын тэмцээнээс эхэлнэ; түүнээс өмнөх түрүү хараахан ороогүй.", uk: "Перемоги записано з січневого турніру {from} року; раніші ще не додано." },
+  yuRange: { ko: "우승 기록은 우승 제도가 시작된 {first}부터 모두 들어 있습니다. 1959년 9월까지는 Wikipedia 'List of sumo top division champions', 그 뒤는 Sumo-API 자료입니다. 1926년까지는 도쿄 대회만 셉니다(오사카 대회 제외). 2011년 3월 대회는 열리지 않았습니다.", ja: "優勝の記録は優勝制度が始まった{first}からすべて収録しています。1959年9月までは Wikipedia「List of sumo top division champions」、それ以降は Sumo-API のデータです。1926年までは東京場所のみ数えています（大阪場所を除く）。2011年3月場所は開催されませんでした。", en: "Every title since the championship began with the {first} is included. Up to September 1959 the data comes from Wikipedia's 'List of sumo top division champions', after that from Sumo-API. Until 1926 only the Tokyo tournaments count (Osaka excluded). The March 2011 tournament was not held.", fr: "Tous les titres depuis la création du championnat ({first}) sont inclus. Jusqu'en septembre 1959, les données viennent de la 'List of sumo top division champions' de Wikipédia, ensuite de Sumo-API. Jusqu'en 1926, seuls les tournois de Tokyo comptent. Le tournoi de mars 2011 n'a pas eu lieu.", es: "Se incluyen todos los títulos desde el inicio del campeonato ({first}). Hasta septiembre de 1959 los datos vienen de la 'List of sumo top division champions' de Wikipedia; después, de Sumo-API. Hasta 1926 solo cuentan los torneos de Tokio. El torneo de marzo de 2011 no se celebró.", de: "Alle Titel seit Beginn der Meisterschaft ({first}) sind enthalten. Bis September 1959 stammen die Daten aus Wikipedias 'List of sumo top division champions', danach von Sumo-API. Bis 1926 zählen nur die Turniere in Tokio. Das Turnier im März 2011 fand nicht statt.", zh: "收录自优胜制度开始的{first}以来的全部优胜。1959年9月以前的数据来自维基百科 'List of sumo top division champions'，之后来自 Sumo-API。1926年以前只计东京场所（不含大阪场所）。2011年3月场所停办。", mn: "Аваргын журам эхэлсэн {first}-ээс хойшх бүх түрүү орсон. 1959 оны 9-р сар хүртэлх мэдээлэл Wikipedia-гийн 'List of sumo top division champions'-аас, түүнээс хойш Sumo-API-аас. 1926 он хүртэл зөвхөн Токиогийн тэмцээнийг тоолно. 2011 оны 3-р сарын тэмцээн болоогүй.", uk: "Усі перемоги з початку чемпіонату ({first}) враховано. До вересня 1959 року дані з 'List of sumo top division champions' у Вікіпедії, далі — з Sumo-API. До 1926 року враховано лише токійські турніри. Березневий турнір 2011 року не проводився." },
 
   ykTitle: { ko: "역대 요코즈나·오제키 ({from}~)", ja: "歴代横綱・大関（{from}〜）", en: "Yokozuna and Ozeki ({from}–)", fr: "Yokozuna et ozeki ({from}–)", es: "Yokozuna y ozeki ({from}–)", de: "Yokozuna und Ozeki ({from}–)", zh: "历代横纲・大关（{from}–）", mn: "Ёкозүна ба озеки ({from}–)", uk: "Йокодзуна та одзекі ({from}–)" },
   ykDesc: { ko: "{from}년 이후 반즈케에 오른 요코즈나·오제키 전원 — 그 지위의 첫 대회, 마지막 대회, 대회 수, 우승 횟수.", ja: "{from}年以降に番付に載った横綱・大関の全員 — その地位の最初と最後の場所、場所数、優勝回数。", en: "Every yokozuna and ozeki on the banzuke since {from}: first and last tournament at the rank, number of tournaments and titles.", fr: "Tous les yokozuna et ozeki inscrits au banzuke depuis {from} : premier et dernier tournoi au rang, nombre de tournois et de titres.", es: "Todos los yokozuna y ozeki del banzuke desde {from}: primer y último torneo en el rango, número de torneos y títulos.", de: "Alle Yokozuna und Ozeki im Banzuke seit {from}: erstes und letztes Turnier im Rang, Zahl der Turniere und Titel.", zh: "{from}年以来登上番付的全部横纲、大关——该地位的首个与最后场所、场所数、优胜次数。", mn: "{from} оноос хойш банзукэд орсон бүх ёкозүна, озеки — тухайн зэрэгт анх ба сүүлд оролцсон тэмцээн, тэмцээний тоо, түрүү.", uk: "Усі йокодзуна та одзекі в банзуке з {from} року: перший і останній турнір у ранзі, кількість турнірів і перемог." },
@@ -60,7 +61,7 @@ const W = {
   colLast: { ko: "마지막 대회", ja: "最後の場所", en: "Last", fr: "Dernier", es: "Último", de: "Letztes", zh: "最后场所", mn: "Сүүлийн", uk: "Останній" },
   colCount: { ko: "대회 수", ja: "場所数", en: "Basho", fr: "Tournois", es: "Torneos", de: "Turniere", zh: "场所数", mn: "Тэмцээн", uk: "Турніри" },
   active: { ko: "현역", ja: "現役", en: "Active", fr: "En activité", es: "En activo", de: "Aktiv", zh: "现役", mn: "Идэвхтэй", uk: "Активний" },
-  ykRange: { ko: "지위 기록은 {from}년 1월 대회부터 있습니다. 그 전에 이미 그 지위였던 선수는 첫 대회가 {from}년 1월로 나옵니다. 우승 횟수는 {yfrom}년 이후만 셉니다.", ja: "地位の記録は{from}年1月場所からです。それ以前からその地位だった力士は、最初の場所が{from}年1月と表示されます。優勝回数は{yfrom}年以降のみ数えています。", en: "Rank records start in January {from}; anyone already at the rank before then shows January {from} as the first tournament. Titles are counted from {yfrom} only.", fr: "Les rangs sont enregistrés depuis janvier {from} ; un lutteur déjà à ce rang auparavant apparaît avec janvier {from} comme premier tournoi. Les titres ne sont comptés qu'à partir de {yfrom}.", es: "Los rangos se registran desde enero de {from}; quien ya tenía el rango antes aparece con enero de {from} como primer torneo. Los títulos solo se cuentan desde {yfrom}.", de: "Ränge sind ab Januar {from} erfasst; wer den Rang schon vorher hatte, erscheint mit Januar {from} als erstem Turnier. Titel werden erst ab {yfrom} gezählt.", zh: "地位纪录自{from}年1月场所起；此前已在该地位的力士，首个场所显示为{from}年1月。优胜次数仅计{yfrom}年以后。", mn: "Зэргийн бүртгэл {from} оны 1-р сараас эхэлнэ; түүнээс өмнө тухайн зэрэгтэй байсан бөхийн эхний тэмцээн {from} оны 1-р сар гэж харагдана. Түрүүг зөвхөн {yfrom} оноос тоолно.", uk: "Ранги записано з січня {from} року; хто мав ранг раніше, має першим турніром січень {from}. Перемоги враховано лише з {yfrom} року." },
+  ykRange: { ko: "지위 기록은 {first}부터 있습니다. 그 전에 이미 그 지위였던 선수는 첫 대회가 {first}로 나옵니다. 우승 횟수는 {yfirst} 이후만 셉니다.", ja: "地位の記録は{first}からです。それ以前からその地位だった力士は、最初の場所が{first}と表示されます。優勝回数は{yfirst}以降のみ数えています。", en: "Rank records start with the {first}; anyone already at the rank before then shows it as the first tournament. Titles are counted from the {yfirst} only.", fr: "Les rangs sont enregistrés depuis le {first} ; un lutteur déjà à ce rang auparavant l'a comme premier tournoi. Les titres ne sont comptés qu'à partir du {yfirst}.", es: "Los rangos se registran desde el {first}; quien ya tenía el rango antes lo tiene como primer torneo. Los títulos solo se cuentan desde el {yfirst}.", de: "Ränge sind ab dem {first} erfasst; wer den Rang schon vorher hatte, hat es als erstes Turnier. Titel werden erst ab dem {yfirst} gezählt.", zh: "地位纪录自{first}起；此前已在该地位的力士，首个场所显示为{first}。优胜次数仅计{yfirst}以后。", mn: "Зэргийн бүртгэл {first}-ээс эхэлнэ; түүнээс өмнө тухайн зэрэгтэй байсан бөхийн эхний тэмцээн {first} гэж харагдана. Түрүүг зөвхөн {yfirst}-ээс тоолно.", uk: "Ранги записано з турніру {first}; хто мав ранг раніше, має його першим турніром. Перемоги враховано лише з турніру {yfirst}." },
 } satisfies Record<string, L9>;
 
 // ── 자료 / データ ─────────────────────────────────────────────────────
@@ -68,34 +69,68 @@ type Sched = { id: string; start: string; end: string; banzuke: string; venue: s
 const SCHED = (schedule as { basho: Sched[] }).basho;
 const YEARS = [...new Set(SCHED.map((b) => b.id.slice(0, 4)))];
 
-let cache: { prof: Map<string, RikishiProfileDto>; hist: Map<string, RikishiHistoryDto>; yusho: AwardDto[]; histAll: RikishiHistoryDto[] } | null = null;
+/** 우승 한 줄 / 優勝一行 */
+type Win = { bashoId: string; rikishiId: string; kind: string; num: unknown; division: string; w: unknown; l: unknown; a: unknown };
+type PastName = { en: string; ja: string; ko: string };
+type Past = {
+  yusho: { b: string; r: number | string; rank: string; w: number; l: number; a: number }[];
+  holders: { r: number; kind: string; first: string; last: string; n: number }[];
+  names: Record<string, PastName>;
+};
+const PAST = past as Past;
+
+let cache: { prof: Map<string, RikishiProfileDto>; histAll: RikishiHistoryDto[]; wins: Win[] } | null = null;
 function data() {
   if (cache) return cache;
   const prof = new Map(Api.findProfiles().map((p) => [String(p.id), p] as [string, RikishiProfileDto]));
   const histAll = Api.findAllHistory();
   const hist = new Map(histAll.map((h) => [`${h.rikishiId}:${h.bashoId}`, h] as [string, RikishiHistoryDto]));
-  const yusho = Api.findAllAwards().filter((a) => a.award === "yusho" && a.division === "Makuuchi")
-    .sort((a, b) => String(b.bashoId).localeCompare(String(a.bashoId)));
-  cache = { prof, hist, yusho, histAll };
+  // DB 의 우승 (최근) + 모아 둔 과거 우승 — 같은 대회는 DB 쪽을 쓴다 / DB の優勝（最近）＋過去の優勝 — 同じ場所は DB 側
+  const wins: Win[] = Api.findAllAwards().filter((a) => a.award === "yusho" && a.division === "Makuuchi").map((a) => {
+    const h = hist.get(`${a.rikishiId}:${a.bashoId}`);
+    return { bashoId: String(a.bashoId), rikishiId: String(a.rikishiId), kind: String(h?.rankKind ?? ""), num: h?.rankNum,
+      division: String(h?.division ?? "Makuuchi"), w: h?.wins, l: h?.losses, a: h?.absences };
+  });
+  const seen = new Set(wins.map((x) => x.bashoId));
+  for (const y of PAST.yusho) {
+    if (seen.has(y.b)) continue;
+    const [kind, num] = y.rank.split(" ");
+    wins.push({ bashoId: y.b, rikishiId: String(y.r), kind, num: Number(num), division: "Makuuchi", w: y.w, l: y.l, a: y.a });
+  }
+  wins.sort((a, b) => b.bashoId.localeCompare(a.bashoId));
+  cache = { prof, histAll, wins };
   return cache;
 }
-const yushoFrom = () => { const y = data().yusho; return y.length ? String(y[y.length - 1].bashoId).slice(0, 4) : ""; };
-const rankFrom = () => data().histAll.reduce((m, h) => (String(h.bashoId) < m ? String(h.bashoId) : m), "999999").slice(0, 4);
+const firstWin = () => { const y = data().wins; return y.length ? y[y.length - 1].bashoId : ""; };
+const firstRank = () => {
+  let m = data().histAll.reduce((m, h) => (String(h.bashoId) < m ? String(h.bashoId) : m), "999999");
+  for (const h of PAST.holders) if (h.first < m) m = h.first;
+  return m;
+};
+const yushoFrom = () => firstWin().slice(0, 4);
+const rankFrom = () => firstRank().slice(0, 4);
 
 function basTitle(id: string, lg: Lang): string {
   const b = bashoList().find((x) => String(x.id) === id);
   return bashoTitle(b?.name, b?.nameJa, id, lg);
 }
+const hasBanzuke = (id: string) => bashoList().some((x) => String(x.id) === id);
 
 /** 선수 이름 (+ 작은 한자) — 선수 페이지가 있으면 링크 / 力士名（＋小さな漢字）— 力士ページがあればリンク */
 function Who({ lg, id }: { lg: Lang; id: unknown }): ReactNode {
   const p = data().prof.get(String(id));
-  if (!p) return <span>#{String(id)}</span>;
-  const main = namePair(lg, p.name, p.nameJa, p.nameEn);
-  const sub = nameSub(lg, p.nameJa, main);
-  const link = rikishiHref(lg, id);
+  const old = PAST.names[String(id)];
+  if (!p && !old) return <span>#{String(id)}</span>;
+  // 같은 시코나가 여러 대(代)면 표에 적은 이름을 쓴다 / 同じ四股名が複数代あるときは表の名前を使う
+  const gen = !!old && /[（(]/.test(old.ja);
+  const ko = gen ? old.ko : p?.name ?? old?.ko, en = old?.en ?? p?.nameEn;
+  const jaFull = p?.nameJa || old?.ja || "";
+  const ja = nameLang(lg) === "ja" ? jaFull : jaFull.replace(/（.*?）/g, "");
+  const main = namePair(lg, ko, ja, en);
+  const sub = nameSub(lg, ja, main);
+  const link = p ? rikishiHref(lg, id) : null;
   const name = link ? <a href={link}>{main}</a> : main;
-  return <>{name}{sub ? <span className="rec-sub"> {sub}</span> : null}</>;
+  return <>{name}{sub && !main.includes(sub) ? <span className="rec-sub"> {sub}</span> : null}</>;
 }
 
 /** 날짜 '1월 10일 (일)' — 그 언어의 달력 표기로 / その言語の暦表記で */
@@ -176,15 +211,16 @@ export function RecordsPage({ lg }: { lg: Lang }) {
 }
 
 function shortName(lg: Lang, id: string): string {
-  const p = data().prof.get(id);
-  return p ? namePair(lg, p.name, p.nameJa, p.nameEn) : id;
+  const p = data().prof.get(id), old = PAST.names[id];
+  if (!p && !old) return id;
+  return namePair(lg, old?.ko ?? p?.name, lg === "ko" ? "" : p?.nameJa || old?.ja, old?.en ?? p?.nameEn);
 }
 
 /** 선수별 우승 횟수 (많은 순, 같으면 최근에 우승한 순) / 力士別の優勝回数 */
 function topTitles(): [string, number, string][] {
   const m = new Map<string, [number, string]>();
-  for (const a of data().yusho) {
-    const k = String(a.rikishiId);
+  for (const a of data().wins) {
+    const k = a.rikishiId;
     const cur = m.get(k) ?? [0, ""];
     m.set(k, [cur[0] + 1, String(a.bashoId) > cur[1] ? String(a.bashoId) : cur[1]]);
   }
@@ -220,19 +256,16 @@ export function YushoPage({ lg }: { lg: Lang }) {
         <h2>{tx(lg, W.byBasho)}</h2>
         <div className="table-scroll"><table className="wide">
           <thead><tr><th>{tx(lg, W.colBasho)}</th><th>{tx(lg, W.colChamp)}</th><th>{tx(lg, W.colRank)}</th><th>{tx(lg, W.colRecord)}</th></tr></thead>
-          <tbody>{d.yusho.map((a) => {
-            const h = d.hist.get(`${a.rikishiId}:${a.bashoId}`);
-            return (
-              <tr key={String(a.bashoId)}>
-                <td><a href={href(lg, `banzuke/${a.bashoId}`)}>{basTitle(String(a.bashoId), lg)}</a></td>
-                <td><Who lg={lg} id={a.rikishiId} /></td>
-                <td>{h ? rankShort(h.rankKind, h.rankNum, h.division, lg) : ""}</td>
-                <td className="num">{h ? recTxt(h.wins, h.losses, h.absences, lg) : ""}</td>
-              </tr>
-            );
-          })}</tbody>
+          <tbody>{d.wins.map((a) => (
+            <tr key={a.bashoId}>
+              <td>{hasBanzuke(a.bashoId) ? <a href={href(lg, `banzuke/${a.bashoId}`)}>{basTitle(a.bashoId, lg)}</a> : basTitle(a.bashoId, lg)}</td>
+              <td><Who lg={lg} id={a.rikishiId} /></td>
+              <td>{a.kind ? rankShort(a.kind, a.num, a.division, lg) : ""}</td>
+              <td className="num">{a.w != null ? recTxt(a.w, a.l, a.a, lg) : ""}</td>
+            </tr>
+          ))}</tbody>
         </table></div>
-        <div className="note"><p>{tx(lg, W.yuRange, { from: yushoFrom() })}</p></div>
+        <div className="note"><p>{tx(lg, W.yuRange, { first: basTitle(firstWin(), lg) })}</p></div>
       </main>
     </Page>
   );
@@ -256,7 +289,16 @@ function holders(kind: "Yokozuna" | "Ozeki"): Holder[] {
     if (b > x.last) x.last = b;
     m.set(id, x);
   }
-  for (const a of data().yusho) { const x = m.get(String(a.rikishiId)); if (x) x.titles += 1; }
+  for (const p of PAST.holders) {
+    if (p.kind !== kind) continue;
+    const id = String(p.r);
+    const x = m.get(id) ?? { id, first: p.first, last: p.last, count: 0, titles: 0 };
+    x.count += p.n;
+    if (p.first < x.first) x.first = p.first;
+    if (p.last > x.last) x.last = p.last;
+    m.set(id, x);
+  }
+  for (const a of data().wins) { const x = m.get(a.rikishiId); if (x) x.titles += 1; }
   return [...m.values()].sort((a, b) => b.last.localeCompare(a.last) || b.first.localeCompare(a.first));
 }
 
@@ -291,7 +333,7 @@ export function YokozunaPage({ lg }: { lg: Lang }) {
       <main>
         {table("Yokozuna")}
         {table("Ozeki")}
-        <div className="note"><p>{tx(lg, W.ykRange, { from: rankFrom(), yfrom: yushoFrom() })}</p></div>
+        <div className="note"><p>{tx(lg, W.ykRange, { first: basTitle(firstRank(), lg), yfirst: basTitle(firstWin(), lg) })}</p></div>
       </main>
     </Page>
   );
